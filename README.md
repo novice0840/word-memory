@@ -1,10 +1,9 @@
 # 단어 암기 서비스
 
-<img src="docs/mainPage.png" width="200">
-<img src="docs/wordsPage.png" width="200">
-<br>
-<br>
-<br>
+<p>
+  <img src="docs/mainPage.png" width="200" alt="급수별 진도가 보이는 메인 화면">
+  <img src="docs/wordsPage.png" width="200" alt="단어 카드와 예문이 보이는 학습 화면">
+</p>
 
 - Next.js, NestJS, MySQL, TypeScript 기반
 - turbo 기반 monorepo (서비스 4개, 공통 패키지 2개)
