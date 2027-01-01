@@ -1,5 +1,6 @@
 [
   {
+    "id": 1,
     "koreans": ["…씩", "같은 분량만큼 되풀이함"],
     "pronunciation": "-ずつ",
     "level": "N5",
@@ -28,6 +29,7 @@
     "original": "宛"
   },
   {
+    "id": 2,
     "koreans": ["만나다", "대면하다, 면회하다", "우연히 만나다, 조우하다"],
     "pronunciation": "あ-う",
     "level": "N5",
@@ -56,6 +58,7 @@
     "original": "会う"
   },
   {
+    "id": 3,
     "koreans": ["파랗다", "푸르다", "창백하다, 핼쑥하다"],
     "pronunciation": "あお-い",
     "level": "N5",
@@ -84,6 +87,7 @@
     "original": "青い·蒼い"
   },
   {
+    "id": 4,
     "koreans": ["붉다, 빨갛다", "아름답다", "공산주의적이다"],
     "pronunciation": "あか-い",
     "level": "N5",
@@ -112,6 +116,7 @@
     "original": "赤い"
   },
   {
+    "id": 5,
     "koreans": ["밝다", "환하다", "명랑하다"],
     "pronunciation": "あかる-い",
     "level": "N5",
@@ -134,6 +139,7 @@
     "original": "明るい"
   },
   {
+    "id": 6,
     "koreans": ["오르다", "몰수되다, 빼앗기다", "‘食う’ ‘飲む’‘吸う’의 높임말"],
     "pronunciation": "あが-る",
     "level": "N5",
@@ -162,6 +168,7 @@
     "original": "上がる"
   },
   {
+    "id": 7,
     "koreans": ["가을"],
     "pronunciation": "あき",
     "level": "N5",
@@ -190,6 +197,7 @@
     "original": "秋"
   },
   {
+    "id": 8,
     "koreans": ["열리다", "가게문이 열리다, 시작하다", "면해 있다, 나 있다"],
     "pronunciation": "あ-く",
     "level": "N5",
@@ -218,6 +226,7 @@
     "original": "明く·開く"
   },
   {
+    "id": 9,
     "koreans": ["열다", "사이를 떼다"],
     "pronunciation": "あ-ける",
     "level": "N5",
@@ -246,6 +255,7 @@
     "original": "開ける"
   },
   {
+    "id": 10,
     "koreans": ["올리다", "얹다", "조수가 밀려오다, 밀물이 들어오다"],
     "pronunciation": "あ-げる",
     "level": "N5",
@@ -274,6 +284,7 @@
     "original": "上げる"
   },
   {
+    "id": 11,
     "koreans": ["아침"],
     "pronunciation": "あさ",
     "level": "N5",
@@ -302,6 +313,7 @@
     "original": "朝"
   },
   {
+    "id": 12,
     "koreans": ["아침 밥"],
     "pronunciation": "あさごはん",
     "level": "N5",
@@ -330,6 +342,7 @@
     "original": "朝ご飯"
   },
   {
+    "id": 13,
     "koreans": ["모레"],
     "pronunciation": "あさって",
     "level": "N5",
@@ -358,6 +371,7 @@
     "original": "明後日"
   },
   {
+    "id": 14,
     "koreans": ["발", "걸음", "보조"],
     "pronunciation": "あし",
     "level": "N5",
@@ -386,6 +400,7 @@
     "original": "足"
   },
   {
+    "id": 15,
     "koreans": ["내일"],
     "pronunciation": "あした",
     "level": "N5",
@@ -414,6 +429,7 @@
     "original": "明日"
   },
   {
+    "id": 16,
     "koreans": ["저기, 거기, 저쪽"],
     "pronunciation": "あそこ",
     "level": "N5",
@@ -442,6 +458,7 @@
     "original": "彼処·彼所"
   },
   {
+    "id": 17,
     "koreans": ["놀다", "유람하다", "타향에서 배우다, 유학하다"],
     "pronunciation": "あそ-ぶ",
     "level": "N5",
@@ -470,6 +487,7 @@
     "original": "遊ぶ"
   },
   {
+    "id": 18,
     "koreans": ["머리", "두부", "두발, 머리칼"],
     "pronunciation": "あたま",
     "level": "N5",
@@ -498,6 +516,7 @@
     "original": "頭"
   },
   {
+    "id": 19,
     "koreans": ["새롭다", "오래지 않다, 갓 …하다", "싱싱하다"],
     "pronunciation": "あたらし-い",
     "level": "N5",
@@ -526,6 +545,7 @@
     "original": "新しい"
   },
   {
+    "id": 20,
     "koreans": ["저쪽, 저기", "저것", "외국의 호칭, 그 곳"],
     "pronunciation": "あちら",
     "level": "N5",
@@ -554,6 +574,7 @@
     "original": "彼方"
   },
   {
+    "id": 21,
     "koreans": ["덥다"],
     "pronunciation": "あつ-い",
     "level": "N5",
@@ -579,6 +600,7 @@
     "original": "暑い"
   },
   {
+    "id": 22,
     "koreans": ["뒤", "뒤쪽, 후방", "앞으로, 아직"],
     "pronunciation": "あと",
     "level": "N5",
@@ -607,6 +629,7 @@
     "original": "後"
   },
   {
+    "id": 23,
     "koreans": ["당신, 귀하", "여보"],
     "pronunciation": "あなた",
     "level": "N5",
@@ -635,6 +658,7 @@
     "original": "貴方·貴下"
   },
   {
+    "id": 24,
     "koreans": ["형, 오빠"],
     "pronunciation": "あに",
     "level": "N5",
@@ -663,6 +687,7 @@
     "original": "兄"
   },
   {
+    "id": 25,
     "koreans": ["언니, 손위 누이.", "배우자의 손위 여자 형제"],
     "pronunciation": "あね",
     "level": "N5",
@@ -691,6 +716,7 @@
     "original": "姉"
   },
   {
+    "id": 26,
     "koreans": ["저, 그"],
     "pronunciation": "あの",
     "level": "N5",
@@ -719,6 +745,7 @@
     "original": "彼の"
   },
   {
+    "id": 27,
     "koreans": ["뒤집어쓰다", "들쓰다", "흠뻑 쓰다"],
     "pronunciation": "あ-びる",
     "level": "N5",
@@ -747,6 +774,7 @@
     "original": "浴びる"
   },
   {
+    "id": 28,
     "koreans": [
       "위험하다, 위태롭다",
       "불안하다, 미덥지 않다",
@@ -779,6 +807,7 @@
     "original": "危ない"
   },
   {
+    "id": 29,
     "koreans": ["달다", "싱겁다", "달콤하다"],
     "pronunciation": "あま-い",
     "level": "N5",
@@ -807,6 +836,7 @@
     "original": "甘い"
   },
   {
+    "id": 30,
     "koreans": ["남은 것, 나머지", "너무, 지나치게", "도가 지나침, 너무함"],
     "pronunciation": "あまり",
     "level": "N5",
@@ -835,6 +865,7 @@
     "original": "余り"
   },
   {
+    "id": 31,
     "koreans": ["비, 우천", "빗발치듯 쏟아지는 모양"],
     "pronunciation": "あめ",
     "level": "N5",
@@ -863,6 +894,7 @@
     "original": "雨"
   },
   {
+    "id": 32,
     "koreans": ["씻다, 빨다", "밀려 왔다 나갔다 하다", "자세히 들춰 조사하다"],
     "pronunciation": "あら-う",
     "level": "N5",
@@ -891,6 +923,7 @@
     "original": "洗う"
   },
   {
+    "id": 33,
     "koreans": ["감사합니다"],
     "pronunciation": "ありがとうございます",
     "level": "N5",
@@ -908,6 +941,7 @@
     "original": "有(り)難う御座います"
   },
   {
+    "id": 34,
     "koreans": ["있다", "얼마큼 되다", "죽 …하다"],
     "pronunciation": "あ-る",
     "level": "N5",
@@ -936,6 +970,7 @@
     "original": "有る"
   },
   {
+    "id": 35,
     "koreans": [
       "걷다, 산책하다",
       "여기저기 돌아다니며 …하다",
@@ -965,6 +1000,7 @@
     "original": "歩く"
   },
   {
+    "id": 36,
     "koreans": ["저런"],
     "pronunciation": "あんな",
     "level": "N5",
@@ -993,6 +1029,7 @@
     "original": null
   },
   {
+    "id": 37,
     "koreans": ["좋다", "…하기 좋다, 쉽다"],
     "pronunciation": "いい",
     "level": "N5",
@@ -1021,6 +1058,7 @@
     "original": "良い·善い·好い"
   },
   {
+    "id": 38,
     "koreans": ["아니"],
     "pronunciation": "いいえ",
     "level": "N5",
@@ -1049,6 +1087,7 @@
     "original": null
   },
   {
+    "id": 39,
     "koreans": ["말하다, 하다", "…을 …라고 하다", "소리가 나다, 소리가 들리다"],
     "pronunciation": "い-う",
     "level": "N5",
@@ -1077,6 +1116,7 @@
     "original": "言う·云う·謂う"
   },
   {
+    "id": 40,
     "koreans": ["집", "주택", "자택"],
     "pronunciation": "いえ",
     "level": "N5",
@@ -1105,6 +1145,7 @@
     "original": "家"
   },
   {
+    "id": 41,
     "koreans": [
       "딴 곳으로 움직여 가다",
       "∙∙∙해 가다",
@@ -1116,6 +1157,7 @@
     "original": "行く,往く·往く"
   },
   {
+    "id": 42,
     "koreans": ["몇, 몇 개", "몇 살"],
     "pronunciation": "いくつ",
     "level": "N5",
@@ -1144,6 +1186,7 @@
     "original": "幾つ"
   },
   {
+    "id": 43,
     "koreans": ["얼마, 어느 정도", "그리", "얼마나, 얼만큼"],
     "pronunciation": "いくら",
     "level": "N5",
@@ -1172,6 +1215,7 @@
     "original": null
   },
   {
+    "id": 44,
     "koreans": ["못", "연지"],
     "pronunciation": "いけ",
     "level": "N5",
@@ -1200,6 +1244,7 @@
     "original": "池"
   },
   {
+    "id": 45,
     "koreans": ["의사"],
     "pronunciation": "いしゃ",
     "level": "N5",
@@ -1228,6 +1273,7 @@
     "original": "医者"
   },
   {
+    "id": 46,
     "koreans": ["의자", "관직 등의 직위, 자리"],
     "pronunciation": "いす",
     "level": "N5",
@@ -1256,6 +1302,7 @@
     "original": "椅子"
   },
   {
+    "id": 47,
     "koreans": ["바쁘다, 겨를이 없다", "닥치어 들뜨다, 분주살스럽다"],
     "pronunciation": "いそがし-い",
     "level": "N5",
@@ -1284,6 +1331,7 @@
     "original": "忙しい"
   },
   {
+    "id": 48,
     "koreans": ["아프다", "쓰리다, 뼈아프다", "뜨끔하다"],
     "pronunciation": "いた-い",
     "level": "N5",
@@ -1312,6 +1360,7 @@
     "original": "痛い"
   },
   {
+    "id": 49,
     "koreans": ["잘 먹겠습니다"],
     "pronunciation": "いただきます",
     "level": "N5",
@@ -1340,6 +1389,7 @@
     "original": "戴きます"
   },
   {
+    "id": 50,
     "koreans": ["일", "하나, 첫째", "하나의, 어떤"],
     "pronunciation": "いち",
     "level": "N5",
@@ -1368,6 +1418,7 @@
     "original": "一"
   },
   {
+    "id": 51,
     "koreans": ["일원, 어떤 장소 일대", "1엔", "조금도, 전혀, 도무지"],
     "pronunciation": "いちえん",
     "level": "N5",
@@ -1396,6 +1447,7 @@
     "original": "一円"
   },
   {
+    "id": 52,
     "koreans": ["일월, 정월"],
     "pronunciation": "いちがつ",
     "level": "N5",
@@ -1424,6 +1476,7 @@
     "original": "一月"
   },
   {
+    "id": 53,
     "koreans": ["일시", "한때, 한동안", "같은 때, 동시"],
     "pronunciation": "いちじ",
     "level": "N5",
@@ -1452,6 +1505,7 @@
     "original": "一時"
   },
   {
+    "id": 54,
     "koreans": ["일일", "하루", "아침부터 저녁까지, 하루종일"],
     "pronunciation": "いちにち",
     "level": "N5",
@@ -1480,6 +1534,7 @@
     "original": "一日"
   },
   {
+    "id": 55,
     "koreans": ["일 년", "한 해", "한 해 동안"],
     "pronunciation": "いちねん",
     "level": "N5",
@@ -1508,6 +1563,7 @@
     "original": "一年"
   },
   {
+    "id": 56,
     "koreans": ["곱", "일배", "두 배, 갑절"],
     "pronunciation": "いちばい",
     "level": "N5",
@@ -1536,6 +1592,7 @@
     "original": "一倍"
   },
   {
+    "id": 57,
     "koreans": ["일번, 첫째", "상책, 최상의 방법", "가장, 제일"],
     "pronunciation": "いちばん",
     "level": "N5",
@@ -1564,6 +1621,7 @@
     "original": "一番"
   },
   {
+    "id": 58,
     "koreans": ["일매, 한 장", "논의 한 구획, 논배미", "한 사람"],
     "pronunciation": "いちまい",
     "level": "N5",
@@ -1592,6 +1650,7 @@
     "original": "一枚"
   },
   {
+    "id": 59,
     "koreans": ["일회", "한 번", "한 돌"],
     "pronunciation": "いっかい",
     "level": "N5",
@@ -1620,6 +1679,7 @@
     "original": "一回"
   },
   {
+    "id": 60,
     "koreans": ["일층", "관직의 일계급"],
     "pronunciation": "いっかい",
     "level": "N5",
@@ -1648,6 +1708,7 @@
     "original": "一階"
   },
   {
+    "id": 61,
     "koreans": ["한 개", "일개, 한 사람", "백 엔의 변말, →にこよん"],
     "pronunciation": "いっこ",
     "level": "N5",
@@ -1676,6 +1737,7 @@
     "original": "一個·一箇"
   },
   {
+    "id": 62,
     "koreans": ["일주간"],
     "pronunciation": "いっしゅうかん",
     "level": "N5",
@@ -1704,6 +1766,7 @@
     "original": "一週間"
   },
   {
+    "id": 63,
     "koreans": ["함께, 같이"],
     "pronunciation": "いっしょに",
     "level": "N5",
@@ -1732,6 +1795,7 @@
     "original": null
   },
   {
+    "id": 64,
     "koreans": [
       "일배, 한 잔",
       "한 그릇에 한 번만 담고 더 주지 않음",
@@ -1764,6 +1828,7 @@
     "original": "一杯"
   },
   {
+    "id": 65,
     "koreans": ["한 필", "한 마리, 말 한 마리", "옛날 돈의 10文 또는 25文"],
     "pronunciation": "いっぴき",
     "level": "N5",
@@ -1792,6 +1857,7 @@
     "original": "一匹·一疋"
   },
   {
+    "id": 66,
     "koreans": ["일 분", "일 푼"],
     "pronunciation": "いっぷん",
     "level": "N5",
@@ -1820,6 +1886,7 @@
     "original": "一分"
   },
   {
+    "id": 67,
     "koreans": [
       "한 자루",
       "나무 한 그루",
@@ -1852,6 +1919,7 @@
     "original": "一本"
   },
   {
+    "id": 68,
     "koreans": ["언제, 어느 때"],
     "pronunciation": "いつ",
     "level": "N5",
@@ -1880,6 +1948,7 @@
     "original": "何時"
   },
   {
+    "id": 69,
     "koreans": ["오일", "닷새", "초닷새"],
     "pronunciation": "いつか",
     "level": "N5",
@@ -1908,6 +1977,7 @@
     "original": "五日"
   },
   {
+    "id": 70,
     "koreans": ["다섯, 또, 다섯살", "옛 시각의 이름, 지금의 오전 오후 8시경"],
     "pronunciation": "いつつ",
     "level": "N5",
@@ -1936,6 +2006,7 @@
     "original": "五つ"
   },
   {
+    "id": 71,
     "koreans": ["언제나, 늘", "여느 때, 보통 때"],
     "pronunciation": "いつも",
     "level": "N5",
@@ -1964,6 +2035,7 @@
     "original": "何時も"
   },
   {
+    "id": 72,
     "koreans": [
       "개",
       "주구, 앞잡이",
@@ -1996,6 +2068,7 @@
     "original": "犬·狗"
   },
   {
+    "id": 73,
     "koreans": ["지금, 이제", "현재의, 당대의", "방금, 막"],
     "pronunciation": "いま",
     "level": "N5",
@@ -2024,6 +2097,7 @@
     "original": "今"
   },
   {
+    "id": 74,
     "koreans": ["의미, 뜻", "말의 뜻", "의도, 까닭"],
     "pronunciation": "いみ",
     "level": "N5",
@@ -2052,6 +2126,7 @@
     "original": "意味"
   },
   {
+    "id": 75,
     "koreans": ["누이동생", "처제, 손아래 시누이"],
     "pronunciation": "いもうと",
     "level": "N5",
@@ -2080,6 +2155,7 @@
     "original": "妹"
   },
   {
+    "id": 76,
     "koreans": ["싫음, 하고 싶지 않음", "대단히, 몹시"],
     "pronunciation": "いや",
     "level": "N5",
@@ -2108,6 +2184,7 @@
     "original": "嫌·厭"
   },
   {
+    "id": 77,
     "koreans": ["어서 오십시오, 어서 오세요"],
     "pronunciation": "いらっしゃいませ",
     "level": "N5",
@@ -2121,6 +2198,7 @@
     "original": "格好いい"
   },
   {
+    "id": 78,
     "koreans": ["입구", "시초, 첫머리"],
     "pronunciation": "いりぐち",
     "level": "N5",
@@ -2143,6 +2221,7 @@
     "original": "入(り)口"
   },
   {
+    "id": 79,
     "koreans": ["필요하다, 소용되다"],
     "pronunciation": "い-る",
     "level": "N5",
@@ -2171,6 +2250,7 @@
     "original": "要る·入る"
   },
   {
+    "id": 80,
     "koreans": ["있다", "앉다", "가만히 있다"],
     "pronunciation": "いる",
     "level": "N5",
@@ -2199,6 +2279,7 @@
     "original": "居る"
   },
   {
+    "id": 81,
     "koreans": ["넣다", "들어가게 하다", "속에 집어넣다"],
     "pronunciation": "い-れる",
     "level": "N5",
@@ -2227,6 +2308,7 @@
     "original": "入れる"
   },
   {
+    "id": 82,
     "koreans": ["색, 빛", "빛깔, 색채", "안색, 낯빛"],
     "pronunciation": "いろ",
     "level": "N5",
@@ -2255,6 +2337,7 @@
     "original": "色"
   },
   {
+    "id": 83,
     "koreans": ["여러 가지 종류, 가지각색"],
     "pronunciation": "いろいろ",
     "level": "N5",
@@ -2283,6 +2366,7 @@
     "original": "色色·種種"
   },
   {
+    "id": 84,
     "koreans": ["위", "부근, 가", "손윗사람을 이를 때 덧붙이는 말"],
     "pronunciation": "うえ",
     "level": "N5",
@@ -2311,6 +2395,7 @@
     "original": "上"
   },
   {
+    "id": 85,
     "koreans": ["뒤", "뒤쪽, 그늘", "등"],
     "pronunciation": "うしろ",
     "level": "N5",
@@ -2339,6 +2424,7 @@
     "original": "後ろ"
   },
   {
+    "id": 86,
     "koreans": ["얇다", "정도·밀도가 적다", "산뜻하다, 담박하다"],
     "pronunciation": "うす-い",
     "level": "N5",
@@ -2367,6 +2453,7 @@
     "original": "薄い"
   },
   {
+    "id": 87,
     "koreans": ["노래", "단가, 和歌"],
     "pronunciation": "うた",
     "level": "N5",
@@ -2395,6 +2482,7 @@
     "original": "歌"
   },
   {
+    "id": 88,
     "koreans": [
       "가락을 붙여 노래 부르다",
       "시가를 짓다, 읊다",
@@ -2427,6 +2515,7 @@
     "original": "歌う"
   },
   {
+    "id": 89,
     "koreans": ["태어나다, 출생하다", "없던 것이 새로 생기다"],
     "pronunciation": "うま-れる",
     "level": "N5",
@@ -2455,6 +2544,7 @@
     "original": "生(ま)れる·産(ま)れる"
   },
   {
+    "id": 90,
     "koreans": ["바다", "호수", "널리 퍼져 있는 것"],
     "pronunciation": "うみ",
     "level": "N5",
@@ -2483,6 +2573,7 @@
     "original": "海"
   },
   {
+    "id": 91,
     "koreans": ["팔다", "값을 받고 물건 등을 주다", "이익을 위해 배반하다"],
     "pronunciation": "う-る",
     "level": "N5",
@@ -2511,6 +2602,7 @@
     "original": "売る"
   },
   {
+    "id": 92,
     "koreans": ["시끄럽다, 번거롭다, 귀찮다"],
     "pronunciation": "うるさ-い",
     "level": "N5",
@@ -2539,6 +2631,7 @@
     "original": "煩い·五月蠅い"
   },
   {
+    "id": 93,
     "koreans": [
       "겉옷, 내복 위에 입는 옷",
       "아래위가 따로 떨어진 옷의 윗도리, 저고리",
@@ -2571,6 +2664,7 @@
     "original": "上着·上衣"
   },
   {
+    "id": 94,
     "koreans": ["그림"],
     "pronunciation": "え",
     "level": "N5",
@@ -2599,6 +2693,7 @@
     "original": "絵·画"
   },
   {
+    "id": 95,
     "koreans": ["영화관"],
     "pronunciation": "えいがかん",
     "level": "N5",
@@ -2627,6 +2722,7 @@
     "original": "映画館"
   },
   {
+    "id": 96,
     "koreans": ["영어"],
     "pronunciation": "えいご",
     "level": "N5",
@@ -2655,6 +2751,7 @@
     "original": "英語"
   },
   {
+    "id": 97,
     "koreans": ["역, 정거장", "역참"],
     "pronunciation": "えき",
     "level": "N5",
@@ -2683,6 +2780,7 @@
     "original": "駅"
   },
   {
+    "id": 98,
     "koreans": ["둥긂, 또, 둥근 것", "엔"],
     "pronunciation": "えん",
     "level": "N5",
@@ -2711,6 +2809,7 @@
     "original": "円"
   },
   {
+    "id": 99,
     "koreans": ["연필", "‘음경’의 은어"],
     "pronunciation": "えんぴつ",
     "level": "N5",
@@ -2739,6 +2838,7 @@
     "original": "鉛筆"
   },
   {
+    "id": 100,
     "koreans": ["맛있다, 맛좋다", "형편이 좋다, 이익이 되다"],
     "pronunciation": "おいし-い",
     "level": "N5",
@@ -2761,6 +2861,7 @@
     "original": "美味しい"
   },
   {
+    "id": 101,
     "koreans": ["많다"],
     "pronunciation": "おお-い",
     "level": "N5",
@@ -2789,6 +2890,7 @@
     "original": "多い"
   },
   {
+    "id": 102,
     "koreans": ["크다", "많다", "심하다"],
     "pronunciation": "おおき-い",
     "level": "N5",
@@ -2817,6 +2919,7 @@
     "original": "大きい"
   },
   {
+    "id": 103,
     "koreans": ["큰"],
     "pronunciation": "おおきな",
     "level": "N5",
@@ -2845,6 +2948,7 @@
     "original": "大きな"
   },
   {
+    "id": 104,
     "koreans": ["많은 사람, 여럿"],
     "pronunciation": "おおぜい",
     "level": "N5",
@@ -2873,6 +2977,7 @@
     "original": "大ぜい·大勢"
   },
   {
+    "id": 105,
     "koreans": [
       "엄마, 어머니",
       "아이가 자신의 모친을 부르는 말, 또는 그 모친을 가리키는 말",
@@ -2884,6 +2989,7 @@
     "original": "御母さん"
   },
   {
+    "id": 106,
     "koreans": ["과자"],
     "pronunciation": "おかし",
     "level": "N5",
@@ -2912,6 +3018,7 @@
     "original": "お菓子"
   },
   {
+    "id": 107,
     "koreans": ["돈, 금전"],
     "pronunciation": "おかね",
     "level": "N5",
@@ -2940,6 +3047,7 @@
     "original": "お金·御金"
   },
   {
+    "id": 108,
     "koreans": [
       "손님",
       "수준이 너무 낮아 적당히 별도 취급을 받는 사람",
@@ -2969,6 +3077,7 @@
     "original": "お客さん"
   },
   {
+    "id": 109,
     "koreans": ["일어나다", "바로서다", "기상하다"],
     "pronunciation": "お-きる",
     "level": "N5",
@@ -2997,6 +3106,7 @@
     "original": "起きる"
   },
   {
+    "id": 110,
     "koreans": ["두다", "놓다", "앉다, 맺히다"],
     "pronunciation": "お-く",
     "level": "N5",
@@ -3025,6 +3135,7 @@
     "original": "置く"
   },
   {
+    "id": 111,
     "koreans": ["부인, 아주머니"],
     "pronunciation": "おくさん",
     "level": "N5",
@@ -3053,6 +3164,7 @@
     "original": "奥さん·奥様"
   },
   {
+    "id": 112,
     "koreans": ["술"],
     "pronunciation": "おさけ",
     "level": "N5",
@@ -3081,6 +3193,7 @@
     "original": "お酒"
   },
   {
+    "id": 113,
     "koreans": ["접시"],
     "pronunciation": "おさら",
     "level": "N5",
@@ -3109,6 +3222,7 @@
     "original": "お皿"
   },
   {
+    "id": 114,
     "koreans": [
       "가르치다",
       "지식·기능 등을 배워 주다",
@@ -3141,6 +3255,7 @@
     "original": "教える"
   },
   {
+    "id": 115,
     "koreans": ["할아버지", "영감님"],
     "pronunciation": "おじいさん",
     "level": "N5",
@@ -3169,6 +3284,7 @@
     "original": null
   },
   {
+    "id": 116,
     "koreans": ["아저씨", "백부·숙부의 높임말"],
     "pronunciation": "おじさん",
     "level": "N5",
@@ -3197,6 +3313,7 @@
     "original": null
   },
   {
+    "id": 117,
     "koreans": ["밀다", "누르다", "내리누르다"],
     "pronunciation": "お-す",
     "level": "N5",
@@ -3222,6 +3339,7 @@
     "original": "押す"
   },
   {
+    "id": 118,
     "koreans": ["늦다", "느리다, 더디다", "대지 못하다"],
     "pronunciation": "おそ-い",
     "level": "N5",
@@ -3250,6 +3368,7 @@
     "original": "遅い"
   },
   {
+    "id": 119,
     "koreans": ["차", "일하는 도중에 잠깐 쉼", "다도"],
     "pronunciation": "おちゃ",
     "level": "N5",
@@ -3278,6 +3397,7 @@
     "original": "お茶"
   },
   {
+    "id": 120,
     "koreans": ["아버지"],
     "pronunciation": "おとうさん",
     "level": "N5",
@@ -3306,6 +3426,7 @@
     "original": "お父さん"
   },
   {
+    "id": 121,
     "koreans": ["남동생, 아우", "누이동생"],
     "pronunciation": "おとうと",
     "level": "N5",
@@ -3334,6 +3455,7 @@
     "original": "弟"
   },
   {
+    "id": 122,
     "koreans": ["사나이, 남자", "사나이다움, 대장부", "잘생김"],
     "pronunciation": "おとこ",
     "level": "N5",
@@ -3362,6 +3484,7 @@
     "original": "男"
   },
   {
+    "id": 123,
     "koreans": ["사내아이, 아들", "젊은 남자"],
     "pronunciation": "おとこのこ",
     "level": "N5",
@@ -3387,6 +3510,7 @@
     "original": "男の子"
   },
   {
+    "id": 124,
     "koreans": ["남자"],
     "pronunciation": "おとこのひと",
     "level": "N5",
@@ -3415,6 +3539,7 @@
     "original": "男の人"
   },
   {
+    "id": 125,
     "koreans": ["그저께, 재작일"],
     "pronunciation": "おととい",
     "level": "N5",
@@ -3443,6 +3568,7 @@
     "original": "一昨日"
   },
   {
+    "id": 126,
     "koreans": ["그러께, 재작년"],
     "pronunciation": "おととし",
     "level": "N5",
@@ -3471,6 +3597,7 @@
     "original": "一昨年"
   },
   {
+    "id": 127,
     "koreans": ["어른, 성인", "어른스러움", "노성함, 숙성함"],
     "pronunciation": "おとな",
     "level": "N5",
@@ -3499,6 +3626,7 @@
     "original": "大人·乙名"
   },
   {
+    "id": 128,
     "koreans": ["배"],
     "pronunciation": "おなか",
     "level": "N5",
@@ -3527,6 +3655,7 @@
     "original": "御中·御腹"
   },
   {
+    "id": 129,
     "koreans": ["‘같음·동일’의 뜻", "어차피, 이왕에."],
     "pronunciation": "おなじ",
     "level": "N5",
@@ -3555,6 +3684,7 @@
     "original": "同じ"
   },
   {
+    "id": 130,
     "koreans": ["형, 형님, 오빠"],
     "pronunciation": "おにいさん",
     "level": "N5",
@@ -3583,6 +3713,7 @@
     "original": "お兄さん"
   },
   {
+    "id": 131,
     "koreans": ["언니, 누나", "아가씨", "아줌마"],
     "pronunciation": "おねえさん",
     "level": "N5",
@@ -3590,6 +3721,7 @@
     "original": "御姉さん∙御姐さん"
   },
   {
+    "id": 132,
     "koreans": ["부탁드립니다, 부탁합니다"],
     "pronunciation": "おねがいします",
     "level": "N5",
@@ -3615,6 +3747,7 @@
     "original": "お願いします"
   },
   {
+    "id": 133,
     "koreans": ["할머님, 조모님", "할머니"],
     "pronunciation": "おばあさん",
     "level": "N5",
@@ -3643,6 +3776,7 @@
     "original": null
   },
   {
+    "id": 134,
     "koreans": [
       "아주머니",
       "부인네를 높이여 정답게 부르는 말",
@@ -3675,6 +3809,7 @@
     "original": null
   },
   {
+    "id": 135,
     "koreans": ["목욕, 욕실"],
     "pronunciation": "おふろ",
     "level": "N5",
@@ -3703,6 +3838,7 @@
     "original": "お風呂"
   },
   {
+    "id": 136,
     "koreans": ["도시락"],
     "pronunciation": "おべんとう",
     "level": "N5",
@@ -3731,6 +3867,7 @@
     "original": "お弁当"
   },
   {
+    "id": 137,
     "koreans": ["느끼다", "기억하다", "배우다"],
     "pronunciation": "おぼ-える",
     "level": "N5",
@@ -3759,6 +3896,7 @@
     "original": "覚える"
   },
   {
+    "id": 138,
     "koreans": ["경찰"],
     "pronunciation": "おまわりさん",
     "level": "N5",
@@ -3784,6 +3922,7 @@
     "original": null
   },
   {
+    "id": 139,
     "koreans": ["무겁다", "무게가 나가다", "언동이 가볍지 않다"],
     "pronunciation": "おも-い",
     "level": "N5",
@@ -3812,6 +3951,7 @@
     "original": "重い"
   },
   {
+    "id": 140,
     "koreans": ["우습다, 이상하다", "재미있다", "즐겁다, 유쾌하다"],
     "pronunciation": "おもしろ-い",
     "level": "N5",
@@ -3840,6 +3980,7 @@
     "original": "面白い"
   },
   {
+    "id": 141,
     "koreans": ["안녕히 주무세요, 잘 자요"],
     "pronunciation": "おやすみなさい",
     "level": "N5",
@@ -3847,6 +3988,7 @@
     "original": "御休みなさい"
   },
   {
+    "id": 142,
     "koreans": [
       "헤엄치다",
       "수영을 하다, 또,  물속에서 나아가다",
@@ -3879,6 +4021,7 @@
     "original": "泳ぐ·游ぐ"
   },
   {
+    "id": 143,
     "koreans": [
       "내리다",
       "참가할 권리를 포기하다, 전하여, 그때까지 관계했던 일 따위를 개인적인 이유로 도중에서 포기하다"
@@ -3910,6 +4053,7 @@
     "original": "降りる"
   },
   {
+    "id": 144,
     "koreans": ["끝나다", "마치다"],
     "pronunciation": "おわ-る",
     "level": "N5",
@@ -3917,6 +4061,7 @@
     "original": "終(わ)る"
   },
   {
+    "id": 145,
     "koreans": ["음악"],
     "pronunciation": "おんがく",
     "level": "N5",
@@ -3945,6 +4090,7 @@
     "original": "音楽"
   },
   {
+    "id": 146,
     "koreans": ["여자", "여성, 여인", "여자의 인물, 용모"],
     "pronunciation": "おんな",
     "level": "N5",
@@ -3973,6 +4119,7 @@
     "original": "女"
   },
   {
+    "id": 147,
     "koreans": ["여자아이", "젊은 여자, 아가씨"],
     "pronunciation": "おんなのこ",
     "level": "N5",
@@ -4001,6 +4148,7 @@
     "original": "女の子"
   },
   {
+    "id": 148,
     "koreans": ["여자"],
     "pronunciation": "おんなのひと",
     "level": "N5",
@@ -4029,6 +4177,7 @@
     "original": "女の人"
   },
   {
+    "id": 149,
     "koreans": ["회사"],
     "pronunciation": "かいしゃ",
     "level": "N5",
@@ -4057,6 +4206,7 @@
     "original": "会社"
   },
   {
+    "id": 150,
     "koreans": ["회사원, 회사에 고용되어 일하는 사람"],
     "pronunciation": "かいしゃいん",
     "level": "N5",
@@ -4085,6 +4235,7 @@
     "original": "会社員"
   },
   {
+    "id": 151,
     "koreans": ["계단", "층층대", "단계, 순서"],
     "pronunciation": "かいだん",
     "level": "N5",
@@ -4113,6 +4264,7 @@
     "original": "階段"
   },
   {
+    "id": 152,
     "koreans": ["물건을 삼, 산 물건", "사서 이득이 된 물건"],
     "pronunciation": "かいもの",
     "level": "N5",
@@ -4141,6 +4293,7 @@
     "original": "買(い)物"
   },
   {
+    "id": 153,
     "koreans": ["사다", "구입하다", "자초하다, 초래하다"],
     "pronunciation": "か-う",
     "level": "N5",
@@ -4169,6 +4322,7 @@
     "original": "買う"
   },
   {
+    "id": 154,
     "koreans": ["돌리다", "돌려주다", "되돌아오다"],
     "pronunciation": "かえ-す",
     "level": "N5",
@@ -4197,6 +4351,7 @@
     "original": "返す"
   },
   {
+    "id": 155,
     "koreans": [
       "돌아가다, 돌아오다",
       "본디 장소로 다시 가다",
@@ -4229,6 +4384,7 @@
     "original": "帰る·回る·還る"
   },
   {
+    "id": 156,
     "koreans": ["얼굴", "낯", "얼굴 표정, 기색"],
     "pronunciation": "かお",
     "level": "N5",
@@ -4257,6 +4413,7 @@
     "original": "顔"
   },
   {
+    "id": 157,
     "koreans": ["걸리다", "달리다, 늘어져 있다", "불 위에 올려 놓이다"],
     "pronunciation": "かか-る",
     "level": "N5",
@@ -4285,6 +4442,7 @@
     "original": "掛(か)る"
   },
   {
+    "id": 158,
     "koreans": ["열쇠"],
     "pronunciation": "かぎ",
     "level": "N5",
@@ -4313,6 +4471,7 @@
     "original": "鍵"
   },
   {
+    "id": 159,
     "koreans": ["쓰다", "컴퓨터의 기억 장치에 데이터를 기억시키다"],
     "pronunciation": "か-く",
     "level": "N5",
@@ -4341,6 +4500,7 @@
     "original": "書く"
   },
   {
+    "id": 160,
     "koreans": ["우산, 양산"],
     "pronunciation": "かさ",
     "level": "N5",
@@ -4369,6 +4529,7 @@
     "original": "傘"
   },
   {
+    "id": 161,
     "koreans": ["빌려 주다", "이용케 하다", "조력하다, 도와 주다"],
     "pronunciation": "か-す",
     "level": "N5",
@@ -4397,6 +4558,7 @@
     "original": "貸す"
   },
   {
+    "id": 162,
     "koreans": ["바람", "형세, 형편", "막연한 것, 어디선지 전해져 옴"],
     "pronunciation": "かぜ",
     "level": "N5",
@@ -4425,6 +4587,7 @@
     "original": "風"
   },
   {
+    "id": 163,
     "koreans": ["감기, 고뿔"],
     "pronunciation": "かぜ",
     "level": "N5",
@@ -4453,6 +4616,7 @@
     "original": "風邪"
   },
   {
+    "id": 164,
     "koreans": ["가족"],
     "pronunciation": "かぞく",
     "level": "N5",
@@ -4481,6 +4645,7 @@
     "original": "家族"
   },
   {
+    "id": 165,
     "koreans": ["모난 귀퉁이", "구석", "길모퉁이"],
     "pronunciation": "かど",
     "level": "N5",
@@ -4509,6 +4674,7 @@
     "original": "角"
   },
   {
+    "id": 166,
     "koreans": ["가방"],
     "pronunciation": "かばん",
     "level": "N5",
@@ -4537,6 +4703,7 @@
     "original": "鞄"
   },
   {
+    "id": 167,
     "koreans": ["화병, 꽃병"],
     "pronunciation": "かびん",
     "level": "N5",
@@ -4565,6 +4732,7 @@
     "original": "花瓶"
   },
   {
+    "id": 168,
     "koreans": ["쓰다, 뒤집어쓰다", "끝나다, 파하다", "건판·필름이 흐려지다"],
     "pronunciation": "かぶ-る",
     "level": "N5",
@@ -4593,6 +4761,7 @@
     "original": "被る"
   },
   {
+    "id": 169,
     "koreans": ["덥석 물다, 한 모금에 마시다", "배가 아프다, 복통이 일어나다"],
     "pronunciation": "かぶ-る",
     "level": "N5",
@@ -4621,6 +4790,7 @@
     "original": "齧る·嚙る"
   },
   {
+    "id": 170,
     "koreans": ["종이", "보"],
     "pronunciation": "かみ",
     "level": "N5",
@@ -4649,6 +4819,7 @@
     "original": "紙"
   },
   {
+    "id": 171,
     "koreans": ["화요일"],
     "pronunciation": "かようび",
     "level": "N5",
@@ -4677,6 +4848,7 @@
     "original": "火曜日"
   },
   {
+    "id": 172,
     "koreans": ["맵다, 얼얼하다", "짜다, 가혹하다", "괴롭다"],
     "pronunciation": "から-い",
     "level": "N5",
@@ -4705,6 +4877,7 @@
     "original": "辛い"
   },
   {
+    "id": 173,
     "koreans": ["몸", "육체", "신체"],
     "pronunciation": "からだ",
     "level": "N5",
@@ -4733,6 +4906,7 @@
     "original": "体·身体·躰·軀"
   },
   {
+    "id": 174,
     "koreans": ["빌리다, 꾸다"],
     "pronunciation": "か-りる",
     "level": "N5",
@@ -4761,6 +4935,7 @@
     "original": "借りる"
   },
   {
+    "id": 175,
     "koreans": ["가볍다"],
     "pronunciation": "かる-い",
     "level": "N5",
@@ -4789,6 +4964,7 @@
     "original": "軽い"
   },
   {
+    "id": 176,
     "koreans": ["하천, 강, 내"],
     "pronunciation": "かわ",
     "level": "N5",
@@ -4817,6 +4993,7 @@
     "original": "川·河"
   },
   {
+    "id": 177,
     "koreans": ["귀엽다, 사랑스럽다", "작다", "사랑하고 있다"],
     "pronunciation": "かわい-い",
     "level": "N5",
@@ -4845,6 +5022,7 @@
     "original": "可愛い"
   },
   {
+    "id": 178,
     "koreans": ["한자"],
     "pronunciation": "かんじ",
     "level": "N5",
@@ -4873,6 +5051,7 @@
     "original": "漢字"
   },
   {
+    "id": 179,
     "koreans": ["외국인"],
     "pronunciation": "がいこくじん",
     "level": "N5",
@@ -4901,6 +5080,7 @@
     "original": "外国人"
   },
   {
+    "id": 180,
     "koreans": ["학생, 특히, 대학생"],
     "pronunciation": "がくせい",
     "level": "N5",
@@ -4929,6 +5109,7 @@
     "original": "学生"
   },
   {
+    "id": 181,
     "koreans": ["학교"],
     "pronunciation": "がっこう",
     "level": "N5",
@@ -4957,6 +5138,7 @@
     "original": "学校"
   },
   {
+    "id": 182,
     "koreans": ["나무", "수목", "재목"],
     "pronunciation": "き",
     "level": "N5",
@@ -4985,6 +5167,7 @@
     "original": "木·樹"
   },
   {
+    "id": 183,
     "koreans": ["노랗다", "목소리가 새되다"],
     "pronunciation": "きいろ-い",
     "level": "N5",
@@ -5013,6 +5196,7 @@
     "original": "黄色い"
   },
   {
+    "id": 184,
     "koreans": ["꺼지다", "스러지다, 사라지다", "없어지다"],
     "pronunciation": "き-える",
     "level": "N5",
@@ -5041,6 +5225,7 @@
     "original": "消える"
   },
   {
+    "id": 185,
     "koreans": [
       "듣다",
       "희망·요구·명령·가르침 따위를 듣고서 납득하다, 알아듣다",
@@ -5073,6 +5258,7 @@
     "original": "聞く"
   },
   {
+    "id": 186,
     "koreans": ["북", "북쪽", "북풍"],
     "pronunciation": "きた",
     "level": "N5",
@@ -5101,6 +5287,7 @@
     "original": "北"
   },
   {
+    "id": 187,
     "koreans": ["더럽다", "불결하다", "꾀죄죄하다, 추레하다"],
     "pronunciation": "きたな-い",
     "level": "N5",
@@ -5129,6 +5316,7 @@
     "original": "汚い·穢い"
   },
   {
+    "id": 188,
     "koreans": [
       "찻집, 카페, 커피∙홍차 등 음료나 가벼운 식사를 제공하는 음식점."
     ],
@@ -5159,6 +5347,7 @@
     "original": "喫茶店"
   },
   {
+    "id": 189,
     "koreans": ["수표, 어음", "‘郵便切手·商品切手’의 준말"],
     "pronunciation": "きって",
     "level": "N5",
@@ -5187,6 +5376,7 @@
     "original": "切手"
   },
   {
+    "id": 190,
     "koreans": ["표"],
     "pronunciation": "きっぷ",
     "level": "N5",
@@ -5215,6 +5405,7 @@
     "original": "切符"
   },
   {
+    "id": 191,
     "koreans": ["어제"],
     "pronunciation": "きのう",
     "level": "N5",
@@ -5243,6 +5434,7 @@
     "original": "昨日"
   },
   {
+    "id": 192,
     "koreans": ["구, 아홉"],
     "pronunciation": "きゅう",
     "level": "N5",
@@ -5271,6 +5463,7 @@
     "original": "九"
   },
   {
+    "id": 193,
     "koreans": ["9엔"],
     "pronunciation": "きゅうえん",
     "level": "N5",
@@ -5278,6 +5471,7 @@
     "original": "九円"
   },
   {
+    "id": 194,
     "koreans": ["9회"],
     "pronunciation": "きゅうかい",
     "level": "N5",
@@ -5306,6 +5500,7 @@
     "original": "九回"
   },
   {
+    "id": 195,
     "koreans": ["9층"],
     "pronunciation": "きゅうかい",
     "level": "N5",
@@ -5313,6 +5508,7 @@
     "original": "九階"
   },
   {
+    "id": 196,
     "koreans": ["9개"],
     "pronunciation": "きゅうこ",
     "level": "N5",
@@ -5320,6 +5516,7 @@
     "original": "九個"
   },
   {
+    "id": 197,
     "koreans": ["9명"],
     "pronunciation": "きゅうにん",
     "level": "N5",
@@ -5342,6 +5539,7 @@
     "original": "九人"
   },
   {
+    "id": 198,
     "koreans": ["9년"],
     "pronunciation": "きゅうねん",
     "level": "N5",
@@ -5363,6 +5561,7 @@
     "original": "九年"
   },
   {
+    "id": 199,
     "koreans": ["아홉 잔"],
     "pronunciation": "きゅうはい",
     "level": "N5",
@@ -5376,6 +5575,7 @@
     "original": "九杯"
   },
   {
+    "id": 200,
     "koreans": ["9배"],
     "pronunciation": "きゅうばい",
     "level": "N5",
@@ -5383,6 +5583,7 @@
     "original": "九倍"
   },
   {
+    "id": 201,
     "koreans": ["9번"],
     "pronunciation": "きゅうばん",
     "level": "N5",
@@ -5395,6 +5596,7 @@
     "original": "九番"
   },
   {
+    "id": 202,
     "koreans": ["9마리"],
     "pronunciation": "きゅうひき",
     "level": "N5",
@@ -5411,6 +5613,7 @@
     "original": "九匹"
   },
   {
+    "id": 203,
     "koreans": ["9분"],
     "pronunciation": "きゅうふん",
     "level": "N5",
@@ -5439,6 +5642,7 @@
     "original": "九分"
   },
   {
+    "id": 204,
     "koreans": ["9자루"],
     "pronunciation": "きゅうほん",
     "level": "N5",
@@ -5451,6 +5655,7 @@
     "original": "九本"
   },
   {
+    "id": 205,
     "koreans": ["9장"],
     "pronunciation": "きゅうまい",
     "level": "N5",
@@ -5464,6 +5669,7 @@
     "original": "九枚"
   },
   {
+    "id": 206,
     "koreans": ["오늘", "금일, →あした·きのう", "같은 날짜, 이 날"],
     "pronunciation": "きょう",
     "level": "N5",
@@ -5492,6 +5698,7 @@
     "original": "今日"
   },
   {
+    "id": 207,
     "koreans": ["교실", "대학 연구실", "강습"],
     "pronunciation": "きょうしつ",
     "level": "N5",
@@ -5520,6 +5727,7 @@
     "original": "教室"
   },
   {
+    "id": 208,
     "koreans": ["형제, 동기", "→きょうだいぶん", "친구"],
     "pronunciation": "きょうだい",
     "level": "N5",
@@ -5548,6 +5756,7 @@
     "original": "兄弟"
   },
   {
+    "id": 209,
     "koreans": ["거년, 지난해, 작년"],
     "pronunciation": "きょねん",
     "level": "N5",
@@ -5576,6 +5785,7 @@
     "original": "去年"
   },
   {
+    "id": 210,
     "koreans": [
       "싫음, 마음에 들지 않음",
       "…한 경향이 있다, …한 혐의가 있다",
@@ -5608,6 +5818,7 @@
     "original": "嫌い"
   },
   {
+    "id": 211,
     "koreans": ["고움, 예쁨", "깨끗함", "청결함, 말끔함"],
     "pronunciation": "きれい",
     "level": "N5",
@@ -5636,6 +5847,7 @@
     "original": "奇麗·綺麗"
   },
   {
+    "id": 212,
     "koreans": ["금요일"],
     "pronunciation": "きんようび",
     "level": "N5",
@@ -5664,6 +5876,7 @@
     "original": "金曜日"
   },
   {
+    "id": 213,
     "koreans": ["우육, 쇠고기"],
     "pronunciation": "ぎゅうにく",
     "level": "N5",
@@ -5692,6 +5905,7 @@
     "original": "牛肉"
   },
   {
+    "id": 214,
     "koreans": ["우유"],
     "pronunciation": "ぎゅうにゅう",
     "level": "N5",
@@ -5720,6 +5934,7 @@
     "original": "牛乳"
   },
   {
+    "id": 215,
     "koreans": ["은행"],
     "pronunciation": "ぎんこう",
     "level": "N5",
@@ -5748,6 +5963,7 @@
     "original": "銀行"
   },
   {
+    "id": 216,
     "koreans": ["구월"],
     "pronunciation": "くがつ",
     "level": "N5",
@@ -5776,6 +5992,7 @@
     "original": "九月"
   },
   {
+    "id": 217,
     "koreans": ["9시"],
     "pronunciation": "くじ",
     "level": "N5",
@@ -5804,6 +6021,7 @@
     "original": "九時"
   },
   {
+    "id": 218,
     "koreans": ["약", "병 치료제", "유익, 도움"],
     "pronunciation": "くすり",
     "level": "N5",
@@ -5832,6 +6050,7 @@
     "original": "薬"
   },
   {
+    "id": 219,
     "koreans": ["과실, 과일"],
     "pronunciation": "くだもの",
     "level": "N5",
@@ -5860,6 +6079,7 @@
     "original": "果物"
   },
   {
+    "id": 220,
     "koreans": ["입", "아가리", "말"],
     "pronunciation": "くち",
     "level": "N5",
@@ -5888,6 +6108,7 @@
     "original": "口"
   },
   {
+    "id": 221,
     "koreans": ["신, 신발, 구두"],
     "pronunciation": "くつ",
     "level": "N5",
@@ -5916,6 +6137,7 @@
     "original": "靴·沓·履"
   },
   {
+    "id": 222,
     "koreans": ["양말"],
     "pronunciation": "くつした",
     "level": "N5",
@@ -5944,6 +6166,7 @@
     "original": "靴下·沓下"
   },
   {
+    "id": 223,
     "koreans": ["나라", "국가", "독립된 하나의 세계"],
     "pronunciation": "くに",
     "level": "N5",
@@ -5972,6 +6195,7 @@
     "original": "国"
   },
   {
+    "id": 224,
     "koreans": ["9명"],
     "pronunciation": "くにん",
     "level": "N5",
@@ -5994,6 +6218,7 @@
     "original": "九人"
   },
   {
+    "id": 225,
     "koreans": ["지위, 계급", "품격, 품위", "정도, 만큼"],
     "pronunciation": "くらい",
     "level": "N5",
@@ -6022,6 +6247,7 @@
     "original": "位"
   },
   {
+    "id": 226,
     "koreans": ["어둡다", "밝지 않다", "희망이 없다"],
     "pronunciation": "くら-い",
     "level": "N5",
@@ -6050,6 +6276,7 @@
     "original": "暗い"
   },
   {
+    "id": 227,
     "koreans": ["오다", "이리로 오다, 다가오다", "일어나다, 생기다"],
     "pronunciation": "くる",
     "level": "N5",
@@ -6078,6 +6305,7 @@
     "original": "来る"
   },
   {
+    "id": 228,
     "koreans": ["차륜, 수레바퀴", "수레의 총칭, 차", "윤형, 바퀴 모양"],
     "pronunciation": "くるま",
     "level": "N5",
@@ -6106,6 +6334,7 @@
     "original": "車"
   },
   {
+    "id": 229,
     "koreans": ["검다", "까맣다", "볕에 타 있다"],
     "pronunciation": "くろ-い",
     "level": "N5",
@@ -6134,6 +6363,7 @@
     "original": "黒い"
   },
   {
+    "id": 230,
     "koreans": ["→くらい"],
     "pronunciation": "ぐらい",
     "level": "N5",
@@ -6162,6 +6392,7 @@
     "original": "位"
   },
   {
+    "id": 231,
     "koreans": ["경관, ‘警察官’의 준말"],
     "pronunciation": "けいかん",
     "level": "N5",
@@ -6190,6 +6421,7 @@
     "original": "警官"
   },
   {
+    "id": 232,
     "koreans": ["오늘 아침"],
     "pronunciation": "けさ",
     "level": "N5",
@@ -6218,6 +6450,7 @@
     "original": "今朝"
   },
   {
+    "id": 233,
     "koreans": ["끄다", "불타는 것을 죽이다", "스위치·고동 등을 틀어 멈추다"],
     "pronunciation": "け-す",
     "level": "N5",
@@ -6246,6 +6479,7 @@
     "original": "消す"
   },
   {
+    "id": 234,
     "koreans": ["결혼"],
     "pronunciation": "けっこん",
     "level": "N5",
@@ -6274,6 +6508,7 @@
     "original": "結婚"
   },
   {
+    "id": 235,
     "koreans": ["월요일"],
     "pronunciation": "げつようび",
     "level": "N5",
@@ -6302,6 +6537,7 @@
     "original": "月曜日"
   },
   {
+    "id": 236,
     "koreans": ["원기, 기력", "만물 생성의 근원이 되는 정기"],
     "pronunciation": "げんき",
     "level": "N5",
@@ -6330,6 +6566,7 @@
     "original": "元気"
   },
   {
+    "id": 237,
     "koreans": ["공원"],
     "pronunciation": "こうえん",
     "level": "N5",
@@ -6358,6 +6595,7 @@
     "original": "公園"
   },
   {
+    "id": 238,
     "koreans": ["홍차"],
     "pronunciation": "こうちゃ",
     "level": "N5",
@@ -6386,6 +6624,7 @@
     "original": "紅茶"
   },
   {
+    "id": 239,
     "koreans": ["‘交番所’의 준말", "교번, 번을 갈아 듦"],
     "pronunciation": "こうばん",
     "level": "N5",
@@ -6414,6 +6653,7 @@
     "original": "交番"
   },
   {
+    "id": 240,
     "koreans": ["소리", "한자의 음"],
     "pronunciation": "こえ",
     "level": "N5",
@@ -6442,6 +6682,7 @@
     "original": "声"
   },
   {
+    "id": 241,
     "koreans": ["여기", "이, 이제", "이 때"],
     "pronunciation": "ここ",
     "level": "N5",
@@ -6470,6 +6711,7 @@
     "original": "此処·此所"
   },
   {
+    "id": 242,
     "koreans": ["구일, 아흐렛 날"],
     "pronunciation": "ここのか",
     "level": "N5",
@@ -6498,6 +6740,7 @@
     "original": "九日"
   },
   {
+    "id": 243,
     "koreans": ["대답하다, 해답하다"],
     "pronunciation": "こた-える",
     "level": "N5",
@@ -6523,6 +6766,7 @@
     "original": "答える"
   },
   {
+    "id": 244,
     "koreans": ["이쪽", "이 방향", "여기, 이곳"],
     "pronunciation": "こちら",
     "level": "N5",
@@ -6551,6 +6795,7 @@
     "original": "此方"
   },
   {
+    "id": 245,
     "koreans": ["저야말로"],
     "pronunciation": "こちらこそ",
     "level": "N5",
@@ -6579,6 +6824,7 @@
     "original": null
   },
   {
+    "id": 246,
     "koreans": ["올해, 금년"],
     "pronunciation": "ことし",
     "level": "N5",
@@ -6607,6 +6853,7 @@
     "original": "今年"
   },
   {
+    "id": 247,
     "koreans": ["아이", "자식, 아들딸", "생각이 모자람, 또, 그러한 사람"],
     "pronunciation": "こども",
     "level": "N5",
@@ -6635,6 +6882,7 @@
     "original": "子ども·子供"
   },
   {
+    "id": 248,
     "koreans": ["이", "최근의, 요"],
     "pronunciation": "この",
     "level": "N5",
@@ -6663,6 +6911,7 @@
     "original": "此の"
   },
   {
+    "id": 249,
     "koreans": ["곤란하다", "괴로움을 겪다, 시달리다", "난처하다"],
     "pronunciation": "こま-る",
     "level": "N5",
@@ -6691,6 +6940,7 @@
     "original": "困る"
   },
   {
+    "id": 250,
     "koreans": [
       "이것, 이",
       "자기가 하고 있는 범위내의 일",
@@ -6723,6 +6973,7 @@
     "original": "此れ·之·是"
   },
   {
+    "id": 251,
     "koreans": ["금월, 이달"],
     "pronunciation": "こんげつ",
     "level": "N5",
@@ -6751,6 +7002,7 @@
     "original": "今月"
   },
   {
+    "id": 252,
     "koreans": ["금주, 이번 주"],
     "pronunciation": "こんしゅう",
     "level": "N5",
@@ -6779,6 +7031,7 @@
     "original": "今週"
   },
   {
+    "id": 253,
     "koreans": ["이러한, 이와 같은"],
     "pronunciation": "こんな",
     "level": "N5",
@@ -6807,6 +7060,7 @@
     "original": null
   },
   {
+    "id": 254,
     "koreans": ["안녕하십니까, 안녕하세요"],
     "pronunciation": "こんにちは",
     "level": "N5",
@@ -6835,6 +7089,7 @@
     "original": "今日は"
   },
   {
+    "id": 255,
     "koreans": ["오늘 밤"],
     "pronunciation": "こんばん",
     "level": "N5",
@@ -6863,6 +7118,7 @@
     "original": "今晩"
   },
   {
+    "id": 256,
     "koreans": ["안녕하십니까, 안녕하세요"],
     "pronunciation": "こんばんは",
     "level": "N5",
@@ -6891,6 +7147,7 @@
     "original": "今晩は"
   },
   {
+    "id": 257,
     "koreans": ["오", "다섯", "다섯째, 제5위"],
     "pronunciation": "ご",
     "level": "N5",
@@ -6919,6 +7176,7 @@
     "original": "五"
   },
   {
+    "id": 258,
     "koreans": ["5엔"],
     "pronunciation": "ごえん",
     "level": "N5",
@@ -6947,6 +7205,7 @@
     "original": "五円"
   },
   {
+    "id": 259,
     "koreans": ["5층"],
     "pronunciation": "ごかい",
     "level": "N5",
@@ -6975,6 +7234,7 @@
     "original": "五階"
   },
   {
+    "id": 260,
     "koreans": ["5회"],
     "pronunciation": "ごかい",
     "level": "N5",
@@ -7003,6 +7263,7 @@
     "original": "五回"
   },
   {
+    "id": 261,
     "koreans": ["오월"],
     "pronunciation": "ごがつ",
     "level": "N5",
@@ -7031,6 +7292,7 @@
     "original": "五月"
   },
   {
+    "id": 262,
     "koreans": ["5개"],
     "pronunciation": "ごこ",
     "level": "N5",
@@ -7059,6 +7321,7 @@
     "original": "五個"
   },
   {
+    "id": 263,
     "koreans": ["오후"],
     "pronunciation": "ごご",
     "level": "N5",
@@ -7087,6 +7350,7 @@
     "original": "午後·午后"
   },
   {
+    "id": 264,
     "koreans": ["오시", "다섯 시", "계절이 변하는 시기"],
     "pronunciation": "ごじ",
     "level": "N5",
@@ -7115,6 +7379,7 @@
     "original": "五時"
   },
   {
+    "id": 265,
     "koreans": ["오전, 상오"],
     "pronunciation": "ごぜん",
     "level": "N5",
@@ -7143,6 +7408,7 @@
     "original": "午前"
   },
   {
+    "id": 266,
     "koreans": ["잘 먹었습니다"],
     "pronunciation": "ごちそうさまでした",
     "level": "N5",
@@ -7165,6 +7431,7 @@
     "original": null
   },
   {
+    "id": 267,
     "koreans": ["5명"],
     "pronunciation": "ごにん",
     "level": "N5",
@@ -7193,6 +7460,7 @@
     "original": "五人"
   },
   {
+    "id": 268,
     "koreans": ["5년"],
     "pronunciation": "ごねん",
     "level": "N5",
@@ -7221,6 +7489,7 @@
     "original": "五年"
   },
   {
+    "id": 269,
     "koreans": ["다섯 잔"],
     "pronunciation": "ごはい",
     "level": "N5",
@@ -7245,6 +7514,7 @@
     "original": "五杯"
   },
   {
+    "id": 270,
     "koreans": ["‘めし·食事’의 공손한 말씨"],
     "pronunciation": "ごはん",
     "level": "N5",
@@ -7273,6 +7543,7 @@
     "original": "御飯"
   },
   {
+    "id": 271,
     "koreans": ["5배"],
     "pronunciation": "ごばい",
     "level": "N5",
@@ -7301,6 +7572,7 @@
     "original": "五倍"
   },
   {
+    "id": 272,
     "koreans": ["5번"],
     "pronunciation": "ごばん",
     "level": "N5",
@@ -7329,6 +7601,7 @@
     "original": "五番"
   },
   {
+    "id": 273,
     "koreans": ["5마리"],
     "pronunciation": "ごひき",
     "level": "N5",
@@ -7357,6 +7630,7 @@
     "original": "五匹"
   },
   {
+    "id": 274,
     "koreans": ["5분"],
     "pronunciation": "ごふん",
     "level": "N5",
@@ -7385,6 +7659,7 @@
     "original": "五分"
   },
   {
+    "id": 275,
     "koreans": ["5자루"],
     "pronunciation": "ごほん",
     "level": "N5",
@@ -7413,6 +7688,7 @@
     "original": "五本"
   },
   {
+    "id": 276,
     "koreans": ["5장"],
     "pronunciation": "ごまい",
     "level": "N5",
@@ -7441,6 +7717,7 @@
     "original": "五枚"
   },
   {
+    "id": 277,
     "koreans": ["미안합니다"],
     "pronunciation": "ごめんなさい",
     "level": "N5",
@@ -7469,6 +7746,7 @@
     "original": null
   },
   {
+    "id": 278,
     "koreans": ["돈지갑"],
     "pronunciation": "さいふ",
     "level": "N5",
@@ -7497,6 +7775,7 @@
     "original": "財布"
   },
   {
+    "id": 279,
     "koreans": ["물고기, 생선"],
     "pronunciation": "さかな",
     "level": "N5",
@@ -7525,6 +7804,7 @@
     "original": "魚"
   },
   {
+    "id": 280,
     "koreans": ["앞", "선두", "전방"],
     "pronunciation": "さき",
     "level": "N5",
@@ -7553,6 +7833,7 @@
     "original": "先"
   },
   {
+    "id": 281,
     "koreans": ["피다"],
     "pronunciation": "さ-く",
     "level": "N5",
@@ -7581,6 +7862,7 @@
     "original": "咲く"
   },
   {
+    "id": 282,
     "koreans": [
       "작문, 글짓기",
       "표현만은 좋으나 실질이 따르지 않는 것, 또, 그런 글"
@@ -7612,6 +7894,7 @@
     "original": "作文"
   },
   {
+    "id": 283,
     "koreans": ["춥다, 차다", "오싹하다", "가난하다"],
     "pronunciation": "さむ-い",
     "level": "N5",
@@ -7640,6 +7923,7 @@
     "original": "寒い"
   },
   {
+    "id": 284,
     "koreans": ["안녕히 가십시오, 안녕히 가세요.", "그러면, 그렇다면."],
     "pronunciation": "さようなら",
     "level": "N5",
@@ -7652,6 +7936,7 @@
     "original": "左様なら"
   },
   {
+    "id": 285,
     "koreans": ["셋", "세 번째", "三味線에서, 가장 음이 높은 줄"],
     "pronunciation": "さん",
     "level": "N5",
@@ -7680,6 +7965,7 @@
     "original": "三"
   },
   {
+    "id": 286,
     "koreans": ["3엔"],
     "pronunciation": "さんえん",
     "level": "N5",
@@ -7708,6 +7994,7 @@
     "original": "三円"
   },
   {
+    "id": 287,
     "koreans": ["3회"],
     "pronunciation": "さんかい",
     "level": "N5",
@@ -7736,6 +8023,7 @@
     "original": "三回"
   },
   {
+    "id": 288,
     "koreans": ["3층"],
     "pronunciation": "さんかい",
     "level": "N5",
@@ -7764,6 +8052,7 @@
     "original": "三階"
   },
   {
+    "id": 289,
     "koreans": ["3월"],
     "pronunciation": "さんがつ",
     "level": "N5",
@@ -7792,6 +8081,7 @@
     "original": "三月"
   },
   {
+    "id": 290,
     "koreans": ["3개"],
     "pronunciation": "さんこ",
     "level": "N5",
@@ -7820,6 +8110,7 @@
     "original": "三個"
   },
   {
+    "id": 291,
     "koreans": [
       "오후의 간식, 오후 3시쯤에 먹는 간식",
       "중요한 세 시기",
@@ -7852,6 +8143,7 @@
     "original": "三時"
   },
   {
+    "id": 292,
     "koreans": ["31일"],
     "pronunciation": "さんじゅういちにち",
     "level": "N5",
@@ -7880,6 +8172,7 @@
     "original": "31日"
   },
   {
+    "id": 293,
     "koreans": ["30일"],
     "pronunciation": "さんじゅうにち",
     "level": "N5",
@@ -7908,6 +8201,7 @@
     "original": "30日"
   },
   {
+    "id": 294,
     "koreans": ["삼인, 세 사람"],
     "pronunciation": "さんにん",
     "level": "N5",
@@ -7936,6 +8230,7 @@
     "original": "三人"
   },
   {
+    "id": 295,
     "koreans": ["삼년"],
     "pronunciation": "さんねん",
     "level": "N5",
@@ -7964,6 +8259,7 @@
     "original": "三年"
   },
   {
+    "id": 296,
     "koreans": ["3배"],
     "pronunciation": "さんばい",
     "level": "N5",
@@ -7992,6 +8288,7 @@
     "original": "三倍"
   },
   {
+    "id": 297,
     "koreans": ["세 잔, 석 잔"],
     "pronunciation": "さんばい",
     "level": "N5",
@@ -8020,6 +8317,7 @@
     "original": "三杯"
   },
   {
+    "id": 298,
     "koreans": ["셋, 세 번", "세 번째"],
     "pronunciation": "さんばん",
     "level": "N5",
@@ -8048,6 +8346,7 @@
     "original": "三番"
   },
   {
+    "id": 299,
     "koreans": ["3마리"],
     "pronunciation": "さんびき",
     "level": "N5",
@@ -8073,6 +8372,7 @@
     "original": "三匹"
   },
   {
+    "id": 300,
     "koreans": ["3분"],
     "pronunciation": "さんぷん",
     "level": "N5",
@@ -8101,6 +8401,7 @@
     "original": "三分"
   },
   {
+    "id": 301,
     "koreans": ["세 자루, 세 대, 세 개"],
     "pronunciation": "さんぼん",
     "level": "N5",
@@ -8129,6 +8430,7 @@
     "original": "三本"
   },
   {
+    "id": 302,
     "koreans": ["산보, 산책"],
     "pronunciation": "さんぽ",
     "level": "N5",
@@ -8157,6 +8459,7 @@
     "original": "散歩"
   },
   {
+    "id": 303,
     "koreans": [
       "석 장",
       "생선의 머리를 떼고 등뼈를 따라 칼집을 내어 뼈와 두 조각의 살로 뜨는 일"
@@ -8188,6 +8491,7 @@
     "original": "三枚"
   },
   {
+    "id": 304,
     "koreans": ["잡지", "잡다한 사항을 쓴 책"],
     "pronunciation": "ざっし",
     "level": "N5",
@@ -8216,6 +8520,7 @@
     "original": "雑誌"
   },
   {
+    "id": 305,
     "koreans": ["사, 넷"],
     "pronunciation": "し",
     "level": "N5",
@@ -8244,6 +8549,7 @@
     "original": "四"
   },
   {
+    "id": 306,
     "koreans": ["소금, 식염", "짠맛의 정도, 간", "소금절이"],
     "pronunciation": "しお",
     "level": "N5",
@@ -8272,6 +8578,7 @@
     "original": "塩"
   },
   {
+    "id": 307,
     "koreans": ["사월, →うづき"],
     "pronunciation": "しがつ",
     "level": "N5",
@@ -8300,6 +8607,7 @@
     "original": "四月"
   },
   {
+    "id": 308,
     "koreans": ["일", "직업, 업무", "힘이 작용해서 물체를 움직이게 함"],
     "pronunciation": "しごと",
     "level": "N5",
@@ -8328,6 +8636,7 @@
     "original": "仕事·為事"
   },
   {
+    "id": 309,
     "koreans": ["조용한 모양·상태"],
     "pronunciation": "しずか",
     "level": "N5",
@@ -8356,6 +8665,7 @@
     "original": "静か·閑か·寂か"
   },
   {
+    "id": 310,
     "koreans": ["아래, 밑", "하부, 밑부분", "예비의"],
     "pronunciation": "した",
     "level": "N5",
@@ -8384,6 +8694,7 @@
     "original": "下"
   },
   {
+    "id": 311,
     "koreans": ["칠, 일곱"],
     "pronunciation": "しち",
     "level": "N5",
@@ -8412,6 +8723,7 @@
     "original": "七"
   },
   {
+    "id": 312,
     "koreans": ["칠월"],
     "pronunciation": "しちがつ",
     "level": "N5",
@@ -8440,6 +8752,7 @@
     "original": "七月"
   },
   {
+    "id": 313,
     "koreans": ["7시"],
     "pronunciation": "しちじ",
     "level": "N5",
@@ -8468,6 +8781,7 @@
     "original": "七時"
   },
   {
+    "id": 314,
     "koreans": ["7명"],
     "pronunciation": "しちにん",
     "level": "N5",
@@ -8496,6 +8810,7 @@
     "original": "七人"
   },
   {
+    "id": 315,
     "koreans": ["7년"],
     "pronunciation": "しちねん",
     "level": "N5",
@@ -8524,6 +8839,7 @@
     "original": "七年"
   },
   {
+    "id": 316,
     "koreans": ["7분"],
     "pronunciation": "しちふん",
     "level": "N5",
@@ -8552,6 +8868,7 @@
     "original": "七分"
   },
   {
+    "id": 317,
     "koreans": ["7장"],
     "pronunciation": "しちまい",
     "level": "N5",
@@ -8566,6 +8883,7 @@
     "original": "七枚"
   },
   {
+    "id": 318,
     "koreans": ["실례합니다, 실례하겠습니다"],
     "pronunciation": "しつれいします",
     "level": "N5",
@@ -8588,6 +8906,7 @@
     "original": "失礼します"
   },
   {
+    "id": 319,
     "koreans": ["죽다", "숨이 끊어지다", "활동이 멈추다, 자다"],
     "pronunciation": "し-ぬ",
     "level": "N5",
@@ -8613,6 +8932,7 @@
     "original": "死ぬ"
   },
   {
+    "id": 320,
     "koreans": ["꼭 닫히다"],
     "pronunciation": "しま-る",
     "level": "N5",
@@ -8620,6 +8940,7 @@
     "original": "閉(ま)る"
   },
   {
+    "id": 321,
     "koreans": ["닫다"],
     "pronunciation": "し-める",
     "level": "N5",
@@ -8648,6 +8969,7 @@
     "original": "閉める"
   },
   {
+    "id": 322,
     "koreans": ["죄다", "조르다, 또, 매다", "다잡다"],
     "pronunciation": "し-める",
     "level": "N5",
@@ -8676,6 +8998,7 @@
     "original": "締める"
   },
   {
+    "id": 323,
     "koreans": ["사진"],
     "pronunciation": "しゃしん",
     "level": "N5",
@@ -8704,6 +9027,7 @@
     "original": "写真"
   },
   {
+    "id": 324,
     "koreans": ["숙제"],
     "pronunciation": "しゅくだい",
     "level": "N5",
@@ -8732,6 +9056,7 @@
     "original": "宿題"
   },
   {
+    "id": 325,
     "koreans": ["식당, →じきどう"],
     "pronunciation": "しょくどう",
     "level": "N5",
@@ -8760,6 +9085,7 @@
     "original": "食堂"
   },
   {
+    "id": 326,
     "koreans": ["희다"],
     "pronunciation": "しろ-い",
     "level": "N5",
@@ -8788,6 +9114,7 @@
     "original": "白い"
   },
   {
+    "id": 327,
     "koreans": ["신문"],
     "pronunciation": "しんぶん",
     "level": "N5",
@@ -8816,6 +9143,7 @@
     "original": "新聞"
   },
   {
+    "id": 328,
     "koreans": ["시간, 때, 시각"],
     "pronunciation": "じかん",
     "level": "N5",
@@ -8844,6 +9172,7 @@
     "original": "時間"
   },
   {
+    "id": 329,
     "koreans": [
       "사서, 사전.",
       "워드 프로세서‧자동 번역기 등에서 한자∙숙어∙문법 등을 등록해 둔 파일"
@@ -8875,6 +9204,7 @@
     "original": "辞書"
   },
   {
+    "id": 330,
     "koreans": ["10회"],
     "pronunciation": "じっかい",
     "level": "N5",
@@ -8903,6 +9233,7 @@
     "original": "十回"
   },
   {
+    "id": 331,
     "koreans": ["10층"],
     "pronunciation": "じっかい",
     "level": "N5",
@@ -8928,6 +9259,7 @@
     "original": "十階"
   },
   {
+    "id": 332,
     "koreans": ["10개"],
     "pronunciation": "じっこ",
     "level": "N5",
@@ -8956,6 +9288,7 @@
     "original": "十個"
   },
   {
+    "id": 333,
     "koreans": ["열 잔"],
     "pronunciation": "じっぱい",
     "level": "N5",
@@ -8963,6 +9296,7 @@
     "original": "十杯"
   },
   {
+    "id": 334,
     "koreans": ["10마리"],
     "pronunciation": "じっぴき",
     "level": "N5",
@@ -8991,6 +9325,7 @@
     "original": "十匹"
   },
   {
+    "id": 335,
     "koreans": ["10분"],
     "pronunciation": "じっぷん",
     "level": "N5",
@@ -9019,6 +9354,7 @@
     "original": "十分"
   },
   {
+    "id": 336,
     "koreans": ["10자루"],
     "pronunciation": "じっぽん",
     "level": "N5",
@@ -9047,6 +9383,7 @@
     "original": "十本"
   },
   {
+    "id": 337,
     "koreans": ["십", "열", "전부, 전체"],
     "pronunciation": "じゅう",
     "level": "N5",
@@ -9075,6 +9412,7 @@
     "original": "十·拾"
   },
   {
+    "id": 338,
     "koreans": ["11월, 동짓달"],
     "pronunciation": "じゅういちがつ",
     "level": "N5",
@@ -9091,6 +9429,7 @@
     "original": "十一月"
   },
   {
+    "id": 339,
     "koreans": ["11시"],
     "pronunciation": "じゅういちじ",
     "level": "N5",
@@ -9119,6 +9458,7 @@
     "original": "十一時"
   },
   {
+    "id": 340,
     "koreans": ["10엔"],
     "pronunciation": "じゅうえん",
     "level": "N5",
@@ -9147,6 +9487,7 @@
     "original": "十円"
   },
   {
+    "id": 341,
     "koreans": ["시월"],
     "pronunciation": "じゅうがつ",
     "level": "N5",
@@ -9175,6 +9516,7 @@
     "original": "十月"
   },
   {
+    "id": 342,
     "koreans": ["19일"],
     "pronunciation": "じゅうくにち",
     "level": "N5",
@@ -9203,6 +9545,7 @@
     "original": "19日"
   },
   {
+    "id": 343,
     "koreans": ["15일"],
     "pronunciation": "じゅうごにち",
     "level": "N5",
@@ -9231,6 +9574,7 @@
     "original": "15日"
   },
   {
+    "id": 344,
     "koreans": ["13일"],
     "pronunciation": "じゅうさんにち",
     "level": "N5",
@@ -9259,6 +9603,7 @@
     "original": "13日"
   },
   {
+    "id": 345,
     "koreans": ["17일"],
     "pronunciation": "じゅうしちにち",
     "level": "N5",
@@ -9287,6 +9632,7 @@
     "original": "17日"
   },
   {
+    "id": 346,
     "koreans": ["10시"],
     "pronunciation": "じゅうじ",
     "level": "N5",
@@ -9315,6 +9661,7 @@
     "original": "十時"
   },
   {
+    "id": 347,
     "koreans": ["12월, 섣달"],
     "pronunciation": "じゅうにがつ",
     "level": "N5",
@@ -9343,6 +9690,7 @@
     "original": "十二月"
   },
   {
+    "id": 348,
     "koreans": ["12시"],
     "pronunciation": "じゅうにじ",
     "level": "N5",
@@ -9371,6 +9719,7 @@
     "original": "十二時"
   },
   {
+    "id": 349,
     "koreans": ["12일"],
     "pronunciation": "じゅうににち",
     "level": "N5",
@@ -9399,6 +9748,7 @@
     "original": "12日"
   },
   {
+    "id": 350,
     "koreans": ["10명"],
     "pronunciation": "じゅうにん",
     "level": "N5",
@@ -9427,6 +9777,7 @@
     "original": "十人"
   },
   {
+    "id": 351,
     "koreans": ["10년"],
     "pronunciation": "じゅうねん",
     "level": "N5",
@@ -9455,6 +9806,7 @@
     "original": "十年"
   },
   {
+    "id": 352,
     "koreans": ["18일"],
     "pronunciation": "じゅうはちにち",
     "level": "N5",
@@ -9483,6 +9835,7 @@
     "original": "18日"
   },
   {
+    "id": 353,
     "koreans": ["10배"],
     "pronunciation": "じゅうばい",
     "level": "N5",
@@ -9511,6 +9864,7 @@
     "original": "十倍"
   },
   {
+    "id": 354,
     "koreans": ["10번"],
     "pronunciation": "じゅうばん",
     "level": "N5",
@@ -9539,6 +9893,7 @@
     "original": "十番"
   },
   {
+    "id": 355,
     "koreans": ["10장"],
     "pronunciation": "じゅうまい",
     "level": "N5",
@@ -9563,6 +9918,7 @@
     "original": "十枚"
   },
   {
+    "id": 356,
     "koreans": ["14일"],
     "pronunciation": "じゅうよっか",
     "level": "N5",
@@ -9591,6 +9947,7 @@
     "original": "14日"
   },
   {
+    "id": 357,
     "koreans": ["16일"],
     "pronunciation": "じゅうろくにち",
     "level": "N5",
@@ -9619,6 +9976,7 @@
     "original": "16日"
   },
   {
+    "id": 358,
     "koreans": ["10층"],
     "pronunciation": "じゅっかい",
     "level": "N5",
@@ -9644,6 +10002,7 @@
     "original": "十階"
   },
   {
+    "id": 359,
     "koreans": ["10회"],
     "pronunciation": "じゅっかい",
     "level": "N5",
@@ -9672,6 +10031,7 @@
     "original": "十回"
   },
   {
+    "id": 360,
     "koreans": ["10개"],
     "pronunciation": "じゅっこ",
     "level": "N5",
@@ -9700,6 +10060,7 @@
     "original": "十個"
   },
   {
+    "id": 361,
     "koreans": ["열 잔"],
     "pronunciation": "じゅっぱい",
     "level": "N5",
@@ -9707,6 +10068,7 @@
     "original": "十杯"
   },
   {
+    "id": 362,
     "koreans": ["10마리"],
     "pronunciation": "じゅっぴき",
     "level": "N5",
@@ -9735,6 +10097,7 @@
     "original": "十匹"
   },
   {
+    "id": 363,
     "koreans": ["10분"],
     "pronunciation": "じゅっぷん",
     "level": "N5",
@@ -9763,6 +10126,7 @@
     "original": "十分"
   },
   {
+    "id": 364,
     "koreans": ["10자루"],
     "pronunciation": "じゅっぽん",
     "level": "N5",
@@ -9791,6 +10155,7 @@
     "original": "十本"
   },
   {
+    "id": 365,
     "koreans": [
       "상수, 하는 일이 능숙함",
       "솜씨가 좋음, 능란함",
@@ -9823,6 +10188,7 @@
     "original": "上手"
   },
   {
+    "id": 366,
     "koreans": ["건강함, 강건함", "견고, 튼튼함"],
     "pronunciation": "じょうぶ",
     "level": "N5",
@@ -9851,6 +10217,7 @@
     "original": "丈夫"
   },
   {
+    "id": 367,
     "koreans": ["수요일"],
     "pronunciation": "すいようび",
     "level": "N5",
@@ -9879,6 +10246,7 @@
     "original": "水曜日"
   },
   {
+    "id": 368,
     "koreans": ["들이마시다", "마시다, 먹다", "빨아들이다"],
     "pronunciation": "す-う",
     "level": "N5",
@@ -9907,6 +10275,7 @@
     "original": "吸う"
   },
   {
+    "id": 369,
     "koreans": ["좋아함", "호색", "호기심"],
     "pronunciation": "すき",
     "level": "N5",
@@ -9935,6 +10304,7 @@
     "original": "好き"
   },
   {
+    "id": 370,
     "koreans": ["적다", "어리다, 나이가 적다"],
     "pronunciation": "すくな-い",
     "level": "N5",
@@ -9963,6 +10333,7 @@
     "original": "少ない·尠い"
   },
   {
+    "id": 371,
     "koreans": ["곧, 즉시", "곧음, 똑바름", "순진함, 정직함"],
     "pronunciation": "すぐ",
     "level": "N5",
@@ -9991,6 +10362,7 @@
     "original": "直ぐ"
   },
   {
+    "id": 372,
     "koreans": ["조금, 약간, 좀."],
     "pronunciation": "すこし",
     "level": "N5",
@@ -10019,6 +10391,7 @@
     "original": "少し"
   },
   {
+    "id": 373,
     "koreans": ["죄송합니다", "고맙습니다", "부탁합니다"],
     "pronunciation": "すみません",
     "level": "N5",
@@ -10047,6 +10420,7 @@
     "original": "済みません"
   },
   {
+    "id": 374,
     "koreans": [
       "살다, 거처하다",
       "깃들이다",
@@ -10079,6 +10453,7 @@
     "original": "住む"
   },
   {
+    "id": 375,
     "koreans": [
       "하다",
       "…노릇을 하다",
@@ -10111,6 +10486,7 @@
     "original": "為る"
   },
   {
+    "id": 376,
     "koreans": [
       "앉다",
       "자리에 엉덩이를 붙이다",
@@ -10143,6 +10519,7 @@
     "original": "座る·坐る"
   },
   {
+    "id": 377,
     "koreans": ["등", "배의 반대쪽", "뒤"],
     "pronunciation": "せ",
     "level": "N5",
@@ -10171,6 +10548,7 @@
     "original": "背"
   },
   {
+    "id": 378,
     "koreans": ["학생, →じどう·がくせい"],
     "pronunciation": "せいと",
     "level": "N5",
@@ -10199,6 +10577,7 @@
     "original": "生徒"
   },
   {
+    "id": 379,
     "koreans": ["절검, 절약, 검약"],
     "pronunciation": "せっけん",
     "level": "N5",
@@ -10227,6 +10606,7 @@
     "original": "節倹"
   },
   {
+    "id": 380,
     "koreans": ["비누"],
     "pronunciation": "せっけん",
     "level": "N5",
@@ -10255,6 +10635,7 @@
     "original": "石鹸"
   },
   {
+    "id": 381,
     "koreans": ["좁다"],
     "pronunciation": "せま-い",
     "level": "N5",
@@ -10283,6 +10664,7 @@
     "original": "狭い"
   },
   {
+    "id": 382,
     "koreans": ["천, 수많음의 비유"],
     "pronunciation": "せん",
     "level": "N5",
@@ -10311,6 +10693,7 @@
     "original": "千"
   },
   {
+    "id": 383,
     "koreans": ["선월, 지난달"],
     "pronunciation": "せんげつ",
     "level": "N5",
@@ -10339,6 +10722,7 @@
     "original": "先月"
   },
   {
+    "id": 384,
     "koreans": ["전주, 지난주"],
     "pronunciation": "せんしゅう",
     "level": "N5",
@@ -10367,6 +10751,7 @@
     "original": "先週"
   },
   {
+    "id": 385,
     "koreans": ["선생, 스승"],
     "pronunciation": "せんせい",
     "level": "N5",
@@ -10395,6 +10780,7 @@
     "original": "先生"
   },
   {
+    "id": 386,
     "koreans": ["거기", "그곳", "그 장면, 바로 그때"],
     "pronunciation": "そこ",
     "level": "N5",
@@ -10423,6 +10809,7 @@
     "original": "其処·其所"
   },
   {
+    "id": 387,
     "koreans": ["그 쪽", "그 곳, 거기", "그 쪽의 것"],
     "pronunciation": "そちら",
     "level": "N5",
@@ -10451,6 +10838,7 @@
     "original": "其方"
   },
   {
+    "id": 388,
     "koreans": ["밖, 바깥, 겉"],
     "pronunciation": "そと",
     "level": "N5",
@@ -10479,6 +10867,7 @@
     "original": "外"
   },
   {
+    "id": 389,
     "koreans": ["그", "저…, 에…"],
     "pronunciation": "その",
     "level": "N5",
@@ -10507,6 +10896,7 @@
     "original": "其の·夫の"
   },
   {
+    "id": 390,
     "koreans": ["메밀", "메밀국수."],
     "pronunciation": "そば",
     "level": "N5",
@@ -10535,6 +10925,7 @@
     "original": "蕎麦"
   },
   {
+    "id": 391,
     "koreans": ["하늘", "일부러", "공연히, 어쩐지"],
     "pronunciation": "そら",
     "level": "N5",
@@ -10563,6 +10954,7 @@
     "original": "空"
   },
   {
+    "id": 392,
     "koreans": ["그것", "그 때, 그런 일", "야, 자, 봐라"],
     "pronunciation": "それ",
     "level": "N5",
@@ -10591,6 +10983,7 @@
     "original": "其れ"
   },
   {
+    "id": 393,
     "koreans": ["그러한, 그런", "‘そんなことは有りません’의 압축된 말씨"],
     "pronunciation": "そんな",
     "level": "N5",
@@ -10619,6 +11012,7 @@
     "original": null
   },
   {
+    "id": 394,
     "koreans": ["몹시, 매우, 대단히"],
     "pronunciation": "たいへん",
     "level": "N5",
@@ -10647,6 +11041,7 @@
     "original": "大変"
   },
   {
+    "id": 395,
     "koreans": ["높다", "위쪽에 있다, 위로 솟다", "크다"],
     "pronunciation": "たか-い",
     "level": "N5",
@@ -10675,6 +11070,7 @@
     "original": "高い"
   },
   {
+    "id": 396,
     "koreans": ["많음", "충분함, 더 필요 없음"],
     "pronunciation": "たくさん",
     "level": "N5",
@@ -10703,6 +11099,7 @@
     "original": "沢山"
   },
   {
+    "id": 397,
     "koreans": ["일어서다", "일어나다", "→たてる"],
     "pronunciation": "た-つ",
     "level": "N5",
@@ -10731,6 +11128,7 @@
     "original": "立つ"
   },
   {
+    "id": 398,
     "koreans": ["건물, 건축물"],
     "pronunciation": "たてもの",
     "level": "N5",
@@ -10759,6 +11157,7 @@
     "original": "建物"
   },
   {
+    "id": 399,
     "koreans": ["즐겁다", "유복하다"],
     "pronunciation": "たのし-い",
     "level": "N5",
@@ -10784,6 +11183,7 @@
     "original": "楽しい·愉しい"
   },
   {
+    "id": 400,
     "koreans": ["음식물, 먹을 것"],
     "pronunciation": "たべもの",
     "level": "N5",
@@ -10812,6 +11212,7 @@
     "original": "食べ物"
   },
   {
+    "id": 401,
     "koreans": ["먹다", "먹을 것을 먹다", "생활하다"],
     "pronunciation": "た-べる",
     "level": "N5",
@@ -10840,6 +11241,7 @@
     "original": "食べる"
   },
   {
+    "id": 402,
     "koreans": [
       "알",
       "달걀, 계란",
@@ -10872,6 +11274,7 @@
     "original": "卵·玉子"
   },
   {
+    "id": 403,
     "koreans": ["생일."],
     "pronunciation": "たんじょうび",
     "level": "N5",
@@ -10900,6 +11303,7 @@
     "original": "誕生日"
   },
   {
+    "id": 404,
     "koreans": [
       "대학",
       "최고 학부",
@@ -10932,6 +11336,7 @@
     "original": "大学"
   },
   {
+    "id": 405,
     "koreans": ["괜찮음, 걱정없음", "틀림없이, 확실히"],
     "pronunciation": "だいじょうぶ",
     "level": "N5",
@@ -10960,6 +11365,7 @@
     "original": "大丈夫"
   },
   {
+    "id": 406,
     "koreans": ["매우 좋아하는 모양"],
     "pronunciation": "だいすき",
     "level": "N5",
@@ -10988,6 +11394,7 @@
     "original": "大好き"
   },
   {
+    "id": 407,
     "koreans": ["부엌", "비유적으로, 살림, 가계"],
     "pronunciation": "だいどころ",
     "level": "N5",
@@ -11016,6 +11423,7 @@
     "original": "台所"
   },
   {
+    "id": 408,
     "koreans": ["정도·범위의 한계를 나타냄", "…만큼, …대로", "한, 데까지"],
     "pronunciation": "だけ",
     "level": "N5",
@@ -11044,6 +11452,7 @@
     "original": "丈"
   },
   {
+    "id": 409,
     "koreans": ["내다", "안에서 밖으로 옮기다, 내놓다", "…하기 시작하다"],
     "pronunciation": "だ-す",
     "level": "N5",
@@ -11072,6 +11481,7 @@
     "original": "出す"
   },
   {
+    "id": 410,
     "koreans": ["누구"],
     "pronunciation": "だれ",
     "level": "N5",
@@ -11100,6 +11510,7 @@
     "original": "誰"
   },
   {
+    "id": 411,
     "koreans": ["차차, 점점"],
     "pronunciation": "だんだん",
     "level": "N5",
@@ -11128,6 +11539,7 @@
     "original": "段段"
   },
   {
+    "id": 412,
     "koreans": ["작다", "크지 않다", "규모가 작다"],
     "pronunciation": "ちいさ-い",
     "level": "N5",
@@ -11150,6 +11562,7 @@
     "original": "小さい"
   },
   {
+    "id": 413,
     "koreans": ["작은"],
     "pronunciation": "ちいさな",
     "level": "N5",
@@ -11178,6 +11591,7 @@
     "original": "小さな"
   },
   {
+    "id": 414,
     "koreans": ["가깝다", "공간적으로 멀지 않다", "시간적으로 멀지 않다"],
     "pronunciation": "ちか-い",
     "level": "N5",
@@ -11206,6 +11620,7 @@
     "original": "近い"
   },
   {
+    "id": 415,
     "koreans": ["가까운 곳, 근처", "수량이 …에 가까움", "근간, 머지않아"],
     "pronunciation": "ちかく",
     "level": "N5",
@@ -11234,6 +11649,7 @@
     "original": "近く"
   },
   {
+    "id": 416,
     "koreans": ["地下鉄道의 준말, 지하철."],
     "pronunciation": "ちかてつ",
     "level": "N5",
@@ -11262,6 +11678,7 @@
     "original": "地下鉄"
   },
   {
+    "id": 417,
     "koreans": ["아버지", "하느님, 성부", "개조, 선구자"],
     "pronunciation": "ちち",
     "level": "N5",
@@ -11290,6 +11707,7 @@
     "original": "父"
   },
   {
+    "id": 418,
     "koreans": ["조금, 좀", "사소, 경미", "여보세요, 이봐요, 잠깐"],
     "pronunciation": "ちょっと",
     "level": "N5",
@@ -11318,6 +11736,7 @@
     "original": "一寸·鳥渡"
   },
   {
+    "id": 419,
     "koreans": ["초하루"],
     "pronunciation": "ついたち",
     "level": "N5",
@@ -11346,6 +11765,7 @@
     "original": "一日·朔·朔日"
   },
   {
+    "id": 420,
     "koreans": ["쓰다", "사용하다", "소비하다"],
     "pronunciation": "つか-う",
     "level": "N5",
@@ -11374,6 +11794,7 @@
     "original": "使う"
   },
   {
+    "id": 421,
     "koreans": ["다음, 버금", "역참"],
     "pronunciation": "つぎ",
     "level": "N5",
@@ -11402,6 +11823,7 @@
     "original": "次"
   },
   {
+    "id": 422,
     "koreans": ["책상"],
     "pronunciation": "つくえ",
     "level": "N5",
@@ -11430,6 +11852,7 @@
     "original": "机"
   },
   {
+    "id": 423,
     "koreans": ["만들다", "만들어 내다, 제작하다", "조직하다, 설립하다"],
     "pronunciation": "つく-る",
     "level": "N5",
@@ -11458,6 +11881,7 @@
     "original": "作る"
   },
   {
+    "id": 424,
     "koreans": ["강하다, 세다", "힘이 세다", "능력·실력이 좋다, 잘하다"],
     "pronunciation": "つよ-い",
     "level": "N5",
@@ -11486,6 +11910,7 @@
     "original": "強い"
   },
   {
+    "id": 425,
     "koreans": ["손", "어조를 강하게 하는 말", "그 동작을 하는 사람을 나타냄"],
     "pronunciation": "て",
     "level": "N5",
@@ -11514,6 +11939,7 @@
     "original": "手"
   },
   {
+    "id": 426,
     "koreans": ["편지, 서한"],
     "pronunciation": "てがみ",
     "level": "N5",
@@ -11542,6 +11968,7 @@
     "original": "手紙"
   },
   {
+    "id": 427,
     "koreans": ["날씨", "일기", "쾌청한 날씨"],
     "pronunciation": "てんき",
     "level": "N5",
@@ -11570,6 +11997,7 @@
     "original": "天気"
   },
   {
+    "id": 428,
     "koreans": ["출구"],
     "pronunciation": "でぐち",
     "level": "N5",
@@ -11598,6 +12026,7 @@
     "original": "出口"
   },
   {
+    "id": 429,
     "koreans": ["…라도", "…지라도", "→ても"],
     "pronunciation": "でも",
     "level": "N5",
@@ -11626,6 +12055,7 @@
     "original": null
   },
   {
+    "id": 430,
     "koreans": ["나가다", "나아가다, 전진하다", "나오다"],
     "pronunciation": "でる",
     "level": "N5",
@@ -11654,6 +12084,7 @@
     "original": "出る"
   },
   {
+    "id": 431,
     "koreans": ["전기", "전등"],
     "pronunciation": "でんき",
     "level": "N5",
@@ -11682,6 +12113,7 @@
     "original": "電気"
   },
   {
+    "id": 432,
     "koreans": ["전차"],
     "pronunciation": "でんしゃ",
     "level": "N5",
@@ -11710,6 +12142,7 @@
     "original": "電車"
   },
   {
+    "id": 433,
     "koreans": ["전화", "전화에 의한 통화", "‘電話機’의 준말"],
     "pronunciation": "でんわ",
     "level": "N5",
@@ -11738,6 +12171,7 @@
     "original": "電話"
   },
   {
+    "id": 434,
     "koreans": ["멀다", "친하지 않다, 소원하다", "성질·내용이 닮지 않다"],
     "pronunciation": "とお-い",
     "level": "N5",
@@ -11766,6 +12200,7 @@
     "original": "遠い"
   },
   {
+    "id": 435,
     "koreans": ["10일간, 초열흘"],
     "pronunciation": "とおか",
     "level": "N5",
@@ -11794,6 +12229,7 @@
     "original": "十日"
   },
   {
+    "id": 436,
     "koreans": ["가끔, 때때로", "그때그때"],
     "pronunciation": "ときどき",
     "level": "N5",
@@ -11822,6 +12258,7 @@
     "original": "時時"
   },
   {
+    "id": 437,
     "koreans": ["시계"],
     "pronunciation": "とけい",
     "level": "N5",
@@ -11850,6 +12287,7 @@
     "original": "時計"
   },
   {
+    "id": 438,
     "koreans": ["곳", "장소", "분"],
     "pronunciation": "ところ",
     "level": "N5",
@@ -11878,6 +12316,7 @@
     "original": "所·処"
   },
   {
+    "id": 439,
     "koreans": ["해", "나이, 연령", "노령, 노년"],
     "pronunciation": "とし",
     "level": "N5",
@@ -11906,6 +12345,7 @@
     "original": "年·歳"
   },
   {
+    "id": 440,
     "koreans": ["도서관"],
     "pronunciation": "としょかん",
     "level": "N5",
@@ -11934,6 +12374,7 @@
     "original": "図書館"
   },
   {
+    "id": 441,
     "koreans": ["아무리 해도, 도저히", "대단히, 매우"],
     "pronunciation": "とても",
     "level": "N5",
@@ -11962,6 +12403,7 @@
     "original": "迚も"
   },
   {
+    "id": 442,
     "koreans": ["이웃, 옆", "이웃집"],
     "pronunciation": "となり",
     "level": "N5",
@@ -11990,6 +12432,7 @@
     "original": "隣·鄰"
   },
   {
+    "id": 443,
     "koreans": ["날다", "날아가다", "흩날다"],
     "pronunciation": "と-ぶ",
     "level": "N5",
@@ -12018,6 +12461,7 @@
     "original": "飛ぶ"
   },
   {
+    "id": 444,
     "koreans": ["친구, 동무, 벗"],
     "pronunciation": "ともだち",
     "level": "N5",
@@ -12046,6 +12490,7 @@
     "original": "友達"
   },
   {
+    "id": 445,
     "koreans": ["새, 조류"],
     "pronunciation": "とり",
     "level": "N5",
@@ -12074,6 +12519,7 @@
     "original": "鳥"
   },
   {
+    "id": 446,
     "koreans": ["새고기, 특히, 닭고기"],
     "pronunciation": "とりにく",
     "level": "N5",
@@ -12086,6 +12532,7 @@
     "original": "鳥肉"
   },
   {
+    "id": 447,
     "koreans": ["찍다"],
     "pronunciation": "と-る",
     "level": "N5",
@@ -12114,6 +12561,7 @@
     "original": "撮る"
   },
   {
+    "id": 448,
     "koreans": ["우어"],
     "pronunciation": "どう",
     "level": "N5",
@@ -12142,6 +12590,7 @@
     "original": null
   },
   {
+    "id": 449,
     "koreans": ["어떻게", "아무리"],
     "pronunciation": "どう",
     "level": "N5",
@@ -12170,6 +12619,7 @@
     "original": "如何"
   },
   {
+    "id": 450,
     "koreans": ["천만의 말씀, 별 말씀을 다 하십니다"],
     "pronunciation": "どういたしまして",
     "level": "N5",
@@ -12177,6 +12627,7 @@
     "original": "如何致しまして"
   },
   {
+    "id": 451,
     "koreans": ["어떻게", "어째서, 왜", "오히려"],
     "pronunciation": "どうして",
     "level": "N5",
@@ -12205,6 +12656,7 @@
     "original": "如何して"
   },
   {
+    "id": 452,
     "koreans": ["아무쪼록, 부디", "승낙을 나타내는 공손한 말씨", "어떻게든"],
     "pronunciation": "どうぞ",
     "level": "N5",
@@ -12233,6 +12685,7 @@
     "original": "何卒"
   },
   {
+    "id": 453,
     "koreans": ["동물"],
     "pronunciation": "どうぶつ",
     "level": "N5",
@@ -12261,6 +12714,7 @@
     "original": "動物"
   },
   {
+    "id": 454,
     "koreans": ["정말, 참, 매우"],
     "pronunciation": "どうも",
     "level": "N5",
@@ -12289,6 +12743,7 @@
     "original": null
   },
   {
+    "id": 455,
     "koreans": ["어디, 어느 곳"],
     "pronunciation": "どこ",
     "level": "N5",
@@ -12317,6 +12772,7 @@
     "original": "何処·何所"
   },
   {
+    "id": 456,
     "koreans": ["어느 쪽, 어느 방향", "어느 것", "어디"],
     "pronunciation": "どちら",
     "level": "N5",
@@ -12345,6 +12801,7 @@
     "original": "何方"
   },
   {
+    "id": 457,
     "koreans": ["어느 분, 누구", "어느 쪽"],
     "pronunciation": "どなた",
     "level": "N5",
@@ -12373,6 +12830,7 @@
     "original": "何方"
   },
   {
+    "id": 458,
     "koreans": ["어느, 어떤", "어느 것이나 가리지 않고, 전부"],
     "pronunciation": "どの",
     "level": "N5",
@@ -12401,6 +12859,7 @@
     "original": "何の"
   },
   {
+    "id": 459,
     "koreans": ["토요일"],
     "pronunciation": "どようび",
     "level": "N5",
@@ -12429,6 +12888,7 @@
     "original": "土曜日"
   },
   {
+    "id": 460,
     "koreans": ["어느 것, 어떤 것", "어디, 이제"],
     "pronunciation": "どれ",
     "level": "N5",
@@ -12457,6 +12917,7 @@
     "original": "何れ"
   },
   {
+    "id": 461,
     "koreans": ["어떠한, 어떤"],
     "pronunciation": "どんな",
     "level": "N5",
@@ -12482,6 +12943,7 @@
     "original": "何様な"
   },
   {
+    "id": 462,
     "koreans": ["없다", "존재하지 않다", "일어나지 않다, 행하지 않는다"],
     "pronunciation": "な-い",
     "level": "N5",
@@ -12510,6 +12972,7 @@
     "original": "無い"
   },
   {
+    "id": 463,
     "koreans": ["가운데", "중", "안, 속"],
     "pronunciation": "なか",
     "level": "N5",
@@ -12538,6 +13001,7 @@
     "original": "中"
   },
   {
+    "id": 464,
     "koreans": ["길다", "오래다", "멀다, 장차다"],
     "pronunciation": "なが-い",
     "level": "N5",
@@ -12566,6 +13030,7 @@
     "original": "長い"
   },
   {
+    "id": 465,
     "koreans": ["왜, 어째서"],
     "pronunciation": "なぜ",
     "level": "N5",
@@ -12594,6 +13059,7 @@
     "original": "何故"
   },
   {
+    "id": 466,
     "koreans": ["여름, 하절"],
     "pronunciation": "なつ",
     "level": "N5",
@@ -12622,6 +13088,7 @@
     "original": "夏"
   },
   {
+    "id": 467,
     "koreans": ["여름 방학, 여름휴가"],
     "pronunciation": "なつやすみ",
     "level": "N5",
@@ -12647,6 +13114,7 @@
     "original": "夏休み"
   },
   {
+    "id": 468,
     "koreans": ["일곱", "수가 많음을 나타냄"],
     "pronunciation": "なな",
     "level": "N5",
@@ -12675,6 +13143,7 @@
     "original": "七"
   },
   {
+    "id": 469,
     "koreans": ["7엔"],
     "pronunciation": "ななえん",
     "level": "N5",
@@ -12682,6 +13151,7 @@
     "original": "七円"
   },
   {
+    "id": 470,
     "koreans": ["7회"],
     "pronunciation": "ななかい",
     "level": "N5",
@@ -12694,6 +13164,7 @@
     "original": "七回"
   },
   {
+    "id": 471,
     "koreans": ["7층"],
     "pronunciation": "ななかい",
     "level": "N5",
@@ -12714,6 +13185,7 @@
     "original": "七階"
   },
   {
+    "id": 472,
     "koreans": ["7개"],
     "pronunciation": "ななこ",
     "level": "N5",
@@ -12732,6 +13204,7 @@
     "original": "七個"
   },
   {
+    "id": 473,
     "koreans": ["7명"],
     "pronunciation": "ななにん",
     "level": "N5",
@@ -12760,6 +13233,7 @@
     "original": "七人"
   },
   {
+    "id": 474,
     "koreans": ["7년"],
     "pronunciation": "ななねん",
     "level": "N5",
@@ -12788,6 +13262,7 @@
     "original": "七年"
   },
   {
+    "id": 475,
     "koreans": ["일곱 잔"],
     "pronunciation": "ななはい",
     "level": "N5",
@@ -12795,6 +13270,7 @@
     "original": "七杯"
   },
   {
+    "id": 476,
     "koreans": ["7배"],
     "pronunciation": "ななばい",
     "level": "N5",
@@ -12807,6 +13283,7 @@
     "original": "七倍"
   },
   {
+    "id": 477,
     "koreans": ["7번"],
     "pronunciation": "ななばん",
     "level": "N5",
@@ -12832,6 +13309,7 @@
     "original": "七番"
   },
   {
+    "id": 478,
     "koreans": ["7마리"],
     "pronunciation": "ななひき",
     "level": "N5",
@@ -12839,6 +13317,7 @@
     "original": "七匹"
   },
   {
+    "id": 479,
     "koreans": ["7분"],
     "pronunciation": "ななふん",
     "level": "N5",
@@ -12867,6 +13346,7 @@
     "original": "七分"
   },
   {
+    "id": 480,
     "koreans": ["7자루"],
     "pronunciation": "ななほん",
     "level": "N5",
@@ -12880,6 +13360,7 @@
     "original": "七本"
   },
   {
+    "id": 481,
     "koreans": ["7장"],
     "pronunciation": "ななまい",
     "level": "N5",
@@ -12894,6 +13375,7 @@
     "original": "七枚"
   },
   {
+    "id": 482,
     "koreans": ["무엇", "무엇 하나, 전혀", "뭐"],
     "pronunciation": "なに",
     "level": "N5",
@@ -12922,6 +13404,7 @@
     "original": "何"
   },
   {
+    "id": 483,
     "koreans": ["초이렛날", "7일간", "사람이 죽은 뒤 이레째 되는 날"],
     "pronunciation": "なのか",
     "level": "N5",
@@ -12950,6 +13433,7 @@
     "original": "七日"
   },
   {
+    "id": 484,
     "koreans": ["이름"],
     "pronunciation": "なまえ",
     "level": "N5",
@@ -12978,6 +13462,7 @@
     "original": "名前"
   },
   {
+    "id": 485,
     "koreans": [
       "연습하다, 익히다",
       "배우다",
@@ -13010,6 +13495,7 @@
     "original": "習う"
   },
   {
+    "id": 486,
     "koreans": ["몇 회, 몇 번, 여러 번"],
     "pronunciation": "なんかい",
     "level": "N5",
@@ -13038,6 +13524,7 @@
     "original": "何回"
   },
   {
+    "id": 487,
     "koreans": ["몇 층"],
     "pronunciation": "なんがい",
     "level": "N5",
@@ -13066,6 +13553,7 @@
     "original": "何階"
   },
   {
+    "id": 488,
     "koreans": ["몇 월"],
     "pronunciation": "なんがつ",
     "level": "N5",
@@ -13094,6 +13582,7 @@
     "original": "何月"
   },
   {
+    "id": 489,
     "koreans": ["몇 개", "몇 개인가를 알아 맞히는 아이들 놀이"],
     "pronunciation": "なんこ",
     "level": "N5",
@@ -13122,6 +13611,7 @@
     "original": "何個"
   },
   {
+    "id": 490,
     "koreans": ["하시, 몇 시"],
     "pronunciation": "なんじ",
     "level": "N5",
@@ -13150,6 +13640,7 @@
     "original": "何時"
   },
   {
+    "id": 491,
     "koreans": ["며칠, 며칟날"],
     "pronunciation": "なんにち",
     "level": "N5",
@@ -13178,6 +13669,7 @@
     "original": "何日"
   },
   {
+    "id": 492,
     "koreans": ["몇 사람"],
     "pronunciation": "なんにん",
     "level": "N5",
@@ -13206,6 +13698,7 @@
     "original": "何人"
   },
   {
+    "id": 493,
     "koreans": ["몇 년, 몇 해, 몇 살"],
     "pronunciation": "なんねん",
     "level": "N5",
@@ -13234,6 +13727,7 @@
     "original": "何年"
   },
   {
+    "id": 494,
     "koreans": ["몇 잔"],
     "pronunciation": "なんばい",
     "level": "N5",
@@ -13262,6 +13756,7 @@
     "original": "何杯"
   },
   {
+    "id": 495,
     "koreans": ["몇 배"],
     "pronunciation": "なんばい",
     "level": "N5",
@@ -13290,6 +13785,7 @@
     "original": "何倍"
   },
   {
+    "id": 496,
     "koreans": ["몇 번, 몇 째"],
     "pronunciation": "なんばん",
     "level": "N5",
@@ -13318,6 +13814,7 @@
     "original": "何番"
   },
   {
+    "id": 497,
     "koreans": ["몇 마리"],
     "pronunciation": "なんびき",
     "level": "N5",
@@ -13346,6 +13843,7 @@
     "original": "何匹"
   },
   {
+    "id": 498,
     "koreans": ["몇 분"],
     "pronunciation": "なんぷん",
     "level": "N5",
@@ -13374,6 +13872,7 @@
     "original": "何分"
   },
   {
+    "id": 499,
     "koreans": ["몇 자루"],
     "pronunciation": "なんぼん",
     "level": "N5",
@@ -13402,6 +13901,7 @@
     "original": "何本"
   },
   {
+    "id": 500,
     "koreans": ["몇 장"],
     "pronunciation": "なんまい",
     "level": "N5",
@@ -13430,6 +13930,7 @@
     "original": "何枚"
   },
   {
+    "id": 501,
     "koreans": ["무슨 요일"],
     "pronunciation": "なんようび",
     "level": "N5",
@@ -13458,6 +13959,7 @@
     "original": "何曜日"
   },
   {
+    "id": 502,
     "koreans": ["둘", "두 번째", "같지 않음"],
     "pronunciation": "に",
     "level": "N5",
@@ -13486,6 +13988,7 @@
     "original": "二"
   },
   {
+    "id": 503,
     "koreans": ["2엔"],
     "pronunciation": "にえん",
     "level": "N5",
@@ -13510,6 +14013,7 @@
     "original": "二円"
   },
   {
+    "id": 504,
     "koreans": ["2회"],
     "pronunciation": "にかい",
     "level": "N5",
@@ -13538,6 +14042,7 @@
     "original": "二回"
   },
   {
+    "id": 505,
     "koreans": ["‘二階建て’의 준말", "이층"],
     "pronunciation": "にかい",
     "level": "N5",
@@ -13566,6 +14071,7 @@
     "original": "二階"
   },
   {
+    "id": 506,
     "koreans": ["2월, →きさらぎ"],
     "pronunciation": "にがつ",
     "level": "N5",
@@ -13594,6 +14100,7 @@
     "original": "二月"
   },
   {
+    "id": 507,
     "koreans": ["활기참", "흥청거림, 번화함", "명랑하게 떠드는 모양"],
     "pronunciation": "にぎやか",
     "level": "N5",
@@ -13622,6 +14129,7 @@
     "original": "賑やか"
   },
   {
+    "id": 508,
     "koreans": ["살", "동물의 근육", "고기"],
     "pronunciation": "にく",
     "level": "N5",
@@ -13650,6 +14158,7 @@
     "original": "肉"
   },
   {
+    "id": 509,
     "koreans": ["2개"],
     "pronunciation": "にこ",
     "level": "N5",
@@ -13678,6 +14187,7 @@
     "original": "二個"
   },
   {
+    "id": 510,
     "koreans": ["서쪽", "서풍", "関西 지방"],
     "pronunciation": "にし",
     "level": "N5",
@@ -13706,6 +14216,7 @@
     "original": "西"
   },
   {
+    "id": 511,
     "koreans": ["2시"],
     "pronunciation": "にじ",
     "level": "N5",
@@ -13734,6 +14245,7 @@
     "original": "二時"
   },
   {
+    "id": 512,
     "koreans": ["21일"],
     "pronunciation": "にじゅういちにち",
     "level": "N5",
@@ -13762,6 +14274,7 @@
     "original": "21日"
   },
   {
+    "id": 513,
     "koreans": ["29일"],
     "pronunciation": "にじゅうくにち",
     "level": "N5",
@@ -13790,6 +14303,7 @@
     "original": "29日"
   },
   {
+    "id": 514,
     "koreans": ["25일"],
     "pronunciation": "にじゅうごにち",
     "level": "N5",
@@ -13818,6 +14332,7 @@
     "original": "25日"
   },
   {
+    "id": 515,
     "koreans": ["23일"],
     "pronunciation": "にじゅうさんにち",
     "level": "N5",
@@ -13846,6 +14361,7 @@
     "original": "23日"
   },
   {
+    "id": 516,
     "koreans": ["27일"],
     "pronunciation": "にじゅうしちにち",
     "level": "N5",
@@ -13874,6 +14390,7 @@
     "original": "27日"
   },
   {
+    "id": 517,
     "koreans": ["22일"],
     "pronunciation": "にじゅうににち",
     "level": "N5",
@@ -13902,6 +14419,7 @@
     "original": "22日"
   },
   {
+    "id": 518,
     "koreans": ["28일"],
     "pronunciation": "にじゅうはちにち",
     "level": "N5",
@@ -13930,6 +14448,7 @@
     "original": "28日"
   },
   {
+    "id": 519,
     "koreans": ["24일"],
     "pronunciation": "にじゅうよっか",
     "level": "N5",
@@ -13958,6 +14477,7 @@
     "original": "24日"
   },
   {
+    "id": 520,
     "koreans": ["26일"],
     "pronunciation": "にじゅうろくにち",
     "level": "N5",
@@ -13986,6 +14506,7 @@
     "original": "26日"
   },
   {
+    "id": 521,
     "koreans": ["일요일"],
     "pronunciation": "にちようび",
     "level": "N5",
@@ -14014,6 +14535,7 @@
     "original": "日曜日"
   },
   {
+    "id": 522,
     "koreans": ["이년", "두 해", "일년의 다음 해"],
     "pronunciation": "にねん",
     "level": "N5",
@@ -14042,6 +14564,7 @@
     "original": "二年"
   },
   {
+    "id": 523,
     "koreans": ["두 잔"],
     "pronunciation": "にはい",
     "level": "N5",
@@ -14070,6 +14593,7 @@
     "original": "二杯"
   },
   {
+    "id": 524,
     "koreans": ["2배"],
     "pronunciation": "にばい",
     "level": "N5",
@@ -14098,6 +14622,7 @@
     "original": "二倍"
   },
   {
+    "id": 525,
     "koreans": ["이번", "두 번째, 이등", "‘二番抵當’의 준말"],
     "pronunciation": "にばん",
     "level": "N5",
@@ -14126,6 +14651,7 @@
     "original": "二番"
   },
   {
+    "id": 526,
     "koreans": ["2마리"],
     "pronunciation": "にひき",
     "level": "N5",
@@ -14154,6 +14680,7 @@
     "original": "二匹"
   },
   {
+    "id": 527,
     "koreans": ["2분"],
     "pronunciation": "にふん",
     "level": "N5",
@@ -14182,6 +14709,7 @@
     "original": "二分"
   },
   {
+    "id": 528,
     "koreans": ["2자루"],
     "pronunciation": "にほん",
     "level": "N5",
@@ -14210,6 +14738,7 @@
     "original": "二本"
   },
   {
+    "id": 529,
     "koreans": ["일본인, 일본 사람"],
     "pronunciation": "にほんじん",
     "level": "N5",
@@ -14238,6 +14767,7 @@
     "original": "日本人"
   },
   {
+    "id": 530,
     "koreans": ["두 장", "두 개, 두 부분"],
     "pronunciation": "にまい",
     "level": "N5",
@@ -14266,6 +14796,7 @@
     "original": "二枚"
   },
   {
+    "id": 531,
     "koreans": ["정원, 뜰", "장소"],
     "pronunciation": "にわ",
     "level": "N5",
@@ -14294,6 +14825,7 @@
     "original": "庭"
   },
   {
+    "id": 532,
     "koreans": ["고양이", "‘三味線’의 별칭", "기생의 별칭"],
     "pronunciation": "ねこ",
     "level": "N5",
@@ -14322,6 +14854,7 @@
     "original": "猫"
   },
   {
+    "id": 533,
     "koreans": ["자다", "잠을 자다", "잠자리를 같이하다, 동침하다"],
     "pronunciation": "ねる",
     "level": "N5",
@@ -14350,6 +14883,7 @@
     "original": "寝る"
   },
   {
+    "id": 534,
     "koreans": ["높은 곳으로 올라가다"],
     "pronunciation": "のぼ-る",
     "level": "N5",
@@ -14378,6 +14912,7 @@
     "original": "登る"
   },
   {
+    "id": 535,
     "koreans": ["마실 것, 음료"],
     "pronunciation": "のみもの",
     "level": "N5",
@@ -14403,6 +14938,7 @@
     "original": "飲(み)物"
   },
   {
+    "id": 536,
     "koreans": ["마시다", "먹다", "복용하다"],
     "pronunciation": "の-む",
     "level": "N5",
@@ -14428,6 +14964,7 @@
     "original": "飲む·呑む"
   },
   {
+    "id": 537,
     "koreans": ["타다", "탈것에 타다", "실리다"],
     "pronunciation": "の-る",
     "level": "N5",
@@ -14456,6 +14993,7 @@
     "original": "乗る"
   },
   {
+    "id": 538,
     "koreans": ["네", "대답하는 소리", "주의를 촉구하는 소리"],
     "pronunciation": "はい",
     "level": "N5",
@@ -14484,6 +15022,7 @@
     "original": null
   },
   {
+    "id": 539,
     "koreans": ["재떨이"],
     "pronunciation": "はいざら",
     "level": "N5",
@@ -14512,6 +15051,7 @@
     "original": "灰皿"
   },
   {
+    "id": 540,
     "koreans": ["들다", "들어오다, 들어가다", "빠지다"],
     "pronunciation": "はい-る",
     "level": "N5",
@@ -14540,6 +15080,7 @@
     "original": "入る·這入る"
   },
   {
+    "id": 541,
     "koreans": ["엽서"],
     "pronunciation": "はがき",
     "level": "N5",
@@ -14568,6 +15109,7 @@
     "original": "葉書"
   },
   {
+    "id": 542,
     "koreans": ["시작되다", "개시되다", "평소에 하던 버릇이 나타나다"],
     "pronunciation": "はじま-る",
     "level": "N5",
@@ -14575,6 +15117,7 @@
     "original": "始(ま)る"
   },
   {
+    "id": 543,
     "koreans": ["처음 뵙겠습니다"],
     "pronunciation": "はじめまして",
     "level": "N5",
@@ -14603,6 +15146,7 @@
     "original": "始めまして·初めまして"
   },
   {
+    "id": 544,
     "koreans": ["20세, 스무 살", "20, 스물"],
     "pronunciation": "はたち",
     "level": "N5",
@@ -14631,6 +15175,7 @@
     "original": "二十·二十歳"
   },
   {
+    "id": 545,
     "koreans": ["여덟, 여덟째"],
     "pronunciation": "はち",
     "level": "N5",
@@ -14659,6 +15204,7 @@
     "original": "八"
   },
   {
+    "id": 546,
     "koreans": ["8엔"],
     "pronunciation": "はちえん",
     "level": "N5",
@@ -14671,6 +15217,7 @@
     "original": "八円"
   },
   {
+    "id": 547,
     "koreans": ["8층"],
     "pronunciation": "はちかい",
     "level": "N5",
@@ -14699,6 +15246,7 @@
     "original": "八階"
   },
   {
+    "id": 548,
     "koreans": ["8월"],
     "pronunciation": "はちがつ",
     "level": "N5",
@@ -14727,6 +15275,7 @@
     "original": "八月"
   },
   {
+    "id": 549,
     "koreans": ["8시"],
     "pronunciation": "はちじ",
     "level": "N5",
@@ -14755,6 +15304,7 @@
     "original": "八時"
   },
   {
+    "id": 550,
     "koreans": ["8명"],
     "pronunciation": "はちにん",
     "level": "N5",
@@ -14783,6 +15333,7 @@
     "original": "八人"
   },
   {
+    "id": 551,
     "koreans": ["8년"],
     "pronunciation": "はちねん",
     "level": "N5",
@@ -14811,6 +15362,7 @@
     "original": "八年"
   },
   {
+    "id": 552,
     "koreans": ["8배"],
     "pronunciation": "はちばい",
     "level": "N5",
@@ -14823,6 +15375,7 @@
     "original": "八倍"
   },
   {
+    "id": 553,
     "koreans": ["8번"],
     "pronunciation": "はちばん",
     "level": "N5",
@@ -14851,6 +15404,7 @@
     "original": "八番"
   },
   {
+    "id": 554,
     "koreans": ["8분"],
     "pronunciation": "はちふん",
     "level": "N5",
@@ -14879,6 +15433,7 @@
     "original": "八分"
   },
   {
+    "id": 555,
     "koreans": ["8장"],
     "pronunciation": "はちまい",
     "level": "N5",
@@ -14894,6 +15449,7 @@
     "original": "八枚"
   },
   {
+    "id": 556,
     "koreans": ["8층"],
     "pronunciation": "はっかい",
     "level": "N5",
@@ -14922,6 +15478,7 @@
     "original": "八階"
   },
   {
+    "id": 557,
     "koreans": ["8회"],
     "pronunciation": "はっかい",
     "level": "N5",
@@ -14950,6 +15507,7 @@
     "original": "八回"
   },
   {
+    "id": 558,
     "koreans": ["8개"],
     "pronunciation": "はっこ",
     "level": "N5",
@@ -14968,6 +15526,7 @@
     "original": "八個"
   },
   {
+    "id": 559,
     "koreans": ["여덟 잔"],
     "pronunciation": "はっぱい",
     "level": "N5",
@@ -14982,6 +15541,7 @@
     "original": "八杯"
   },
   {
+    "id": 560,
     "koreans": ["8마리"],
     "pronunciation": "はっぴき",
     "level": "N5",
@@ -14994,6 +15554,7 @@
     "original": "八匹"
   },
   {
+    "id": 561,
     "koreans": ["8분"],
     "pronunciation": "はっぷん",
     "level": "N5",
@@ -15022,6 +15583,7 @@
     "original": "八分"
   },
   {
+    "id": 562,
     "koreans": ["8자루"],
     "pronunciation": "はっぽん",
     "level": "N5",
@@ -15038,6 +15600,7 @@
     "original": "八本"
   },
   {
+    "id": 563,
     "koreans": ["20일, 스무날", "그달의 20일째"],
     "pronunciation": "はつか",
     "level": "N5",
@@ -15066,6 +15629,7 @@
     "original": "二十日"
   },
   {
+    "id": 564,
     "koreans": [
       "꽃",
       "꽃과 같이 아름다운 것, 모두가 가지고 싶어하는 것",
@@ -15098,6 +15662,7 @@
     "original": "花·華"
   },
   {
+    "id": 565,
     "koreans": ["코", "후각"],
     "pronunciation": "はな",
     "level": "N5",
@@ -15126,6 +15691,7 @@
     "original": "鼻"
   },
   {
+    "id": 566,
     "koreans": ["이야기, 말", "상의, 의논", "소문, 풍문"],
     "pronunciation": "はなし",
     "level": "N5",
@@ -15154,6 +15720,7 @@
     "original": "話"
   },
   {
+    "id": 567,
     "koreans": ["이야기하다", "말하다", "상의하다"],
     "pronunciation": "はな-す",
     "level": "N5",
@@ -15176,6 +15743,7 @@
     "original": "話す"
   },
   {
+    "id": 568,
     "koreans": ["모친, 어머니", "비유적으로  근원, 모태"],
     "pronunciation": "はは",
     "level": "N5",
@@ -15204,6 +15772,7 @@
     "original": "母"
   },
   {
+    "id": 569,
     "koreans": ["빠르다", "세차다, 거칠다"],
     "pronunciation": "はや-い",
     "level": "N5",
@@ -15232,6 +15801,7 @@
     "original": "速い·疾い"
   },
   {
+    "id": 570,
     "koreans": ["이르다", "아직 그 시각·시기가 아니다", "시간이 짧다"],
     "pronunciation": "はや-い",
     "level": "N5",
@@ -15260,6 +15830,7 @@
     "original": "早い"
   },
   {
+    "id": 571,
     "koreans": ["봄", "새해", "전성기, 한창때"],
     "pronunciation": "はる",
     "level": "N5",
@@ -15288,6 +15859,7 @@
     "original": "春"
   },
   {
+    "id": 572,
     "koreans": ["번호"],
     "pronunciation": "ばんごう",
     "level": "N5",
@@ -15316,6 +15888,7 @@
     "original": "番号"
   },
   {
+    "id": 573,
     "koreans": ["저녁 식사"],
     "pronunciation": "ばんごはん",
     "level": "N5",
@@ -15344,6 +15917,7 @@
     "original": "晩御飯"
   },
   {
+    "id": 574,
     "koreans": ["동쪽", "동풍", "関東 지방"],
     "pronunciation": "ひがし",
     "level": "N5",
@@ -15372,6 +15946,7 @@
     "original": "東"
   },
   {
+    "id": 575,
     "koreans": ["낮다", "작다", "짧다"],
     "pronunciation": "ひく-い",
     "level": "N5",
@@ -15400,6 +15975,7 @@
     "original": "低い"
   },
   {
+    "id": 576,
     "koreans": [
       "비행기, 동력으로 프로펠러를 돌리거나 연소 가스에 의한 양력을 이용한 항공기"
     ],
@@ -15430,6 +16006,7 @@
     "original": "飛行機"
   },
   {
+    "id": 577,
     "koreans": ["사람", "인류, 인간", "개인, 또, 특별한 관계에 있는 사람"],
     "pronunciation": "ひと",
     "level": "N5",
@@ -15458,6 +16035,7 @@
     "original": "人"
   },
   {
+    "id": 578,
     "koreans": ["하나", "수의 하나, 한", "그럼, 한 번"],
     "pronunciation": "ひとつ",
     "level": "N5",
@@ -15486,6 +16064,7 @@
     "original": "一つ"
   },
   {
+    "id": 579,
     "koreans": ["한 사람"],
     "pronunciation": "ひとり",
     "level": "N5",
@@ -15514,6 +16093,7 @@
     "original": "一人"
   },
   {
+    "id": 580,
     "koreans": ["손이 비어 있는 시간·상태", "틈, 짬", "한가한 상태"],
     "pronunciation": "ひま",
     "level": "N5",
@@ -15542,6 +16122,7 @@
     "original": "暇·閑"
   },
   {
+    "id": 581,
     "koreans": ["백", "다수, 많은 것"],
     "pronunciation": "ひゃく",
     "level": "N5",
@@ -15570,6 +16151,7 @@
     "original": "百"
   },
   {
+    "id": 582,
     "koreans": ["100점"],
     "pronunciation": "ひゃくてん",
     "level": "N5",
@@ -15598,6 +16180,7 @@
     "original": "百点"
   },
   {
+    "id": 583,
     "koreans": ["낮", "일출에서 일몰까지", "해가 중천에 떠 있을 때, 한낮"],
     "pronunciation": "ひる",
     "level": "N5",
@@ -15626,6 +16209,7 @@
     "original": "昼"
   },
   {
+    "id": 584,
     "koreans": ["점심"],
     "pronunciation": "ひるごはん",
     "level": "N5",
@@ -15633,6 +16217,7 @@
     "original": "昼御飯"
   },
   {
+    "id": 585,
     "koreans": ["넓다", "크다, 많다", "너그럽다, 너글너글하다"],
     "pronunciation": "ひろ-い",
     "level": "N5",
@@ -15661,6 +16246,7 @@
     "original": "広い"
   },
   {
+    "id": 586,
     "koreans": ["병원"],
     "pronunciation": "びょういん",
     "level": "N5",
@@ -15689,6 +16275,7 @@
     "original": "病院"
   },
   {
+    "id": 587,
     "koreans": ["병", "앓음, 질병", "나쁜 버릇, 악습"],
     "pronunciation": "びょうき",
     "level": "N5",
@@ -15717,6 +16304,7 @@
     "original": "病気"
   },
   {
+    "id": 588,
     "koreans": [
       "옷, 양복",
       "첩약·가루약 봉지를 세는 말",
@@ -15749,6 +16337,7 @@
     "original": "服"
   },
   {
+    "id": 589,
     "koreans": ["둘, 두 개", "두 살", "둘째"],
     "pronunciation": "ふたつ",
     "level": "N5",
@@ -15777,6 +16366,7 @@
     "original": "二つ"
   },
   {
+    "id": 590,
     "koreans": ["두 사람"],
     "pronunciation": "ふたり",
     "level": "N5",
@@ -15805,6 +16395,7 @@
     "original": "二人"
   },
   {
+    "id": 591,
     "koreans": ["이틀", "2일"],
     "pronunciation": "ふつか",
     "level": "N5",
@@ -15833,6 +16424,7 @@
     "original": "二日"
   },
   {
+    "id": 592,
     "koreans": ["겨울"],
     "pronunciation": "ふゆ",
     "level": "N5",
@@ -15861,6 +16453,7 @@
     "original": "冬"
   },
   {
+    "id": 593,
     "koreans": [
       "내리다, 오다",
       "위에서 물건이 떨어지다",
@@ -15893,6 +16486,7 @@
     "original": "降る"
   },
   {
+    "id": 594,
     "koreans": ["오래되다", "헐다", "옛일이다"],
     "pronunciation": "ふる-い",
     "level": "N5",
@@ -15921,6 +16515,7 @@
     "original": "古い·旧い"
   },
   {
+    "id": 595,
     "koreans": ["방", "헛간, 광", "궁중에서 궁녀가 거처하는 방"],
     "pronunciation": "へや",
     "level": "N5",
@@ -15949,6 +16544,7 @@
     "original": "部屋"
   },
   {
+    "id": 596,
     "koreans": [
       "열심히 힘을 기울임, 공부",
       "쓰라린 경험, 시련",
@@ -15981,6 +16577,7 @@
     "original": "勉強"
   },
   {
+    "id": 597,
     "koreans": ["편리"],
     "pronunciation": "べんり",
     "level": "N5",
@@ -16009,6 +16606,7 @@
     "original": "便利"
   },
   {
+    "id": 598,
     "koreans": ["방면", "방향, 쪽", "부면"],
     "pronunciation": "ほう",
     "level": "N5",
@@ -16037,6 +16635,7 @@
     "original": "方"
   },
   {
+    "id": 599,
     "koreans": ["다른 것, 딴 것", "바깥, 밖"],
     "pronunciation": "ほか",
     "level": "N5",
@@ -16065,6 +16664,7 @@
     "original": "外·他"
   },
   {
+    "id": 600,
     "koreans": ["책, 서적", "본…", "자루, 개비"],
     "pronunciation": "ほん",
     "level": "N5",
@@ -16093,6 +16693,7 @@
     "original": "本"
   },
   {
+    "id": 601,
     "koreans": ["매일 아침, 아침마다"],
     "pronunciation": "まいあさ",
     "level": "N5",
@@ -16121,6 +16722,7 @@
     "original": "毎朝"
   },
   {
+    "id": 602,
     "koreans": ["매월, 달마다"],
     "pronunciation": "まいげつ",
     "level": "N5",
@@ -16149,6 +16751,7 @@
     "original": "毎月"
   },
   {
+    "id": 603,
     "koreans": ["매주, 일주일마다"],
     "pronunciation": "まいしゅう",
     "level": "N5",
@@ -16177,6 +16780,7 @@
     "original": "毎週"
   },
   {
+    "id": 604,
     "koreans": ["매일, 날마다"],
     "pronunciation": "まいにち",
     "level": "N5",
@@ -16205,6 +16809,7 @@
     "original": "毎日"
   },
   {
+    "id": 605,
     "koreans": ["매년, 해마다"],
     "pronunciation": "まいねん",
     "level": "N5",
@@ -16233,6 +16838,7 @@
     "original": "毎年"
   },
   {
+    "id": 606,
     "koreans": ["매일 밤, 밤마다"],
     "pronunciation": "まいばん",
     "level": "N5",
@@ -16261,6 +16867,7 @@
     "original": "毎晩"
   },
   {
+    "id": 607,
     "koreans": ["앞", "앞서, 전", "먼저"],
     "pronunciation": "まえ",
     "level": "N5",
@@ -16289,6 +16896,7 @@
     "original": "前"
   },
   {
+    "id": 608,
     "koreans": ["구부러지다", "굽다", "방향을 바꾸다, 돌다"],
     "pronunciation": "まが-る",
     "level": "N5",
@@ -16317,6 +16925,7 @@
     "original": "曲(が)る"
   },
   {
+    "id": 609,
     "koreans": ["맛이 없다", "서투르다, 졸렬하다", "못생기다, 아름답지 않다"],
     "pronunciation": "まず-い",
     "level": "N5",
@@ -16345,6 +16954,7 @@
     "original": "不味い"
   },
   {
+    "id": 610,
     "koreans": ["다른 때, 다음", "또, 다시", "그 위에 또"],
     "pronunciation": "また",
     "level": "N5",
@@ -16373,6 +16983,7 @@
     "original": "又·復·亦"
   },
   {
+    "id": 611,
     "koreans": ["아직", "계속, 여태까지", "겨우"],
     "pronunciation": "まだ",
     "level": "N5",
@@ -16401,6 +17012,7 @@
     "original": "未だ"
   },
   {
+    "id": 612,
     "koreans": [
       "집이 많이 모여 있는 구역, 도회",
       "행정 구역으로서의 ‘郡’의 하부 단위",
@@ -16433,6 +17045,7 @@
     "original": "町"
   },
   {
+    "id": 613,
     "koreans": ["쪽 곧음, 똑바로", "숨김이 없음, 솔직함"],
     "pronunciation": "まっすぐ",
     "level": "N5",
@@ -16461,6 +17074,7 @@
     "original": "真っ直ぐ"
   },
   {
+    "id": 614,
     "koreans": [
       "기다리다",
       "빨리 오거나 실현되기를 바라다",
@@ -16493,6 +17107,7 @@
     "original": "待つ"
   },
   {
+    "id": 615,
     "koreans": ["창, 창문", "학창"],
     "pronunciation": "まど",
     "level": "N5",
@@ -16521,6 +17136,7 @@
     "original": "窓"
   },
   {
+    "id": 616,
     "koreans": ["둥글다, 모가 나지 않다", "포동포동 살찌다", "원만하다"],
     "pronunciation": "まる-い",
     "level": "N5",
@@ -16549,6 +17165,7 @@
     "original": "丸い"
   },
   {
+    "id": 617,
     "koreans": ["닦다", "윤을 내다", "손질하여 아름답게 하다, 깨끗이 하다"],
     "pronunciation": "みが-く",
     "level": "N5",
@@ -16574,6 +17191,7 @@
     "original": "磨く·研く"
   },
   {
+    "id": 618,
     "koreans": ["우", "오른쪽, 우측", "세로 쓴 문장에서 ‘이상’의 뜻"],
     "pronunciation": "みぎ",
     "level": "N5",
@@ -16602,6 +17220,7 @@
     "original": "右"
   },
   {
+    "id": 619,
     "koreans": ["짧다", "길이가 길지 않다"],
     "pronunciation": "みじか-い",
     "level": "N5",
@@ -16630,6 +17249,7 @@
     "original": "短い"
   },
   {
+    "id": 620,
     "koreans": [
       "물",
       "자연계에 널리 분포하며, 일반적으로 뜨겁지 않은 액체",
@@ -16662,6 +17282,7 @@
     "original": "水"
   },
   {
+    "id": 621,
     "koreans": ["가게, 상점, 점포"],
     "pronunciation": "みせ",
     "level": "N5",
@@ -16690,6 +17311,7 @@
     "original": "店·見世"
   },
   {
+    "id": 622,
     "koreans": ["보이다", "남에게 보도록 하다", "나타내다"],
     "pronunciation": "み-せる",
     "level": "N5",
@@ -16718,6 +17340,7 @@
     "original": "見せる"
   },
   {
+    "id": 623,
     "koreans": ["길", "도로", "도중"],
     "pronunciation": "みち",
     "level": "N5",
@@ -16746,6 +17369,7 @@
     "original": "道·路·途·径"
   },
   {
+    "id": 624,
     "koreans": ["초사흘"],
     "pronunciation": "みっか",
     "level": "N5",
@@ -16774,6 +17398,7 @@
     "original": "三日"
   },
   {
+    "id": 625,
     "koreans": ["→みつ"],
     "pronunciation": "みっつ",
     "level": "N5",
@@ -16802,6 +17427,7 @@
     "original": "三つ"
   },
   {
+    "id": 626,
     "koreans": ["녹색, 초록", "나무의 새싹", "소나무의 새잎"],
     "pronunciation": "みどり",
     "level": "N5",
@@ -16830,6 +17456,7 @@
     "original": "緑·翠"
   },
   {
+    "id": 627,
     "koreans": ["여러분"],
     "pronunciation": "みなさん",
     "level": "N5",
@@ -16858,6 +17485,7 @@
     "original": "皆さん"
   },
   {
+    "id": 628,
     "koreans": ["남, 남쪽", "남풍, 마파람"],
     "pronunciation": "みなみ",
     "level": "N5",
@@ -16886,6 +17514,7 @@
     "original": "南"
   },
   {
+    "id": 629,
     "koreans": ["귀", "듣는 기관", "듣는 감상력"],
     "pronunciation": "みみ",
     "level": "N5",
@@ -16914,6 +17543,7 @@
     "original": "耳"
   },
   {
+    "id": 630,
     "koreans": ["보다", "눈으로 파악·확인하다", "조사하다"],
     "pronunciation": "みる",
     "level": "N5",
@@ -16942,6 +17572,7 @@
     "original": "見る"
   },
   {
+    "id": 631,
     "koreans": ["→みな"],
     "pronunciation": "みんな",
     "level": "N5",
@@ -16970,6 +17601,7 @@
     "original": "皆"
   },
   {
+    "id": 632,
     "koreans": ["6일, 엿새"],
     "pronunciation": "むいか",
     "level": "N5",
@@ -16998,6 +17630,7 @@
     "original": "六日"
   },
   {
+    "id": 633,
     "koreans": ["어렵다", "곤란하다", "고치기 힘들다"],
     "pronunciation": "むずかし-い",
     "level": "N5",
@@ -17026,6 +17659,7 @@
     "original": "難しい"
   },
   {
+    "id": 634,
     "koreans": ["눈", "째", "쏘아 보며 꾸짖을 때 내는 소리"],
     "pronunciation": "め",
     "level": "N5",
@@ -17054,6 +17688,7 @@
     "original": "目·眼"
   },
   {
+    "id": 635,
     "koreans": ["안경", "쌍안경, 망원경"],
     "pronunciation": "めがね",
     "level": "N5",
@@ -17082,6 +17717,7 @@
     "original": "眼鏡"
   },
   {
+    "id": 636,
     "koreans": ["한번 더"],
     "pronunciation": "もういちど",
     "level": "N5",
@@ -17101,6 +17737,7 @@
     "original": "もう一度"
   },
   {
+    "id": 637,
     "koreans": ["목요일"],
     "pronunciation": "もくようび",
     "level": "N5",
@@ -17129,6 +17766,7 @@
     "original": "木曜日"
   },
   {
+    "id": 638,
     "koreans": ["여보세요"],
     "pronunciation": "もしもし",
     "level": "N5",
@@ -17157,6 +17795,7 @@
     "original": null
   },
   {
+    "id": 639,
     "koreans": ["더, 더욱, 좀더"],
     "pronunciation": "もっと",
     "level": "N5",
@@ -17185,6 +17824,7 @@
     "original": null
   },
   {
+    "id": 640,
     "koreans": [
       "쥐다, 들다",
       "가지다",
@@ -17217,6 +17857,7 @@
     "original": "持つ"
   },
   {
+    "id": 641,
     "koreans": ["것, 물건", "어쩐지, 어딘지", "거리, …물"],
     "pronunciation": "もの",
     "level": "N5",
@@ -17245,6 +17886,7 @@
     "original": "物"
   },
   {
+    "id": 642,
     "koreans": ["문", "대문, 출입구", "…문"],
     "pronunciation": "もん",
     "level": "N5",
@@ -17273,6 +17915,7 @@
     "original": "門"
   },
   {
+    "id": 643,
     "koreans": ["문제"],
     "pronunciation": "もんだい",
     "level": "N5",
@@ -17301,6 +17944,7 @@
     "original": "問題"
   },
   {
+    "id": 644,
     "koreans": [
       "채소 가게, 채소 장수",
       "깊이는 없지만 여러 가지 일에 두루 밝은 사람, 또, 취미가 많은 사람"
@@ -17332,6 +17976,7 @@
     "original": "八百屋"
   },
   {
+    "id": 645,
     "koreans": ["야채, 채소, 푸성귀"],
     "pronunciation": "やさい",
     "level": "N5",
@@ -17360,6 +18005,7 @@
     "original": "野菜"
   },
   {
+    "id": 646,
     "koreans": [
       "싸다",
       "편하다, 평온하다",
@@ -17392,6 +18038,7 @@
     "original": "安い"
   },
   {
+    "id": 647,
     "koreans": ["쉼, 휴식", "쉬는 시간", "휴일, 휴가"],
     "pronunciation": "やすみ",
     "level": "N5",
@@ -17420,6 +18067,7 @@
     "original": "休み"
   },
   {
+    "id": 648,
     "koreans": ["쉬다", "편해지다", "→やすめる"],
     "pronunciation": "やす-む",
     "level": "N5",
@@ -17448,6 +18096,7 @@
     "original": "休む"
   },
   {
+    "id": 649,
     "koreans": [
       "산",
       "광산, 전하여, 요행을 바라고 하는 모험·투기",
@@ -17480,6 +18129,7 @@
     "original": "山"
   },
   {
+    "id": 650,
     "koreans": ["저녁때, 해질녘"],
     "pronunciation": "ゆうがた",
     "level": "N5",
@@ -17508,6 +18158,7 @@
     "original": "夕方"
   },
   {
+    "id": 651,
     "koreans": ["저녁밥"],
     "pronunciation": "ゆうはん",
     "level": "N5",
@@ -17536,6 +18187,7 @@
     "original": "夕飯"
   },
   {
+    "id": 652,
     "koreans": ["눈, 또, 흰 것의 비유"],
     "pronunciation": "ゆき",
     "level": "N5",
@@ -17564,6 +18216,7 @@
     "original": "雪"
   },
   {
+    "id": 653,
     "koreans": ["천천히, 서서히", "넉넉히, 충분히"],
     "pronunciation": "ゆっくり",
     "level": "N5",
@@ -17589,6 +18242,7 @@
     "original": null
   },
   {
+    "id": 654,
     "koreans": ["좋다", "뛰어나다, 훌륭하다", "바람직하다, 바라다"],
     "pronunciation": "よ-い",
     "level": "N5",
@@ -17617,6 +18271,7 @@
     "original": "良い·善い·好い"
   },
   {
+    "id": 655,
     "koreans": ["초여드렛날, 8일간"],
     "pronunciation": "ようか",
     "level": "N5",
@@ -17645,6 +18300,7 @@
     "original": "八日"
   },
   {
+    "id": 656,
     "koreans": ["양복"],
     "pronunciation": "ようふく",
     "level": "N5",
@@ -17673,6 +18329,7 @@
     "original": "洋服"
   },
   {
+    "id": 657,
     "koreans": ["4엔"],
     "pronunciation": "よえん",
     "level": "N5",
@@ -17689,6 +18346,7 @@
     "original": "四円"
   },
   {
+    "id": 658,
     "koreans": ["옆", "가로", "측면"],
     "pronunciation": "よこ",
     "level": "N5",
@@ -17717,6 +18375,7 @@
     "original": "横"
   },
   {
+    "id": 659,
     "koreans": ["4시"],
     "pronunciation": "よじ",
     "level": "N5",
@@ -17745,6 +18404,7 @@
     "original": "四時"
   },
   {
+    "id": 660,
     "koreans": ["4일, 나흘, 초나흗날"],
     "pronunciation": "よっか",
     "level": "N5",
@@ -17773,6 +18433,7 @@
     "original": "四日"
   },
   {
+    "id": 661,
     "koreans": ["→よつ1"],
     "pronunciation": "よっつ",
     "level": "N5",
@@ -17801,6 +18462,7 @@
     "original": "四つ"
   },
   {
+    "id": 662,
     "koreans": ["4명"],
     "pronunciation": "よにん",
     "level": "N5",
@@ -17829,6 +18491,7 @@
     "original": "四人"
   },
   {
+    "id": 663,
     "koreans": ["4년"],
     "pronunciation": "よねん",
     "level": "N5",
@@ -17857,6 +18520,7 @@
     "original": "四年"
   },
   {
+    "id": 664,
     "koreans": ["부르다", "소리내어 부르다", "큰 소리로 외치다"],
     "pronunciation": "よ-ぶ",
     "level": "N5",
@@ -17885,6 +18549,7 @@
     "original": "呼ぶ"
   },
   {
+    "id": 665,
     "koreans": ["읽다", "소리내어 읽다", "보고 이해하다"],
     "pronunciation": "よ-む",
     "level": "N5",
@@ -17913,6 +18578,7 @@
     "original": "読む"
   },
   {
+    "id": 666,
     "koreans": ["밤"],
     "pronunciation": "よる",
     "level": "N5",
@@ -17941,6 +18607,7 @@
     "original": "夜"
   },
   {
+    "id": 667,
     "koreans": ["약하다, 모자라다"],
     "pronunciation": "よわ-い",
     "level": "N5",
@@ -17969,6 +18636,7 @@
     "original": "弱い"
   },
   {
+    "id": 668,
     "koreans": ["4층"],
     "pronunciation": "よんかい",
     "level": "N5",
@@ -17989,6 +18657,7 @@
     "original": "四階"
   },
   {
+    "id": 669,
     "koreans": ["4회"],
     "pronunciation": "よんかい",
     "level": "N5",
@@ -18017,6 +18686,7 @@
     "original": "四回"
   },
   {
+    "id": 670,
     "koreans": ["4개"],
     "pronunciation": "よんこ",
     "level": "N5",
@@ -18042,6 +18712,7 @@
     "original": "四個"
   },
   {
+    "id": 671,
     "koreans": ["네 잔, 넉 잔"],
     "pronunciation": "よんはい",
     "level": "N5",
@@ -18054,6 +18725,7 @@
     "original": "四杯"
   },
   {
+    "id": 672,
     "koreans": ["4배"],
     "pronunciation": "よんばい",
     "level": "N5",
@@ -18082,6 +18754,7 @@
     "original": "四倍"
   },
   {
+    "id": 673,
     "koreans": ["4번"],
     "pronunciation": "よんばん",
     "level": "N5",
@@ -18110,6 +18783,7 @@
     "original": "四番"
   },
   {
+    "id": 674,
     "koreans": ["4마리"],
     "pronunciation": "よんひき",
     "level": "N5",
@@ -18126,6 +18800,7 @@
     "original": "四匹"
   },
   {
+    "id": 675,
     "koreans": ["4분"],
     "pronunciation": "よんぷん",
     "level": "N5",
@@ -18154,6 +18829,7 @@
     "original": "四分"
   },
   {
+    "id": 676,
     "koreans": ["4자루"],
     "pronunciation": "よんほん",
     "level": "N5",
@@ -18173,6 +18849,7 @@
     "original": "四本"
   },
   {
+    "id": 677,
     "koreans": ["4장"],
     "pronunciation": "よんまい",
     "level": "N5",
@@ -18193,6 +18870,7 @@
     "original": "四枚"
   },
   {
+    "id": 678,
     "koreans": ["내월, 다음 달"],
     "pronunciation": "らいげつ",
     "level": "N5",
@@ -18221,6 +18899,7 @@
     "original": "来月"
   },
   {
+    "id": 679,
     "koreans": ["내주, 다음 주"],
     "pronunciation": "らいしゅう",
     "level": "N5",
@@ -18249,6 +18928,7 @@
     "original": "来週"
   },
   {
+    "id": 680,
     "koreans": ["내년, 명년"],
     "pronunciation": "らいねん",
     "level": "N5",
@@ -18277,6 +18957,7 @@
     "original": "来年"
   },
   {
+    "id": 681,
     "koreans": ["유학생"],
     "pronunciation": "りゅうがくせい",
     "level": "N5",
@@ -18305,6 +18986,7 @@
     "original": "留学生"
   },
   {
+    "id": 682,
     "koreans": [
       "요리",
       "음식을 만듦, 또, 음식",
@@ -18337,6 +19019,7 @@
     "original": "料理"
   },
   {
+    "id": 683,
     "koreans": ["육, 여섯"],
     "pronunciation": "ろく",
     "level": "N5",
@@ -18365,6 +19048,7 @@
     "original": "六"
   },
   {
+    "id": 684,
     "koreans": ["6엔"],
     "pronunciation": "ろくえん",
     "level": "N5",
@@ -18377,6 +19061,7 @@
     "original": "六円"
   },
   {
+    "id": 685,
     "koreans": ["6월"],
     "pronunciation": "ろくがつ",
     "level": "N5",
@@ -18405,6 +19090,7 @@
     "original": "六月"
   },
   {
+    "id": 686,
     "koreans": ["여섯 시", "육시, 하루를 여섯으로 나눈 염불 독경의 시각"],
     "pronunciation": "ろくじ",
     "level": "N5",
@@ -18433,6 +19119,7 @@
     "original": "六時"
   },
   {
+    "id": 687,
     "koreans": ["6명"],
     "pronunciation": "ろくにん",
     "level": "N5",
@@ -18461,6 +19148,7 @@
     "original": "六人"
   },
   {
+    "id": 688,
     "koreans": ["6년"],
     "pronunciation": "ろくねん",
     "level": "N5",
@@ -18489,6 +19177,7 @@
     "original": "六年"
   },
   {
+    "id": 689,
     "koreans": ["6배"],
     "pronunciation": "ろくばい",
     "level": "N5",
@@ -18501,6 +19190,7 @@
     "original": "六倍"
   },
   {
+    "id": 690,
     "koreans": ["6번"],
     "pronunciation": "ろくばん",
     "level": "N5",
@@ -18520,6 +19210,7 @@
     "original": "六番"
   },
   {
+    "id": 691,
     "koreans": ["6장"],
     "pronunciation": "ろくまい",
     "level": "N5",
@@ -18541,6 +19232,7 @@
     "original": "六枚"
   },
   {
+    "id": 692,
     "koreans": ["6층"],
     "pronunciation": "ろっかい",
     "level": "N5",
@@ -18569,6 +19261,7 @@
     "original": "六階"
   },
   {
+    "id": 693,
     "koreans": ["6회"],
     "pronunciation": "ろっかい",
     "level": "N5",
@@ -18597,6 +19290,7 @@
     "original": "六回"
   },
   {
+    "id": 694,
     "koreans": ["6개"],
     "pronunciation": "ろっこ",
     "level": "N5",
@@ -18614,6 +19308,7 @@
     "original": "六個"
   },
   {
+    "id": 695,
     "koreans": ["여섯 잔"],
     "pronunciation": "ろっぱい",
     "level": "N5",
@@ -18626,6 +19321,7 @@
     "original": "六杯"
   },
   {
+    "id": 696,
     "koreans": ["6마리"],
     "pronunciation": "ろっぴき",
     "level": "N5",
@@ -18642,6 +19338,7 @@
     "original": "六匹"
   },
   {
+    "id": 697,
     "koreans": ["6분"],
     "pronunciation": "ろっぷん",
     "level": "N5",
@@ -18670,6 +19367,7 @@
     "original": "六分"
   },
   {
+    "id": 698,
     "koreans": ["6자루"],
     "pronunciation": "ろっぽん",
     "level": "N5",
@@ -18691,6 +19389,7 @@
     "original": "六本"
   },
   {
+    "id": 699,
     "koreans": ["알다", "판명되다", "판단·이해할 수 있다"],
     "pronunciation": "わか-る",
     "level": "N5",
@@ -18719,6 +19418,7 @@
     "original": "分(か)る·判る·解る"
   },
   {
+    "id": 700,
     "koreans": ["나, 저"],
     "pronunciation": "わたし",
     "level": "N5",
@@ -18747,6 +19447,7 @@
     "original": "私"
   },
   {
+    "id": 701,
     "koreans": ["나쁘다", "못되다", "좋지 않다"],
     "pronunciation": "わる-い",
     "level": "N5",
@@ -18775,6 +19476,7 @@
     "original": "悪い"
   },
   {
+    "id": 702,
     "koreans": ["아파트, 공동 주택"],
     "pronunciation": "アパート",
     "level": "N5",
@@ -18803,6 +19505,7 @@
     "original": null
   },
   {
+    "id": 703,
     "koreans": [
       "엘리베이터",
       "승강기",
@@ -18832,6 +19535,7 @@
     "original": null
   },
   {
+    "id": 704,
     "koreans": ["컵", "손잡이 달린 찻잔", "상배"],
     "pronunciation": "カップ",
     "level": "N5",
@@ -18854,6 +19558,7 @@
     "original": null
   },
   {
+    "id": 705,
     "koreans": ["카메라"],
     "pronunciation": "カメラ",
     "level": "N5",
@@ -18876,6 +19581,7 @@
     "original": null
   },
   {
+    "id": 706,
     "koreans": ["캘린더, 달력, 행사 일람표"],
     "pronunciation": "カレンダー",
     "level": "N5",
@@ -18901,6 +19607,7 @@
     "original": null
   },
   {
+    "id": 707,
     "koreans": ["기타"],
     "pronunciation": "ギター",
     "level": "N5",
@@ -18929,6 +19636,7 @@
     "original": null
   },
   {
+    "id": 708,
     "koreans": ["클래스", "학급", "등급, 계급"],
     "pronunciation": "クラス",
     "level": "N5",
@@ -18957,6 +19665,7 @@
     "original": null
   },
   {
+    "id": 709,
     "koreans": ["글라스, 유리컵", "안경, 쌍안경"],
     "pronunciation": "グラス",
     "level": "N5",
@@ -18985,6 +19694,7 @@
     "original": null
   },
   {
+    "id": 710,
     "koreans": ["컵"],
     "pronunciation": "コップ",
     "level": "N5",
@@ -19013,6 +19723,7 @@
     "original": null
   },
   {
+    "id": 711,
     "koreans": ["카피, 사본", "초고, 문안"],
     "pronunciation": "コピー",
     "level": "N5",
@@ -19041,6 +19752,7 @@
     "original": null
   },
   {
+    "id": 712,
     "koreans": ["코트", "여자가 일본 옷 위에 입는 외투", "양복 위에 입는 외투"],
     "pronunciation": "コート",
     "level": "N5",
@@ -19066,6 +19778,7 @@
     "original": null
   },
   {
+    "id": 713,
     "koreans": ["커피"],
     "pronunciation": "コーヒー",
     "level": "N5",
@@ -19094,6 +19807,7 @@
     "original": null
   },
   {
+    "id": 714,
     "koreans": ["셔츠", "와이셔츠·폴로셔츠 따위"],
     "pronunciation": "シャツ",
     "level": "N5",
@@ -19122,6 +19836,7 @@
     "original": null
   },
   {
+    "id": 715,
     "koreans": ["샤워, 샤워 장치"],
     "pronunciation": "シャワー",
     "level": "N5",
@@ -19150,6 +19865,7 @@
     "original": null
   },
   {
+    "id": 716,
     "koreans": [
       "스커트",
       "치마",
@@ -19176,6 +19892,7 @@
     "original": null
   },
   {
+    "id": 717,
     "koreans": ["스토브, 난로"],
     "pronunciation": "ストーブ",
     "level": "N5",
@@ -19201,6 +19918,7 @@
     "original": null
   },
   {
+    "id": 718,
     "koreans": ["스푼, 양식 숟가락"],
     "pronunciation": "スプーン",
     "level": "N5",
@@ -19229,6 +19947,7 @@
     "original": null
   },
   {
+    "id": 719,
     "koreans": ["스포츠"],
     "pronunciation": "スポーツ",
     "level": "N5",
@@ -19254,6 +19973,7 @@
     "original": null
   },
   {
+    "id": 720,
     "koreans": ["즈봉, 바지"],
     "pronunciation": "ズボン",
     "level": "N5",
@@ -19282,6 +20002,7 @@
     "original": null
   },
   {
+    "id": 721,
     "koreans": ["스웨터, 털 재킷"],
     "pronunciation": "セーター",
     "level": "N5",
@@ -19310,6 +20031,7 @@
     "original": null
   },
   {
+    "id": 722,
     "koreans": ["제로, 영"],
     "pronunciation": "ゼロ",
     "level": "N5",
@@ -19338,6 +20060,7 @@
     "original": null
   },
   {
+    "id": 723,
     "koreans": ["택시, →ハイヤー"],
     "pronunciation": "タクシー",
     "level": "N5",
@@ -19366,6 +20089,7 @@
     "original": null
   },
   {
+    "id": 724,
     "koreans": ["담배", "불을 붙여 피우는 기호품", "가짓과의 일년초"],
     "pronunciation": "タバコ",
     "level": "N5",
@@ -19391,6 +20115,7 @@
     "original": null
   },
   {
+    "id": 725,
     "koreans": ["테스트, 검사, 시험"],
     "pronunciation": "テスト",
     "level": "N5",
@@ -19416,6 +20141,7 @@
     "original": null
   },
   {
+    "id": 726,
     "koreans": ["‘テレビジョン’의 준말"],
     "pronunciation": "テレビ",
     "level": "N5",
@@ -19441,6 +20167,7 @@
     "original": null
   },
   {
+    "id": 727,
     "koreans": ["테이블", "탁자, 식탁", "표, 목록"],
     "pronunciation": "テーブル",
     "level": "N5",
@@ -19466,6 +20193,7 @@
     "original": null
   },
   {
+    "id": 728,
     "koreans": [
       "테이프",
       "환송·환영용 및 결승선에 치는 것",
@@ -19498,6 +20226,7 @@
     "original": null
   },
   {
+    "id": 729,
     "koreans": ["‘デパートメントストア’의 준말"],
     "pronunciation": "デパート",
     "level": "N5",
@@ -19526,6 +20255,7 @@
     "original": null
   },
   {
+    "id": 730,
     "koreans": ["‘トイレット’의 준말"],
     "pronunciation": "トイレ",
     "level": "N5",
@@ -19554,6 +20284,7 @@
     "original": null
   },
   {
+    "id": 731,
     "koreans": ["도어, 문"],
     "pronunciation": "ドア",
     "level": "N5",
@@ -19582,6 +20313,7 @@
     "original": null
   },
   {
+    "id": 732,
     "koreans": ["나이프, 서양식 작은 칼"],
     "pronunciation": "ナイフ",
     "level": "N5",
@@ -19607,6 +20339,7 @@
     "original": null
   },
   {
+    "id": 733,
     "koreans": ["넥타이"],
     "pronunciation": "ネクタイ",
     "level": "N5",
@@ -19635,6 +20368,7 @@
     "original": null
   },
   {
+    "id": 734,
     "koreans": ["노트", "주, 주석", "필기해 둠, 잊지 않게 써 둔 것"],
     "pronunciation": "ノート",
     "level": "N5",
@@ -19663,6 +20397,7 @@
     "original": null
   },
   {
+    "id": 735,
     "koreans": ["‘ハンカチーフ’의 준말"],
     "pronunciation": "ハンカチ",
     "level": "N5",
@@ -19691,6 +20426,7 @@
     "original": null
   },
   {
+    "id": 736,
     "koreans": ["버스"],
     "pronunciation": "バス",
     "level": "N5",
@@ -19719,6 +20455,7 @@
     "original": null
   },
   {
+    "id": 737,
     "koreans": ["빵, 전하여, 생활의 양식"],
     "pronunciation": "パン",
     "level": "N5",
@@ -19741,6 +20478,7 @@
     "original": null
   },
   {
+    "id": 738,
     "koreans": ["펜"],
     "pronunciation": "ペン",
     "level": "N5",
@@ -19766,6 +20504,7 @@
     "original": null
   },
   {
+    "id": 739,
     "koreans": ["호텔"],
     "pronunciation": "ホテル",
     "level": "N5",
@@ -19791,6 +20530,7 @@
     "original": null
   },
   {
+    "id": 740,
     "koreans": ["보탕, 단추", "버튼, 초인종 등의 누름단추"],
     "pronunciation": "ボタン",
     "level": "N5",
@@ -19819,6 +20559,7 @@
     "original": null
   },
   {
+    "id": 741,
     "koreans": ["볼펜"],
     "pronunciation": "ボールペン",
     "level": "N5",
@@ -19841,6 +20582,7 @@
     "original": null
   },
   {
+    "id": 742,
     "koreans": ["포켓, 호주머니"],
     "pronunciation": "ポケット",
     "level": "N5",
@@ -19860,6 +20602,7 @@
     "original": null
   },
   {
+    "id": 743,
     "koreans": ["라디오"],
     "pronunciation": "ラジオ",
     "level": "N5",
@@ -19882,6 +20625,7 @@
     "original": null
   },
   {
+    "id": 744,
     "koreans": ["레스토랑, 양식 식당"],
     "pronunciation": "レストラン",
     "level": "N5",
