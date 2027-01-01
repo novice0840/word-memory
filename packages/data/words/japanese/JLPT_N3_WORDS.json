@@ -286,8 +286,8 @@
     "level": "N3",
     "sentences": [
       {
-        "korean": "<strong>青白い</strong>。",
-        "original": "창백하고 파리하다."
+        "korean": "창백하고 파리하다.",
+        "original": "<strong>青白い</strong>。"
       },
       {
         "korean": "창백한 얼굴을 한 인텔리",
@@ -381,9 +381,9 @@
     "pronunciation": "あきら-める",
     "level": "N3",
     "sentences": [
-      { "korean": "<strong>諦める</strong>。", "original": "마음을 접다." },
-      { "korean": "<strong>諦める</strong>。", "original": "나자빠져 있다." },
-      { "korean": "<strong>諦める</strong>。", "original": "체념을 하다." },
+      { "korean": "마음을 접다.", "original": "<strong>諦める</strong>。" },
+      { "korean": "나자빠져 있다.", "original": "<strong>諦める</strong>。" },
+      { "korean": "체념을 하다.", "original": "<strong>諦める</strong>。" },
       {
         "korean": "하는 수 없이 단념하다",
         "original": "<ruby><rb>仕方</rb><rt>しかた</rt></ruby>なく<ruby><rb>諦</rb><rt>あきら</rt></ruby>める"
@@ -1300,7 +1300,7 @@
         "korean": "황급히 굴다",
         "original": "<ruby><rb>慌</rb><rt>あわ</rt></ruby>てる"
       },
-      { "korean": "<strong>慌てる</strong>。", "original": "미리 설치다." },
+      { "korean": "미리 설치다.", "original": "<strong>慌てる</strong>。" },
       {
         "korean": "비밀이 탄로 나서 당황하다",
         "original": "<ruby><rb>秘密</rb><rt>ひみつ</rt></ruby>がばれて<ruby><rb>慌</rb><rt>あわ</rt></ruby>てる"
@@ -1489,7 +1489,7 @@
     "pronunciation": "いがいに",
     "level": "N3",
     "sentences": [
-      { "korean": "<strong>意外に</strong>。", "original": "생각 밖으로." },
+      { "korean": "생각 밖으로.", "original": "<strong>意外に</strong>。" },
       {
         "korean": "뜻밖에도 바싹 말라 쇠약해졌다.",
         "original": "<ruby><rb>意外</rb><rt>いがい</rt></ruby>にもやせ<ruby><rb>枯</rb><rt>が</rt></ruby>れた"
@@ -4102,7 +4102,7 @@
     "pronunciation": "おご-る",
     "level": "N3",
     "sentences": [
-      { "korean": "<strong>奢る</strong>。", "original": "한턱을 쏘다." },
+      { "korean": "한턱을 쏘다.", "original": "<strong>奢る</strong>。" },
       {
         "korean": "호기롭게[통 크게] 한턱 쓰다",
         "original": "<ruby><rb>気前</rb><rt>きまえ</rt></ruby>よく<ruby><rb>奢</rb><rt>おご</rt></ruby>る"
@@ -4673,7 +4673,7 @@
     "pronunciation": "お-る",
     "level": "N3",
     "sentences": [
-      { "korean": "<strong>折る</strong>。", "original": "부러뜨리다" },
+      { "korean": "부러뜨리다", "original": "<strong>折る</strong>。" },
       {
         "korean": "허리를 굽히다; 굴복하다; 도중에 방해하다",
         "original": "<ruby><rb>腰</rb><rt>こし</rt></ruby>を<ruby><rb>折</rb><rt>お</rt></ruby>る"
@@ -4726,8 +4726,8 @@
     "pronunciation": "おろ-す",
     "level": "N3",
     "sentences": [
-      { "korean": "<strong>降ろす</strong>。", "original": "떨어트려 주다." },
-      { "korean": "<strong>降ろす</strong>。", "original": "떨구어 주다." },
+      { "korean": "떨어트려 주다.", "original": "<strong>降ろす</strong>。" },
+      { "korean": "떨구어 주다.", "original": "<strong>降ろす</strong>。" },
       {
         "korean": "사장 자리에서 물러나게 하다",
         "original": "<ruby><rb>社長</rb><rt>しゃちょう</rt></ruby>の<ruby><rb>座</rb><rt>ざ</rt></ruby>から<ruby><rb>降</rb><rt>お</rt></ruby>ろす"
@@ -5708,7 +5708,7 @@
     "pronunciation": "かさな-る",
     "level": "N3",
     "sentences": [
-      { "korean": "<strong>重なる</strong>。", "original": "켜켜이 앉다." },
+      { "korean": "켜켜이 앉다.", "original": "<strong>重なる</strong>。" },
       {
         "korean": "산길에 마른 잎이 떨어져 쌓이다.",
         "original": "<ruby><rb>山道</rb><rt>やまみち</rt></ruby>に<ruby><rb>枯</rb><rt>か</rt></ruby>れ<ruby><rb>葉</rb><rt>は</rt></ruby>が<ruby><rb>落重</rb><rt>おちかさ</rt></ruby>なる"
@@ -5733,9 +5733,9 @@
     "pronunciation": "かさ-ねる",
     "level": "N3",
     "sentences": [
-      { "korean": "<strong>重ねる</strong>。", "original": "켜켜이 놓다." },
-      { "korean": "<strong>重ねる</strong>。", "original": "켜켜로 놓다." },
-      { "korean": "<strong>重ねる</strong>。", "original": "켜켜로 얹다." },
+      { "korean": "켜켜이 놓다.", "original": "<strong>重ねる</strong>。" },
+      { "korean": "켜켜로 놓다.", "original": "<strong>重ねる</strong>。" },
+      { "korean": "켜켜로 얹다.", "original": "<strong>重ねる</strong>。" },
       {
         "korean": "여러 성상을 거듭하다; 오랜 세월이 흐르다.",
         "original": "<ruby><rb>幾</rb><rt>いく</rt></ruby><ruby><rb>星霜</rb><rt>せいそう</rt></ruby>を<ruby><rb>重</rb><rt>かさ</rt></ruby>ねる"
@@ -7818,7 +7818,7 @@
     "pronunciation": "きづ-く",
     "level": "N3",
     "sentences": [
-      { "korean": "<strong>気付く</strong>。", "original": "눈치를 차리다." },
+      { "korean": "눈치를 차리다.", "original": "<strong>気付く</strong>。" },
       {
         "korean": "잊은 것을 알아차리다",
         "original": "<ruby><rb>忘</rb><rt>わす</rt></ruby>れ<ruby><rb>物</rb><rt>もの</rt></ruby>に<ruby><rb>気付</rb><rt>きづ</rt></ruby>く"
@@ -8688,7 +8688,7 @@
         "korean": "금연석.",
         "original": "<ruby><rb>禁煙</rb><rt>きんえん</rt></ruby><ruby><rb>席</rb><rt>せき</rt></ruby>"
       },
-      { "korean": "<strong>禁煙席</strong>。", "original": "비흡연자 좌석." },
+      { "korean": "비흡연자 좌석.", "original": "<strong>禁煙席</strong>。" },
       {
         "korean": "나는 담배 냄새를 싫어해서 금연석에 앉았다.",
         "original": "私は煙草のにおいが嫌いで禁煙席に座った。"
@@ -9594,8 +9594,8 @@
     "pronunciation": "くわし-い",
     "level": "N3",
     "sentences": [
-      { "korean": "<strong>詳しい</strong>。", "original": "환하게 알다." },
-      { "korean": "<strong>詳しい</strong>。", "original": "환히 꿰뚫다." },
+      { "korean": "환하게 알다.", "original": "<strong>詳しい</strong>。" },
+      { "korean": "환히 꿰뚫다.", "original": "<strong>詳しい</strong>。" },
       {
         "korean": "상세한 것은 나중에 이야기하겠다",
         "original": "<ruby><rb>詳</rb><rt>くわ</rt></ruby>しい<ruby><rb>事</rb><rt>こと</rt></ruby>は<ruby><rb>後</rb><rt>あと</rt></ruby>で<ruby><rb>話</rb><rt>はな</rt></ruby>す"
@@ -12680,7 +12680,7 @@
     "pronunciation": "さけ-ぶ",
     "level": "N3",
     "sentences": [
-      { "korean": "<strong>叫ぶ</strong>。", "original": "소리를 외치다." },
+      { "korean": "소리를 외치다.", "original": "<strong>叫ぶ</strong>。" },
       {
         "korean": "와 하고 고함치는 군중",
         "original": "わあと<ruby><rb>叫</rb><rt>さけ</rt></ruby>ぶ<ruby><rb>群衆</rb><rt>ぐんしゅう</rt></ruby>"
@@ -12789,7 +12789,7 @@
     "pronunciation": "さそ-う",
     "level": "N3",
     "sentences": [
-      { "korean": "<strong>誘う</strong>。", "original": "수작을 붙이다." },
+      { "korean": "수작을 붙이다.", "original": "<strong>誘う</strong>。" },
       {
         "korean": "스키 타러 가자고 권하다",
         "original": "スキーに<ruby><rb>誘</rb><rt>さそ</rt></ruby>う"
@@ -18210,7 +18210,7 @@
     "pronunciation": "すす-める",
     "level": "N3",
     "sentences": [
-      { "korean": "<strong>進める</strong>。", "original": "진도를 나가다." },
+      { "korean": "진도를 나가다.", "original": "<strong>進める</strong>。" },
       {
         "korean": "말을 달리다, 다음 단계로 나아가다",
         "original": "<ruby><rb>駒</rb><rt>こま</rt></ruby>を<ruby><rb>進</rb><rt>すす</rt></ruby>める"
@@ -19717,7 +19717,7 @@
     "pronunciation": "ぜひ",
     "level": "N3",
     "sentences": [
-      { "korean": "<strong>是非</strong>。", "original": "옳고 그른 시비." },
+      { "korean": "옳고 그른 시비.", "original": "<strong>是非</strong>。" },
       {
         "korean": "할 수 없이; 부득이",
         "original": "<ruby><rb>是非</rb><rt>ぜひ</rt></ruby>に<ruby><rb>及</rb><rt>およ</rt></ruby>ばず"
@@ -20465,7 +20465,7 @@
     "pronunciation": "そろ-う",
     "level": "N3",
     "sentences": [
-      { "korean": "<strong>揃う</strong>。", "original": "구비가 되다." },
+      { "korean": "구비가 되다.", "original": "<strong>揃う</strong>。" },
       {
         "korean": "필요한 인물이 다 모이다; 산전수전의 노장들이 관계자로서 (한자리에) 모이다",
         "original": "<ruby><rb>役者</rb><rt>やくしゃ</rt></ruby>が<ruby><rb>揃</rb><rt>そろ</rt></ruby>う"
@@ -20490,7 +20490,7 @@
     "pronunciation": "そろ-える",
     "level": "N3",
     "sentences": [
-      { "korean": "<strong>揃える</strong>。", "original": "구비를 하다." },
+      { "korean": "구비를 하다.", "original": "<strong>揃える</strong>。" },
       {
         "korean": "벗은 신발을 가지런히 하다",
         "original": "<ruby><rb>脱</rb><rt>ぬ</rt></ruby>いだ<ruby><rb>靴</rb><rt>くつ</rt></ruby>を<ruby><rb>揃</rb><rt>そろ</rt></ruby>える"
@@ -20907,10 +20907,10 @@
     "pronunciation": "たお-す",
     "level": "N3",
     "sentences": [
-      { "korean": "<strong>倒す</strong>。", "original": "자빠뜨리다" },
-      { "korean": "<strong>倒す</strong>。", "original": "넘어뜨리다" },
-      { "korean": "<strong>倒す</strong>。", "original": "휘딱 젖히다." },
-      { "korean": "<strong>倒す</strong>。", "original": "쓰러뜨리다" },
+      { "korean": "자빠뜨리다", "original": "<strong>倒す</strong>。" },
+      { "korean": "넘어뜨리다", "original": "<strong>倒す</strong>。" },
+      { "korean": "휘딱 젖히다.", "original": "<strong>倒す</strong>。" },
+      { "korean": "쓰러뜨리다", "original": "<strong>倒す</strong>。" },
       {
         "korean": "그 자리에서 일곱 사람이나 쓰러뜨리다",
         "original": "<ruby><rb>矢庭</rb><rt>やにわ</rt></ruby>に<ruby><rb>七人</rb><rt>しちにん</rt></ruby>も<ruby><rb>倒</rb><rt>たお</rt></ruby>す"
@@ -20955,7 +20955,7 @@
         "korean": "높이다",
         "original": "<ruby><rb>高</rb><rt>たか</rt></ruby>める."
       },
-      { "korean": "<strong>高める</strong>。", "original": "고조시키다" },
+      { "korean": "고조시키다", "original": "<strong>高める</strong>。" },
       {
         "korean": "경영의 투명성을 (한층 더) 높이다",
         "original": "<ruby><rb>経営</rb><rt>けいえい</rt></ruby>の<ruby><rb>透明</rb><rt>とうめい</rt></ruby><ruby><rb>性</rb><rt>せい</rt></ruby>を<ruby><rb>高</rb><rt>たか</rt></ruby>める"
@@ -21232,7 +21232,7 @@
     "pronunciation": "たた-く",
     "level": "N3",
     "sentences": [
-      { "korean": "<strong>叩く</strong>。", "original": "매를 때리다." },
+      { "korean": "매를 때리다.", "original": "<strong>叩く</strong>。" },
       {
         "korean": "남의 말에 맞장구치며 비위를 맞추다; 북을 치다",
         "original": "<ruby><rb>太鼓</rb><rt>たいこ</rt></ruby>を<ruby><rb>叩</rb><rt>たた</rt></ruby>く"
@@ -22088,7 +22088,7 @@
     "pronunciation": "だ-く",
     "level": "N3",
     "sentences": [
-      { "korean": "<strong>抱く</strong>。", "original": "보듬어 안다." },
+      { "korean": "보듬어 안다.", "original": "<strong>抱く</strong>。" },
       {
         "korean": "위화감을 품다; 위화감이 들다",
         "original": "<ruby><rb>違和</rb><rt>いわ</rt></ruby><ruby><rb>感</rb><rt>かん</rt></ruby>を<ruby><rb>抱</rb><rt>いだ</rt></ruby>く"
@@ -22381,7 +22381,7 @@
     "pronunciation": "ちかづ-く",
     "level": "N3",
     "sentences": [
-      { "korean": "<strong>近づく</strong>。", "original": "가까이 다가가다." },
+      { "korean": "가까이 다가가다.", "original": "<strong>近づく</strong>。" },
       {
         "korean": "죽을 때가 되어 가다",
         "original": "<ruby><rb>死</rb><rt>し</rt></ruby>に<ruby><rb>時</rb><rt>どき</rt></ruby>が<ruby><rb>近</rb><rt>ちか</rt></ruby>づく."
@@ -22434,7 +22434,7 @@
     "pronunciation": "ちかみち",
     "level": "N3",
     "sentences": [
-      { "korean": "<strong>近道</strong>。", "original": "빠른 지름길." },
+      { "korean": "빠른 지름길.", "original": "<strong>近道</strong>。" },
       {
         "korean": "질러가는 길로 역에 가다.",
         "original": "<ruby><rb>近道</rb><rt>ちかみち</rt></ruby>して<ruby><rb>駅</rb><rt>えき</rt></ruby>へ<ruby><rb>行</rb><rt>い</rt></ruby>く"
@@ -24130,7 +24130,7 @@
     "pronunciation": "つぶ-す",
     "level": "N3",
     "sentences": [
-      { "korean": "<strong>潰す</strong>。", "original": "결딴을 내다." },
+      { "korean": "결딴을 내다.", "original": "<strong>潰す</strong>。" },
       {
         "korean": "체면을 손상하다; 체면을 잃다",
         "original": "<ruby><rb>顔</rb><rt>かお</rt></ruby>を<ruby><rb>潰</rb><rt>つぶ</rt></ruby>す"
@@ -24323,7 +24323,7 @@
     "pronunciation": "ていいん",
     "level": "N3",
     "sentences": [
-      { "korean": "<strong>定員</strong>。", "original": "고정적 인원." },
+      { "korean": "고정적 인원.", "original": "<strong>定員</strong>。" },
       {
         "korean": "정원이 차지 않다; 정원 미달이다",
         "original": "<ruby><rb>定員</rb><rt>ていいん</rt></ruby>に<ruby><rb>満</rb><rt>み</rt></ruby>たない"
@@ -24751,7 +24751,7 @@
     "pronunciation": "であ-う",
     "level": "N3",
     "sentences": [
-      { "korean": "<strong>出会う</strong>。", "original": "만남을 갖다." },
+      { "korean": "만남을 갖다.", "original": "<strong>出会う</strong>。" },
       {
         "korean": "인상이 나쁜 사람을 만나다",
         "original": "<ruby><rb>感</rb><rt>かん</rt></ruby>じの<ruby><rb>悪</rb><rt>わる</rt></ruby>い<ruby><rb>人</rb><rt>ひと</rt></ruby>に<ruby><rb>出会</rb><rt>であ</rt></ruby>う"
@@ -25481,7 +25481,7 @@
     "pronunciation": "とくばい",
     "level": "N3",
     "sentences": [
-      { "korean": "<strong>特売</strong>。", "original": "대할인 판매." },
+      { "korean": "대할인 판매.", "original": "<strong>特売</strong>。" },
       {
         "korean": "금일 특매의 싼거리 상품.",
         "original": "<ruby><rb>本日</rb><rt>ほんじつ</rt></ruby><ruby><rb>特売</rb><rt>とくばい</rt></ruby>の<ruby><rb>目玉商品</rb><rt>めだましょうひん</rt></ruby>"
@@ -26641,7 +26641,7 @@
         "korean": "게으름 피우다",
         "original": "<ruby><rb>怠</rb><rt>なま</rt></ruby>ける"
       },
-      { "korean": "<strong>怠ける</strong>。", "original": "게으름을 피우다." },
+      { "korean": "게으름을 피우다.", "original": "<strong>怠ける</strong>。" },
       {
         "korean": "게으름 피우는 버릇이 들다",
         "original": "<ruby><rb>怠</rb><rt>なま</rt></ruby>ける<ruby><rb>癖</rb><rt>くせ</rt></ruby>がつく"
@@ -26742,7 +26742,7 @@
     "pronunciation": "なや-む",
     "level": "N3",
     "sentences": [
-      { "korean": "<strong>悩む</strong>。", "original": "고민을 하다." },
+      { "korean": "고민을 하다.", "original": "<strong>悩む</strong>。" },
       {
         "korean": "저녁 반찬을 무엇으로 할까 고민하다",
         "original": "<ruby><rb>夕飯</rb><rt>ゆうはん</rt></ruby>のおかずに<ruby><rb>悩</rb><rt>なや</rt></ruby>む"
@@ -27545,7 +27545,7 @@
         "korean": "연하장",
         "original": "<ruby><rb>年賀</rb><rt>ねんが</rt></ruby><ruby><rb>状</rb><rt>じょう</rt></ruby>."
       },
-      { "korean": "<strong>年賀状</strong>。", "original": "근하신년 카드." },
+      { "korean": "근하신년 카드.", "original": "<strong>年賀状</strong>。" },
       {
         "korean": "은사에게는 연하장을 꼭꼭 보낸다",
         "original": "<ruby><rb>恩師</rb><rt>おんし</rt></ruby>には<ruby><rb>必</rb><rt>かなら</rt></ruby>ず<ruby><rb>年賀状</rb><rt>ねんがじょう</rt></ruby>を<ruby><rb>送</rb><rt>おく</rt></ruby>る."
@@ -27794,7 +27794,7 @@
     "pronunciation": "のこ-す",
     "level": "N3",
     "sentences": [
-      { "korean": "<strong>残す</strong>。", "original": "쏙 남겨 두다." },
+      { "korean": "쏙 남겨 두다.", "original": "<strong>残す</strong>。" },
       {
         "korean": "허릿심으로 위태로운 지경을 견디다",
         "original": "<ruby><rb>粘</rb><rt>ねば</rt></ruby>り<ruby><rb>腰</rb><rt>ごし</rt></ruby>で<ruby><rb>残</rb><rt>のこ</rt></ruby>す"
@@ -27875,7 +27875,7 @@
     "pronunciation": "のぞ-く",
     "level": "N3",
     "sentences": [
-      { "korean": "<strong>除く</strong>。", "original": "쏙 제외하다." },
+      { "korean": "쏙 제외하다.", "original": "<strong>除く</strong>。" },
       {
         "korean": "군주 곁의 간신을 제거하다",
         "original": "<ruby><rb>君側</rb><rt>くんそく</rt></ruby>の<ruby><rb>奸</rb><rt>かん</rt></ruby>を<ruby><rb>除</rb><rt>のぞ</rt></ruby>く"
@@ -30364,7 +30364,7 @@
     "pronunciation": "ひろが-る",
     "level": "N3",
     "sentences": [
-      { "korean": "<strong>広がる</strong>。", "original": "무성히 나돌다." },
+      { "korean": "무성히 나돌다.", "original": "<strong>広がる</strong>。" },
       {
         "korean": "눈 아래 펼쳐지는 경관.",
         "original": "<ruby><rb>眼下</rb><rt>がんか</rt></ruby>に<ruby><rb>広</rb><rt>ひろ</rt></ruby>がる<ruby><rb>景観</rb><rt>けいかん</rt></ruby>"
@@ -32143,10 +32143,10 @@
         "original": "<ruby><rb>細</rb><rt>ほそ</rt></ruby><ruby><rb>長</rb><rt>なが</rt></ruby>い"
       },
       {
-        "korean": "<strong>細長い</strong>。",
-        "original": "길쭉길쭉 늘씬하다."
+        "korean": "길쭉길쭉 늘씬하다.",
+        "original": "<strong>細長い</strong>。"
       },
-      { "korean": "<strong>細長い</strong>。", "original": "가늘고 길다." },
+      { "korean": "가늘고 길다.", "original": "<strong>細長い</strong>。" },
       {
         "korean": "호소마키는 그 검고 날씬한 모양에서 텐포(총포)미키라고도 부릅니다.",
         "original": "<ruby><rb>細巻</rb><rt>ほそま</rt></ruby>きは、その<ruby><rb>黒</rb><rt>くろ</rt></ruby>く<ruby><rb>細長</rb><rt>ほそなが</rt></ruby>い<ruby><rb>形</rb><rt>かたち</rt></ruby>から<ruby><rb>鉄砲巻</rb><rt>てっぽうま</rt></ruby>きとも<ruby><rb>呼</rb><rt>よ</rt></ruby>ばれます。"
@@ -32840,7 +32840,7 @@
     "pronunciation": "まざ-る",
     "level": "N3",
     "sentences": [
-      { "korean": "<strong>混ざる</strong>。", "original": "엉겨 섞이다." },
+      { "korean": "엉겨 섞이다.", "original": "<strong>混ざる</strong>。" },
       {
         "korean": "여러 가지 문화가 섞이다",
         "original": "<ruby><rb>色々</rb><rt>いろいろ</rt></ruby>な<ruby><rb>文化</rb><rt>ぶんか</rt></ruby>が<ruby><rb>混</rb><rt>ま</rt></ruby>ざる"
@@ -33024,7 +33024,7 @@
     "pronunciation": "まちが-う",
     "level": "N3",
     "sentences": [
-      { "korean": "<strong>間違う</strong>。", "original": "잘못을 하다." },
+      { "korean": "잘못을 하다.", "original": "<strong>間違う</strong>。" },
       {
         "korean": "약속 날짜를 잘못 알다",
         "original": "<ruby><rb>約束</rb><rt>やくそく</rt></ruby>の<ruby><rb>日</rb><rt>ひ</rt></ruby>を<ruby><rb>間違</rb><rt>まちが</rt></ruby>う"
@@ -33869,9 +33869,9 @@
     "pronunciation": "みおく-る",
     "level": "N3",
     "sentences": [
-      { "korean": "<strong>見送る</strong>。", "original": "대접해 보내다." },
-      { "korean": "<strong>見送る</strong>。", "original": "환송을 하다." },
-      { "korean": "<strong>見送る</strong>。", "original": "배웅을 하다." },
+      { "korean": "대접해 보내다.", "original": "<strong>見送る</strong>。" },
+      { "korean": "환송을 하다.", "original": "<strong>見送る</strong>。" },
+      { "korean": "배웅을 하다.", "original": "<strong>見送る</strong>。" },
       {
         "korean": "전차 한 대를 (타지 않고) 그냥 보내다",
         "original": "<ruby><rb>一</rb><rt>ひと</rt></ruby><ruby><rb>電車</rb><rt>でんしゃ</rt></ruby>を<ruby><rb>見送</rb><rt>みおく</rt></ruby>る"
@@ -34113,7 +34113,7 @@
     "pronunciation": "みにく-い",
     "level": "N3",
     "sentences": [
-      { "korean": "<strong>醜い</strong>。", "original": "흉물스럽게 생기다." },
+      { "korean": "흉물스럽게 생기다.", "original": "<strong>醜い</strong>。" },
       {
         "korean": "사건 이면의 추악한 진실이 폭로되다",
         "original": "<ruby><rb>事件</rb><rt>じけん</rt></ruby>の<ruby><rb>裏</rb><rt>うら</rt></ruby>の<ruby><rb>醜</rb><rt>みにく</rt></ruby>い<ruby><rb>真実</rb><rt>しんじつ</rt></ruby>が<ruby><rb>暴</rb><rt>あば</rt></ruby>かれる"
@@ -35664,7 +35664,7 @@
     "pronunciation": "ものわすれ",
     "level": "N3",
     "sentences": [
-      { "korean": "<strong>物忘れ</strong>。", "original": "기억이 까물대다." },
+      { "korean": "기억이 까물대다.", "original": "<strong>物忘れ</strong>。" },
       {
         "korean": "너는 종종 잊는 일이 있어 곤란하다",
         "original": "<ruby><rb>君</rb><rt>きみ</rt></ruby>はたびたび<ruby><rb>物忘</rb><rt>ものわす</rt></ruby>れをして<ruby><rb>困</rb><rt>こま</rt></ruby>る"
@@ -36515,8 +36515,8 @@
     "pronunciation": "ゆる-す",
     "level": "N3",
     "sentences": [
-      { "korean": "<strong>許す</strong>。", "original": "허용을 하다." },
-      { "korean": "<strong>許す</strong>。", "original": "용서를 하다." },
+      { "korean": "허용을 하다.", "original": "<strong>許す</strong>。" },
+      { "korean": "용서를 하다.", "original": "<strong>許す</strong>。" },
       {
         "korean": "마음을 주다; 신뢰하다; 마음을 놓다",
         "original": "<ruby><rb>心</rb><rt>こころ</rt></ruby>を<ruby><rb>許</rb><rt>ゆる</rt></ruby>す"
@@ -36844,8 +36844,8 @@
     "pronunciation": "よこぎ-る",
     "level": "N3",
     "sentences": [
-      { "korean": "<strong>横切る</strong>。", "original": "가로 건너다." },
-      { "korean": "<strong>横切る</strong>。", "original": "가로로 지르다." },
+      { "korean": "가로 건너다.", "original": "<strong>横切る</strong>。" },
+      { "korean": "가로로 지르다.", "original": "<strong>横切る</strong>。" },
       {
         "korean": "이상한 생각이 뇌리를 스치다",
         "original": "<ruby><rb>不審</rb><rt>ふしん</rt></ruby>の<ruby><rb>念</rb><rt>ねん</rt></ruby>が<ruby><rb>脳裏</rb><rt>のうり</rt></ruby>を<ruby><rb>横切</rb><rt>よこぎ</rt></ruby>る"
@@ -39187,8 +39187,8 @@
     "level": "N3",
     "sentences": [
       {
-        "korean": "<strong>クーラー</strong>.",
-        "original": "휴대용 아이스박스"
+        "korean": "휴대용 아이스박스",
+        "original": "<strong>クーラー</strong>."
       },
       { "korean": "룸 쿨러; 실내 냉방 장치", "original": "ルームクーラー" },
       {
@@ -40382,8 +40382,8 @@
         "korean": "버스 정류장",
         "original": "バス<ruby><rb>停</rb><rt>てい</rt></ruby>"
       },
-      { "korean": "<strong>バス停</strong>。", "original": "버스 정류장." },
-      { "korean": "<strong>バス停</strong>。", "original": "버스 정거장." },
+      { "korean": "버스 정류장.", "original": "<strong>バス停</strong>。" },
+      { "korean": "버스 정거장.", "original": "<strong>バス停</strong>。" },
       {
         "korean": "다음 정류장에서 내릴게요. (교통>버스>하차)",
         "original": "<ruby><rb>次</rb><rt>つぎ</rt></ruby>のバス<ruby><rb>停</rb><rt>てい</rt></ruby>で<ruby><rb>降</rb><rt>お</rt></ruby>ります。"
