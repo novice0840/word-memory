@@ -1,4 +1,4 @@
-import { Button } from "shared/ui";
+import { Button } from "./ui";
 import {
   Dialog as DialogPrimitive,
   DialogClose,
@@ -7,11 +7,13 @@ import {
   DialogFooter,
   DialogHeader,
   DialogTitle,
-} from "shared/ui";
+} from "./ui";
 
 interface DialogProps {
   title: string;
   description: string;
+  confirmLabel?: string;
+  destructive?: boolean;
   onConfirmClick: () => void;
   open: boolean;
   onOpenChange: (open: boolean) => void;
@@ -20,21 +22,35 @@ interface DialogProps {
 const Dialog = ({
   title,
   description,
+  confirmLabel = "확인",
+  destructive = false,
   onConfirmClick,
   open,
   onOpenChange,
 }: DialogProps) => {
   return (
     <DialogPrimitive open={open} onOpenChange={onOpenChange}>
-      <DialogContent className="w-80 rounded">
+      <DialogContent className="w-80 rounded-lg">
         <DialogHeader>
           <DialogTitle>{title}</DialogTitle>
           <DialogDescription>{description}</DialogDescription>
         </DialogHeader>
-        <DialogFooter className="sm:justify-start">
+        <DialogFooter className="gap-2">
+          {destructive && (
+            <DialogClose asChild>
+              <Button type="button" variant="secondary" className="flex-1">
+                취소
+              </Button>
+            </DialogClose>
+          )}
           <DialogClose asChild>
-            <Button onClick={onConfirmClick} type="button" className="w-full">
-              확인
+            <Button
+              onClick={onConfirmClick}
+              type="button"
+              variant={destructive ? "destructive" : "default"}
+              className="flex-1"
+            >
+              {confirmLabel}
             </Button>
           </DialogClose>
         </DialogFooter>

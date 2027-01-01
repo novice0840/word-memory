@@ -1,0 +1,5 @@
+/* 카드의 단어는 손글씨 획이 보이는 교과서체, 예문은 읽기 쉬운 고딕 */
+:root {
+  --font-word: "Klee One", "Noto Sans JP Variable", sans-serif;
+  --font-sentence: "Noto Sans JP Variable", "Hiragino Sans", "Meiryo", sans-serif;
+}

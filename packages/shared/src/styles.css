@@ -1,0 +1,120 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    color-scheme: light;
+    --background: 218 40% 96%;
+    --foreground: 220 33% 16%;
+    --card: 0 0% 100%;
+    --card-foreground: 220 33% 16%;
+    --popover: 0 0% 100%;
+    --popover-foreground: 220 33% 16%;
+    --primary: 220 33% 16%;
+    --primary-foreground: 0 0% 100%;
+    --secondary: 218 32% 90%;
+    --secondary-foreground: 220 33% 16%;
+    --muted: 218 32% 90%;
+    --muted-foreground: 220 17% 36%;
+    --accent: 218 32% 90%;
+    --accent-foreground: 220 33% 16%;
+    --destructive: 354 51% 46%;
+    --destructive-foreground: 0 0% 100%;
+    --border: 217 28% 83%;
+    --input: 217 28% 83%;
+    --ring: 220 33% 16%;
+    --radius: 0.75rem;
+    --level-foreground: #ffffff;
+  }
+
+  .dark {
+    color-scheme: dark;
+    --background: 220 30% 10%;
+    --foreground: 218 35% 93%;
+    --card: 220 26% 16%;
+    --card-foreground: 218 35% 93%;
+    --popover: 220 26% 16%;
+    --popover-foreground: 218 35% 93%;
+    --primary: 218 35% 93%;
+    --primary-foreground: 220 30% 10%;
+    --secondary: 220 22% 23%;
+    --secondary-foreground: 218 35% 93%;
+    --muted: 220 22% 23%;
+    --muted-foreground: 218 18% 71%;
+    --accent: 220 22% 23%;
+    --accent-foreground: 218 35% 93%;
+    --destructive: 355 77% 75%;
+    --destructive-foreground: 220 30% 10%;
+    --border: 220 20% 28%;
+    --input: 220 20% 28%;
+    --ring: 218 35% 93%;
+    --level-foreground: #121822;
+  }
+
+  * { @apply border-border; }
+
+  body {
+    @apply bg-background text-foreground font-sans;
+    word-break: keep-all;
+    overflow-wrap: anywhere;
+  }
+
+  :focus-visible { outline: 3px solid hsl(var(--ring)); outline-offset: 2px; }
+
+  ruby { ruby-position: over; }
+  rt { @apply text-muted-foreground; font-size: 0.55em; font-weight: 400; }
+}
+
+/* 급수 색. 밝은 화면은 흰 글자, 어두운 화면은 짙은 글자를 얹는다.
+   클래스 이름을 코드에서 조합하므로 @layer에 넣으면 Tailwind가 안 쓰는 것으로 보고 지운다 */
+.tone-green { --level: #3f7d4e; }
+.tone-teal { --level: #1f7a8c; }
+.tone-blue { --level: #2f5da8; }
+.tone-purple { --level: #7a4b9e; }
+.tone-red { --level: #b23a48; }
+.tone-ochre { --level: #8a5c14; }
+.dark .tone-green { --level: #7cc48d; }
+.dark .tone-teal { --level: #62bccb; }
+.dark .tone-blue { --level: #8fb2f0; }
+.dark .tone-purple { --level: #c19ae3; }
+.dark .tone-red { --level: #f08a94; }
+.dark .tone-ochre { --level: #e0b25c; }
+
+/* 고리로 묶은 단어 카드. 뒤에 겹친 두 장은 장식이다 */
+@layer components {
+  .card-stack { position: relative; isolation: isolate; }
+  .card-stack::before,
+  .card-stack::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+    border-radius: 1.25rem;
+    border: 1px solid hsl(var(--border));
+    background: hsl(var(--card));
+    transform-origin: 2rem 2rem;
+  }
+  .card-stack::before { transform: rotate(2.4deg); }
+  .card-stack::after { transform: rotate(1.2deg); }
+
+  .card-face {
+    grid-area: 1 / 1;
+    border-radius: 1.25rem;
+    border: 1px solid hsl(var(--border));
+    backface-visibility: hidden;
+  }
+
+  /* 카드 구멍에 고리가 끼워진 모양 */
+  .card-ring { position: absolute; z-index: 1; left: 1.1rem; top: 1.1rem; width: 1.5rem; height: 1.5rem; pointer-events: none; }
+  .card-ring::before { content: ""; position: absolute; inset: 0.15rem; border-radius: 50%; background: hsl(var(--background)); box-shadow: inset 0 1px 2px rgb(0 0 0 / 0.35); }
+  .card-ring::after { content: ""; position: absolute; left: -0.55rem; top: -1.45rem; width: 1.7rem; height: 2.4rem; border-radius: 50%; border: 3px solid #8b97ab; clip-path: inset(0 0 0.2rem 0); transform: rotate(-32deg); }
+
+  .card-flip { display: grid; transform-style: preserve-3d; transition: transform 380ms cubic-bezier(0.3, 0.9, 0.3, 1); }
+  .card-flip[data-flipped="true"],
+  .card-back { transform: rotateY(180deg); }
+
+  @media (prefers-reduced-motion: reduce) {
+    .card-flip { transition: none; }
+  }
+}

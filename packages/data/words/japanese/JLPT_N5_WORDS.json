@@ -116,8 +116,8 @@
     "pronunciation": "あかる-い",
     "level": "N5",
     "sentences": [
-      { "korean": "<strong>明るい</strong>。", "original": "훤하게 밝다." },
-      { "korean": "<strong>明るい</strong>。", "original": "빤히 환하다." },
+      { "korean": "훤하게 밝다.", "original": "<strong>明るい</strong>。" },
+      { "korean": "빤히 환하다.", "original": "<strong>明るい</strong>。" },
       {
         "korean": "달아 달아 밝은 달아",
         "original": "<ruby><rb>月</rb><rt>つき</rt></ruby>よ,<ruby><rb>月</rb><rt>つき</rt></ruby>よ,<ruby><rb>明</rb><rt>あか</rt></ruby>るい<ruby><rb>月</rb><rt>つき</rt></ruby>よ"
@@ -558,7 +558,7 @@
     "pronunciation": "あつ-い",
     "level": "N5",
     "sentences": [
-      { "korean": "<strong>暑い</strong>。", "original": "날씨가 덥다." },
+      { "korean": "날씨가 덥다.", "original": "<strong>暑い</strong>。" },
       {
         "korean": "여름의 한창 더울 때",
         "original": "<ruby><rb>夏</rb><rt>なつ</rt></ruby>の<ruby><rb>暑</rb><rt>あつ</rt></ruby>い<ruby><rb>盛</rb><rt>さか</rt></ruby>り"
@@ -944,7 +944,7 @@
     "pronunciation": "ある-く",
     "level": "N5",
     "sentences": [
-      { "korean": "<strong>歩く</strong>。", "original": "발길을 놓다." },
+      { "korean": "발길을 놓다.", "original": "<strong>歩く</strong>。" },
       {
         "korean": "발로 더듬어 가면서 걷다.",
         "original": "<ruby><rb>探</rb><rt>さぐ</rt></ruby>り<ruby><rb>足</rb><rt>あし</rt></ruby>で<ruby><rb>歩</rb><rt>ある</rt></ruby>く"
@@ -3201,7 +3201,7 @@
     "pronunciation": "お-す",
     "level": "N5",
     "sentences": [
-      { "korean": "<strong>押す</strong>。", "original": "밀어뜨리다" },
+      { "korean": "밀어뜨리다", "original": "<strong>押す</strong>。" },
       {
         "korean": "(‘밀려고 해도 밀리지 않는’의 뜻에서) 어엿한; 당당한",
         "original": "<ruby><rb>押</rb><rt>お</rt></ruby>すに<ruby><rb>押</rb><rt>お</rt></ruby>されぬ"
@@ -3370,7 +3370,7 @@
         "korean": "남자 아이[어린이]",
         "original": "<ruby><rb>男</rb><rt>おとこ</rt></ruby>の<ruby><rb>子</rb><rt>こ</rt></ruby>"
       },
-      { "korean": "<strong>男の子</strong>。", "original": "남자 어린이." },
+      { "korean": "남자 어린이.", "original": "<strong>男の子</strong>。" },
       {
         "korean": "붙임성 좋고 다정한[상냥한] 남자아이",
         "original": "<ruby><rb>人懐</rb><rt>ひとなつ</rt></ruby>こくて<ruby><rb>優</rb><rt>やさ</rt></ruby>しい<ruby><rb>男</rb><rt>おとこ</rt></ruby>の<ruby><rb>子</rb><rt>こ</rt></ruby>"
@@ -3856,8 +3856,8 @@
     "level": "N5",
     "sentences": [
       {
-        "korean": "<ruby><rb>泳</rb><rt>およ</rt></ruby>ぐ.",
-        "original": "헤엄을 치다"
+        "korean": "헤엄을 치다",
+        "original": "<ruby><rb>泳</rb><rt>およ</rt></ruby>ぐ."
       },
       {
         "korean": "물을 헤치고 헤엄쳐 나가다",
@@ -6502,7 +6502,7 @@
     "pronunciation": "こた-える",
     "level": "N5",
     "sentences": [
-      { "korean": "<strong>答える</strong>。", "original": "대답이 떨어지다." },
+      { "korean": "대답이 떨어지다.", "original": "<strong>答える</strong>。" },
       {
         "korean": "부르면 대답할 정도의 가까운 거리; 지호지간",
         "original": "<ruby><rb>呼</rb><rt>よ</rt></ruby>べば<ruby><rb>答</rb><rt>こた</rt></ruby>える<ruby><rb>距離</rb><rt>きょり</rt></ruby>"
@@ -8592,7 +8592,7 @@
     "pronunciation": "し-ぬ",
     "level": "N5",
     "sentences": [
-      { "korean": "<strong>死ぬ</strong>。", "original": "구천의 흙이 되다." },
+      { "korean": "구천의 흙이 되다.", "original": "<strong>死ぬ</strong>。" },
       {
         "korean": "자기 집에서 죽다((비명횡사·변사(變死)가 아닌, 자연사를 하다))",
         "original": "<ruby><rb>畳</rb><rt>たたみ</rt></ruby>の<ruby><rb>上</rb><rt>うえ</rt></ruby>で<ruby><rb>死</rb><rt>し</rt></ruby>ぬ"
@@ -10763,7 +10763,7 @@
     "pronunciation": "たのし-い",
     "level": "N5",
     "sentences": [
-      { "korean": "<strong>楽しい</strong>。", "original": "재미가 좋다." },
+      { "korean": "재미가 좋다.", "original": "<strong>楽しい</strong>。" },
       {
         "korean": "더할 수 없이 즐겁다",
         "original": "こよなく<ruby><rb>楽</rb><rt>たの</rt></ruby>しい"
@@ -11132,8 +11132,8 @@
     "pronunciation": "ちいさ-い",
     "level": "N5",
     "sentences": [
-      { "korean": "<strong>小さい</strong>。", "original": "크기가 작다." },
-      { "korean": "<strong>小さい</strong>。", "original": "아담하게 생기다." },
+      { "korean": "크기가 작다.", "original": "<strong>小さい</strong>。" },
+      { "korean": "아담하게 생기다.", "original": "<strong>小さい</strong>。" },
       {
         "korean": "한 사이즈 작은 구두",
         "original": "<ruby><rb>一回</rb><rt>ひとまわ</rt></ruby>り<ruby><rb>小</rb><rt>ちい</rt></ruby>さい<ruby><rb>靴</rb><rt>くつ</rt></ruby>"
@@ -12634,7 +12634,7 @@
         "korean": "여름휴가[방학]",
         "original": "<ruby><rb>夏休</rb><rt>なつやす</rt></ruby>み"
       },
-      { "korean": "<strong>夏休み</strong>。", "original": "하절기 방학." },
+      { "korean": "하절기 방학.", "original": "<strong>夏休み</strong>。" },
       {
         "korean": "여름 방학 내내 놀다",
         "original": "<ruby><rb>夏休</rb><rt>なつやす</rt></ruby>み<ruby><rb>中</rb><rt>じゅう</rt></ruby><ruby><rb>遊</rb><rt>あそ</rt></ruby>ぶ"
@@ -14407,7 +14407,7 @@
     "pronunciation": "の-む",
     "level": "N5",
     "sentences": [
-      { "korean": "<strong>飲む</strong>。", "original": "술병을 까다." },
+      { "korean": "술병을 까다.", "original": "<strong>飲む</strong>。" },
       {
         "korean": "(끓이지 않은) 냉수를 마시지 마라.",
         "original": "<ruby><rb>生水</rb><rt>なまみず</rt></ruby>を<ruby><rb>飲</rb><rt>の</rt></ruby>むな"
@@ -15158,8 +15158,8 @@
     "pronunciation": "はな-す",
     "level": "N5",
     "sentences": [
-      { "korean": "<strong>話す</strong>。", "original": "말이 떨어지다." },
-      { "korean": "<strong>話す</strong>。", "original": "말을 나누다." },
+      { "korean": "말이 떨어지다.", "original": "<strong>話す</strong>。" },
+      { "korean": "말을 나누다.", "original": "<strong>話す</strong>。" },
       {
         "korean": "딱딱하고 격식차린 투로 이야기하다.",
         "original": "<ruby><rb>切口上</rb><rt>きりこうじょう</rt></ruby>で<ruby><rb>話</rb><rt>はな</rt></ruby>す"
@@ -16553,7 +16553,7 @@
     "pronunciation": "みが-く",
     "level": "N5",
     "sentences": [
-      { "korean": "<strong>磨く</strong>。", "original": "도야를 하다." },
+      { "korean": "도야를 하다.", "original": "<strong>磨く</strong>。" },
       {
         "korean": "닦으면 닦을수록 광이[윤이] 난다",
         "original": "<ruby><rb>磨</rb><rt>みが</rt></ruby>けば<ruby><rb>磨</rb><rt>みが</rt></ruby>くほど<ruby><rb>光</rb><rt>ひか</rt></ruby>る[つやが<ruby><rb>出</rb><rt>で</rt></ruby>る]."

@@ -1,9 +1,13 @@
+"use client";
+
 import { createContext, useContext, useState } from "react";
 import Dialog from "../components/Dialog";
 
 interface DialogData {
   title: string;
   description: string;
+  confirmLabel?: string;
+  destructive?: boolean;
   onConfirmClick: () => void;
 }
 
@@ -36,9 +40,7 @@ export const DialogProvider = ({ children }: { children: React.ReactNode }) => {
         <Dialog
           open={isOpen}
           onOpenChange={setIsOpen}
-          title={dialogData?.title}
-          description={dialogData?.description}
-          onConfirmClick={dialogData?.onConfirmClick}
+          {...dialogData}
         />
       )}
     </DialogContext.Provider>

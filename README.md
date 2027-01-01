@@ -6,17 +6,33 @@
 <br>
 <br>
 
-- React, TypeScript, PWA 기반
+- Next.js, React, TypeScript 기반
 - turbo 기반 monorepo (서비스 4개, 공통 패키지 2개)
 - 일본어, 중국어, 영어, 프랑스어 제공
 - 일본어 9221개, 중국어 6312개, 영어 5811개, 프랑스어 250개
 
 ## 배포링크
 
-- [일본어](https://japanese-word-memory.vercel.app)
-- [중국어](https://chinese-word-memory.vercel.app)
-- [영어](https://english-word-memory.vercel.app)
-- [프랑스어](https://french-word-memory.vercel.app/)
+- [일본어](https://japanese-word.magnolia0840.com)
+- [중국어](https://chinese-word.magnolia0840.com)
+- [영어](https://english-word.magnolia0840.com)
+- [프랑스어](https://french-word.magnolia0840.com)
+
+## 구조
+
+화면은 모두 `packages/shared`에 있고, `apps/*`에는 언어마다 다른 설정만 있다.
+
+- `apps/<언어>/src/language.ts`: 제목, 급수, 급수 색, 단어, 음성 언어
+- `apps/<언어>/src/app`: 주소와 화면 연결, 글꼴
+
+단어 데이터는 급수마다 나뉘어 있어서, 급수에 들어갈 때 그 급수의 단어만 받는다.
+메인 화면에 필요한 전체 개수와 첫 단어는 빌드할 때 뽑아 둔다.
+
+```bash
+npm install
+npm run dev:japanese
+npm test
+```
 
 ## 단어 형태
 
@@ -49,9 +65,12 @@
 - [x] 단어장에는 단어와 예문이 존재
 - [x] 암기완료/다시외우기 선택 후 다음 단어로 이동
 - [x] 단어장 재접속 시 가장 최근에 보던 단어부터 재시작
-- [x] 위쪽 양 옆에 좌우 화살표 아이콘이 있어 클릭 시 이전, 다음 단어로 이동 가능
-- [x] 왼쪽 상단에 햄버거 아이콘 클릭 시 단어장 목록의 요약본이 나옴 각 단어 클릭 시 해당 단어로 이동
-- [x] 오른쪽 상단에 설정 아이콘 클릭 시 암기 현황이 나오고 각 단어장을 초기화할 수 있다.
+- [x] 메인 화면에서 마지막으로 보던 단어부터 이어서 공부
+- [x] 카드를 누르면 뒤집혀 발음과 뜻이 나옴
+- [x] 좌우 화살표로 이전, 다음 단어로 이동 가능
+- [x] 단어 목록에서 고른 단어로 이동 (PC에서는 카드 옆에 항상 표시)
+- [x] 설정에서 화면 밝기(시스템, 밝게, 어둡게)를 바꾸고 급수별 진도를 초기화
+- [x] PC 단축키: `Space` 뒤집기, `←` `→` 이동, `1` 다시 외우기, `2` 암기 완료
 - [x] 예문 클릭 시 원어 음성 나오는 기능
 - [x] 각 언어별로 패키지 분리 후 모노레포 적용
 - [x] 단어장 별 암기 완료한 단어 갯수 추가
