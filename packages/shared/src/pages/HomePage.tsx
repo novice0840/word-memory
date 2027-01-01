@@ -1,9 +1,12 @@
 "use client";
 
+import { useEffect, useState } from "react";
 import Link from "next/link";
 import { ProgressBar, Settings } from "../components";
+import { Button } from "../components/ui";
 import { useLanguage } from "../context/LanguageContext";
 import { parseJson, useLocalStorage, useProgress } from "../hooks";
+import { login, useAccount } from "../sync";
 import type { LevelSummary } from "../types";
 import { LAST_WORD_KEY, type LastWord } from "../constants";
 
@@ -69,6 +72,32 @@ const LevelRow = ({ level }: { level: LevelSummary }) => {
   );
 };
 
+const LoginHint = () => {
+  const account = useAccount();
+  const [isFailed, setIsFailed] = useState(false);
+
+  // 로그인에 실패하면 서버가 ?login=failed를 붙여 돌려보낸다
+  useEffect(() => {
+    if (!location.search.includes("login=failed")) return;
+    setIsFailed(true);
+    history.replaceState(history.state, "", location.pathname);
+  }, []);
+
+  if (account !== "guest") return null;
+  return (
+    <div className="mt-6 border-t pt-5">
+      <p role={isFailed ? "alert" : undefined} className="text-muted-foreground">
+        {isFailed
+          ? "로그인하지 못했어요. 다시 시도해 주세요."
+          : "로그인하면 휴대폰과 PC에서 이어서 외울 수 있어요."}
+      </p>
+      <Button variant="outline" className="mt-3 h-11" onClick={login}>
+        Google로 로그인
+      </Button>
+    </div>
+  );
+};
+
 const HomePage = () => {
   const { title, levels, startLevel } = useLanguage();
   const lastWord = parseJson(useLocalStorage(LAST_WORD_KEY)) as LastWord | null;
@@ -88,11 +117,14 @@ const HomePage = () => {
           level={current}
           lastWord={lastWord?.level === current.id ? lastWord : null}
         />
-        <ul className="-mx-3">
-          {levels.map((level) => (
-            <LevelRow key={level.id} level={level} />
-          ))}
-        </ul>
+        <div>
+          <ul className="-mx-3">
+            {levels.map((level) => (
+              <LevelRow key={level.id} level={level} />
+            ))}
+          </ul>
+          <LoginHint />
+        </div>
       </main>
     </div>
   );

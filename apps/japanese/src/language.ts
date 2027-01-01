@@ -1,6 +1,11 @@
 import type { LanguageConfig } from "shared/types";
 
 export const language: LanguageConfig = {
+  language: "japanese",
+  moved: {
+    from: "https://japanese-word-memory.vercel.app",
+    to: "https://japanese-word.magnolia0840.com",
+  },
   title: "일본어 단어장",
   lang: "ja-JP",
   preferredVoice: "Microsoft Haruka - Japanese (Japan)",

@@ -1,7 +1,9 @@
 "use client";
 
 import { useEffect, type ReactNode } from "react";
+import MoveProgress from "./components/MoveProgress";
 import { DialogProvider, LanguageProvider, type LanguageContextValue } from "./context";
+import { startSync } from "./sync";
 import { watchSystemTheme } from "./utils";
 
 export const AppProvider = ({
@@ -12,9 +14,13 @@ export const AppProvider = ({
   children: ReactNode;
 }) => {
   useEffect(watchSystemTheme, []);
+  useEffect(() => startSync(value), [value]);
   return (
     <LanguageProvider value={value}>
-      <DialogProvider>{children}</DialogProvider>
+      <DialogProvider>
+        <MoveProgress />
+        {children}
+      </DialogProvider>
     </LanguageProvider>
   );
 };
