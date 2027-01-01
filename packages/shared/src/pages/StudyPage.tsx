@@ -39,22 +39,24 @@ const Study = ({ level }: { level: LevelSummary }) => {
   const { open } = useDialog();
   const isWide = useMediaQuery("(min-width: 1024px)");
   const [progress, saveProgress] = useProgress(level);
-  const [isFlipped, setIsFlipped] = useState(false);
+  // 다른 기기의 위치를 받아 단어가 바뀌어도 뒷면이 먼저 보이지 않게, 뒤집은 단어를 기억한다
+  const [flippedIndex, setFlippedIndex] = useState<number | null>(null);
   const [isListOpen, setIsListOpen] = useState(false);
 
   const { memoryList, curIndex } = progress;
   const { total } = level;
+  const isFlipped = flippedIndex === curIndex;
   const word = words?.[curIndex - 1];
   const text = word && getWordText(word);
   const isAllMemorized = memoryList.length === total;
 
   const goTo = (index: number) => {
-    setIsFlipped(false);
+    setFlippedIndex(null);
     saveProgress({ memoryList, curIndex: index });
   };
   const goPrev = () => goTo(getPrevIndex(curIndex, total));
   const goNext = () => goTo(getNextIndex(curIndex, total));
-  const flip = () => setIsFlipped((prev) => !prev);
+  const flip = () => setFlippedIndex(isFlipped ? null : curIndex);
 
   const handleAgain = () => {
     const next = getNextUnmemorizedIndex(curIndex, memoryList, total);
@@ -64,7 +66,7 @@ const Study = ({ level }: { level: LevelSummary }) => {
   const handleMemorized = () => {
     if (isAllMemorized) return;
     const next = memorize(progress, total);
-    setIsFlipped(false);
+    setFlippedIndex(null);
     saveProgress(next);
     if (next.memoryList.length === total) {
       open({

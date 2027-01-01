@@ -6,7 +6,7 @@
 <br>
 <br>
 
-- Next.js, React, TypeScript 기반
+- Next.js, NestJS, MySQL, TypeScript 기반
 - turbo 기반 monorepo (서비스 4개, 공통 패키지 2개)
 - 일본어, 중국어, 영어, 프랑스어 제공
 - 일본어 9221개, 중국어 6312개, 영어 5811개, 프랑스어 250개
@@ -32,6 +32,23 @@
 npm install
 npm run dev:japanese
 npm test
+```
+
+## 회원과 진도 동기화
+
+`apps/api`가 Google 로그인과 기기 간 진도 동기화를 맡는다. 지금은 일본어만 지원한다.
+
+- 화면은 늘 `localStorage`를 읽고 쓰고, 바뀐 단어만 모아 뒤에서 서버로 보낸다. 연결이 끊겨도 계속 외울 수 있다
+- 같은 단어를 여러 기기에서 바꾸면 나중에 바꾼 쪽을 따른다
+- 단어 번호(`id`)는 바꾸거나 재사용하지 않는다. 새 단어는 맨 뒤에 더한다
+
+`apps/api/.env.example`을 `.env`로 복사해 채운 뒤 실행한다. 웹은 `NEXT_PUBLIC_API_URL`이 있을 때만 로그인을 보여 준다.
+
+```bash
+npm run dev -w api
+NEXT_PUBLIC_API_URL=http://localhost:4000 npm run dev:japanese
+# 이름에 test가 들어간 빈 데이터베이스가 필요하다
+TEST_DATABASE_URL=mysql://root@127.0.0.1:3306/word_memory_test npm test -w api
 ```
 
 ## 단어 형태

@@ -1,10 +1,12 @@
 import { Monitor, Moon, Settings as SettingsIcon, Sun } from "lucide-react";
 import { useDialog } from "../context/DialogContext";
 import { useLanguage } from "../context/LanguageContext";
-import { readProgress, setLocalStorage, useLocalStorage } from "../hooks";
+import { useLocalStorage } from "../hooks";
 import { cn } from "../lib/utils";
+import { readProgress, saveProgress, useAccount } from "../sync";
 import type { LevelSummary } from "../types";
 import { parseTheme, setTheme, THEME_KEY } from "../utils";
+import Account from "./Account";
 import {
   Button,
   Dialog,
@@ -24,17 +26,18 @@ const THEMES = [
 const Settings = () => {
   const { levels } = useLanguage();
   const { open } = useDialog();
+  const account = useAccount();
   const theme = parseTheme(useLocalStorage(THEME_KEY));
 
   const handleReset = (level: LevelSummary) => {
     const count = readProgress(level).memoryList.length;
     open({
       title: `${level.id} 진도를 초기화할까요?`,
-      description: `외운 단어 ${count.toLocaleString()}개의 기록이 지워지고, 되돌릴 수 없어요.`,
+      description: `외운 단어 ${count.toLocaleString()}개의 기록이 ${account === "member" ? "모든 기기에서 " : ""}지워지고, 되돌릴 수 없어요.`,
       confirmLabel: "초기화",
       destructive: true,
       onConfirmClick: () =>
-        setLocalStorage(level.id, { memoryList: [], curIndex: 1 }),
+        saveProgress(level, { memoryList: [], curIndex: 1 }),
     });
   };
 
@@ -49,8 +52,10 @@ const Settings = () => {
       <DialogContent className="max-h-[calc(100dvh-2rem)] w-[calc(100%-2rem)] max-w-md overflow-y-auto rounded-lg">
         <DialogHeader className="text-left">
           <DialogTitle>설정</DialogTitle>
-          <DialogDescription>이 기기에만 적용돼요.</DialogDescription>
+          <DialogDescription>화면 밝기는 이 기기에만 적용돼요.</DialogDescription>
         </DialogHeader>
+
+        <Account />
 
         <fieldset>
           <legend className="mb-2 font-semibold">화면 밝기</legend>

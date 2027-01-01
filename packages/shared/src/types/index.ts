@@ -31,6 +31,10 @@ export interface LevelSummary {
 }
 
 export interface LanguageConfig {
+  /** 서버에 진도를 저장할 때 쓰는 이름. 없으면 회원 기능을 쓰지 않는다 */
+  language?: string;
+  /** 주소를 옮긴 앱이면 예전 주소에서 새 주소로 진도를 가져가게 안내한다 */
+  moved?: { from: string; to: string };
   title: string;
   /** HTML lang 속성과 음성 합성에 함께 쓴다 (예: ja-JP) */
   lang: string;
