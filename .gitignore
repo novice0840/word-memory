@@ -41,3 +41,6 @@ yarn-error.log*
 
 # Next.js
 next-env.d.ts
+
+# API test build
+.test

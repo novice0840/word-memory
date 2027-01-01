@@ -1,0 +1,29 @@
+import { z } from "zod";
+
+// 아무 급수나 받으면 한 회원이 끝없이 저장할 수 있다. 언어를 더 지원할 때 여기에 추가한다.
+const LEVELS: Record<string, string[]> = {
+  japanese: ["N1", "N2", "N3", "N4", "N5"],
+};
+
+const change = {
+  level: z.string(),
+  id: z.int().min(1).max(10_000),
+  /**
+   * 바꾼 뒤로 지난 시간(밀리초). 시각을 그대로 받으면 시계가 틀린 기기가 늘 이기거나 늘 진다.
+   */
+  age: z.int().min(0),
+};
+
+export const syncSchema = z
+  .object({
+    language: z.enum(Object.keys(LEVELS)),
+    /** 이 기기가 마지막으로 받은 버전 */
+    since: z.int().min(0),
+    words: z.array(z.object({ ...change, memorized: z.boolean() })).max(15_000),
+    positions: z.array(z.object(change)).max(10),
+  })
+  .refine(({ language, words, positions }) =>
+    [...words, ...positions].every(({ level }) => LEVELS[language].includes(level))
+  );
+
+export type SyncRequest = z.infer<typeof syncSchema>;
