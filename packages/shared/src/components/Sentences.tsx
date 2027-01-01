@@ -16,7 +16,7 @@ const Sentences = ({ sentences }: SentencesProps) => {
   // 상태는 다음 렌더링에야 바뀌므로, 연달아 누른 클릭은 ref로 막는다
   const isReading = useRef(false);
 
-  if (sentences.length === 0) return null;
+  if (!sentences?.length) return null;
 
   const isAllOpen = openIndexes.length === sentences.length;
 

@@ -7,7 +7,12 @@ const subscribe = (callback: () => void) => {
 
 /** 저장된 문자열을 그대로 돌려준다. 문자열이라 값이 같으면 다시 렌더링하지 않는다 */
 export const useLocalStorage = (key: string) =>
-  useSyncExternalStore(subscribe, () => localStorage.getItem(key));
+  useSyncExternalStore(
+    subscribe,
+    () => localStorage.getItem(key),
+    // 서버는 저장된 값을 모르므로 빈 상태로 그리고, 브라우저에서 채운다
+    () => null
+  );
 
 export const setLocalStorage = (key: string, value: unknown) => {
   localStorage.setItem(key, JSON.stringify(value));

@@ -4,9 +4,9 @@
   "version": "0.0.0",
   "type": "module",
   "exports": {
-    ".": "./src/startApp.tsx",
+    ".": "./src/index.ts",
+    "./document": "./src/RootDocument.tsx",
     "./types": "./src/types/index.ts",
-    "./styles.css": "./src/styles.css",
     "./tailwind": "./tailwind.preset.js"
   },
   "scripts": {

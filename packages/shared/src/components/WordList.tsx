@@ -2,17 +2,18 @@ import { memo, useLayoutEffect, useMemo, useRef } from "react";
 import { Check } from "lucide-react";
 import { useLanguage } from "../context/LanguageContext";
 import { cn } from "../lib/utils";
-import type { Level } from "../types";
+import type { Word } from "../types";
 import { getWordText } from "../utils";
 
 interface WordListProps {
-  level: Level;
+  levelId: string;
+  words: Word[];
   memoryList: number[];
   curIndex: number;
   onSelect: (index: number) => void;
 }
 
-const WordList = ({ level, memoryList, curIndex, onSelect }: WordListProps) => {
+const WordList = ({ levelId, words, memoryList, curIndex, onSelect }: WordListProps) => {
   const { lang } = useLanguage();
   const listRef = useRef<HTMLOListElement>(null);
   const memorized = useMemo(() => new Set(memoryList), [memoryList]);
@@ -23,15 +24,15 @@ const WordList = ({ level, memoryList, curIndex, onSelect }: WordListProps) => {
     const item = list?.children[curIndex - 1] as HTMLElement | undefined;
     if (!list || !item) return;
     list.scrollTop = item.offsetTop - (list.clientHeight - item.offsetHeight) / 2;
-  }, [curIndex, level]);
+  }, [curIndex, words]);
 
   return (
     <ol
       ref={listRef}
-      aria-label={`${level.id} 단어 목록`}
+      aria-label={`${levelId} 단어 목록`}
       className="relative min-h-0 flex-1 overflow-y-auto overscroll-contain"
     >
-      {level.words.map((word, i) => {
+      {words.map((word, i) => {
         // 단어 번호는 1부터 센다
         const index = i + 1;
         const isCurrent = index === curIndex;

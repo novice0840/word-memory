@@ -1,11 +1,10 @@
-import { useState } from "react";
 import { Monitor, Moon, Settings as SettingsIcon, Sun } from "lucide-react";
 import { useDialog } from "../context/DialogContext";
 import { useLanguage } from "../context/LanguageContext";
-import { readProgress, setLocalStorage } from "../hooks";
+import { readProgress, setLocalStorage, useLocalStorage } from "../hooks";
 import { cn } from "../lib/utils";
-import type { Level } from "../types";
-import { getTheme, setTheme, type Theme } from "../utils";
+import type { LevelSummary } from "../types";
+import { parseTheme, setTheme, THEME_KEY } from "../utils";
 import {
   Button,
   Dialog,
@@ -25,14 +24,9 @@ const THEMES = [
 const Settings = () => {
   const { levels } = useLanguage();
   const { open } = useDialog();
-  const [theme, setThemeState] = useState(getTheme);
+  const theme = parseTheme(useLocalStorage(THEME_KEY));
 
-  const handleTheme = (value: Theme) => {
-    setTheme(value);
-    setThemeState(value);
-  };
-
-  const handleReset = (level: Level) => {
+  const handleReset = (level: LevelSummary) => {
     const count = readProgress(level).memoryList.length;
     open({
       title: `${level.id} 진도를 초기화할까요?`,
@@ -74,7 +68,7 @@ const Settings = () => {
                   name="theme"
                   className="sr-only"
                   checked={theme === value}
-                  onChange={() => handleTheme(value)}
+                  onChange={() => setTheme(value)}
                 />
                 <Icon aria-hidden className="size-4" />
                 {label}

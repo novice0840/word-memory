@@ -1,7 +1,10 @@
+"use client";
+
 import { useEffect, useState } from "react";
+import Link from "next/link";
+import { useRouter } from "next/navigation";
 import * as Dialog from "@radix-ui/react-dialog";
 import { ArrowLeft, ArrowRight, House, List, X } from "lucide-react";
-import { Link, Navigate, useNavigate, useParams } from "react-router-dom";
 import {
   ProgressBar,
   Sentences,
@@ -10,17 +13,19 @@ import {
   WordList,
 } from "../components";
 import { Button } from "../components/ui";
-import { LAST_LEVEL_KEY } from "../constants";
+import { LAST_WORD_KEY } from "../constants";
 import { useDialog } from "../context/DialogContext";
 import { useLanguage } from "../context/LanguageContext";
-import { setLocalStorage, useMediaQuery, useProgress } from "../hooks";
-import type { Level } from "../types";
+import { setLocalStorage, useMediaQuery, useProgress, useWords } from "../hooks";
+import type { LevelSummary } from "../types";
 import {
   getNextIndex,
   getNextUnmemorizedIndex,
   getPrevIndex,
+  getWordText,
   memorize,
 } from "../utils";
+import ErrorPage from "./ErrorPage";
 
 const iconButton =
   "grid size-11 place-items-center rounded-full hover:bg-muted";
@@ -28,8 +33,9 @@ const iconButton =
 // 마우스로 누른 버튼에 포커스가 남으면 이어서 누른 Space가 카드 대신 그 버튼을 누른다
 const keepFocus = (event: React.MouseEvent) => event.preventDefault();
 
-const Study = ({ level }: { level: Level }) => {
-  const navigate = useNavigate();
+const Study = ({ level }: { level: LevelSummary }) => {
+  const router = useRouter();
+  const words = useWords(level.id);
   const { open } = useDialog();
   const isWide = useMediaQuery("(min-width: 1024px)");
   const [progress, saveProgress] = useProgress(level);
@@ -37,8 +43,9 @@ const Study = ({ level }: { level: Level }) => {
   const [isListOpen, setIsListOpen] = useState(false);
 
   const { memoryList, curIndex } = progress;
-  const total = level.words.length;
-  const word = level.words[curIndex - 1];
+  const { total } = level;
+  const word = words?.[curIndex - 1];
+  const text = word && getWordText(word);
   const isAllMemorized = memoryList.length === total;
 
   const goTo = (index: number) => {
@@ -64,7 +71,7 @@ const Study = ({ level }: { level: Level }) => {
         title: `${level.id} 단어를 모두 외웠어요`,
         description: `${total.toLocaleString()}개를 다 외웠어요. 홈에서 다음 급수를 골라 보세요.`,
         confirmLabel: "홈으로",
-        onConfirmClick: () => navigate("/"),
+        onConfirmClick: () => router.push("/"),
       });
     }
   };
@@ -75,11 +82,13 @@ const Study = ({ level }: { level: Level }) => {
   };
 
   useEffect(() => {
-    setLocalStorage(LAST_LEVEL_KEY, level.id);
-  }, [level.id]);
+    if (text === undefined) return;
+    setLocalStorage(LAST_WORD_KEY, { level: level.id, index: curIndex, text });
+  }, [level.id, curIndex, text]);
 
   useEffect(() => {
     const onKeyDown = (event: KeyboardEvent) => {
+      if (!words) return;
       if (event.ctrlKey || event.metaKey || event.altKey || event.repeat) return;
       const target = event.target as HTMLElement;
       if (target.closest('[role="dialog"], input')) return;
@@ -98,9 +107,10 @@ const Study = ({ level }: { level: Level }) => {
     return () => window.removeEventListener("keydown", onKeyDown);
   });
 
-  const list = (
+  const list = words && (
     <WordList
-      level={level}
+      levelId={level.id}
+      words={words}
       memoryList={memoryList}
       curIndex={curIndex}
       onSelect={handleSelect}
@@ -112,7 +122,7 @@ const Study = ({ level }: { level: Level }) => {
       className={`tone-${level.tone} mx-auto flex min-h-dvh max-w-5xl flex-col px-5`}
     >
       <header className="flex items-center justify-between py-3">
-        <Link to="/" aria-label="홈" className={`${iconButton} -ml-2.5`}>
+        <Link href="/" aria-label="홈" className={`${iconButton} -ml-2.5`}>
           <House aria-hidden className="size-6" />
         </Link>
         <h1 className="text-xl font-extrabold text-level">{level.id}</h1>
@@ -190,13 +200,24 @@ const Study = ({ level }: { level: Level }) => {
 
           {/* key로 단어마다 새로 만들어, 뒤집힌 채로 다음 단어의 뜻이 비치지 않게 한다 */}
           <main key={curIndex} className="flex-1 space-y-8 pb-8">
-            <WordCard
-              word={word}
-              isFlipped={isFlipped}
-              isMemorized={memoryList.includes(curIndex)}
-              onFlip={flip}
-            />
-            <Sentences sentences={word.sentences} />
+            {word ? (
+              <>
+                <WordCard
+                  word={word}
+                  isFlipped={isFlipped}
+                  isMemorized={memoryList.includes(curIndex)}
+                  onFlip={flip}
+                />
+                <Sentences sentences={word.sentences} />
+              </>
+            ) : (
+              <div className="card-stack" role="status">
+                <span className="card-ring" aria-hidden />
+                <div className="grid min-h-64 place-items-center rounded-[1.25rem] border bg-card text-muted-foreground">
+                  단어를 불러오고 있어요
+                </div>
+              </div>
+            )}
           </main>
 
           <div className="sticky bottom-0 bg-background pb-[max(1rem,env(safe-area-inset-bottom))] pt-3">
@@ -208,6 +229,7 @@ const Study = ({ level }: { level: Level }) => {
               <div className="grid grid-cols-2 gap-3">
                 <Button
                   variant="secondary"
+                  disabled={!words}
                   onMouseDown={keepFocus}
                   onClick={handleAgain}
                   className="h-14 text-base font-semibold"
@@ -215,6 +237,7 @@ const Study = ({ level }: { level: Level }) => {
                   다시 외우기
                 </Button>
                 <Button
+                  disabled={!words}
                   onMouseDown={keepFocus}
                   onClick={handleMemorized}
                   className="h-14 bg-level text-base font-semibold text-level-foreground hover:bg-level hover:brightness-110"
@@ -235,13 +258,11 @@ const Study = ({ level }: { level: Level }) => {
   );
 };
 
-const StudyPage = () => {
-  const { level: levelId } = useParams();
+const StudyPage = ({ levelId }: { levelId: string }) => {
   const { levels } = useLanguage();
   const level = levels.find(({ id }) => id === levelId);
 
-  if (!level) return <Navigate to="/" replace />;
-  return <Study key={level.id} level={level} />;
+  return level ? <Study key={level.id} level={level} /> : <ErrorPage />;
 };
 
 export default StudyPage;

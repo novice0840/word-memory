@@ -1,5 +1,7 @@
+"use client";
+
 import { CircleAlert } from "lucide-react";
-import { Link } from "react-router-dom";
+import Link from "next/link";
 import { Button } from "../components/ui";
 import { ERROR_PAGE_BUTTON_TEXT, ERROR_PAGE_TITLE } from "../constants";
 
@@ -8,7 +10,7 @@ const ErrorPage = () => (
     <CircleAlert aria-hidden className="size-14 text-destructive" />
     <h1 className="text-xl font-extrabold">{ERROR_PAGE_TITLE}</h1>
     <Button asChild>
-      <Link to="/">{ERROR_PAGE_BUTTON_TEXT}</Link>
+      <Link href="/">{ERROR_PAGE_BUTTON_TEXT}</Link>
     </Button>
   </div>
 );

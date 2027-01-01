@@ -1,11 +1,3 @@
-import {
-  HSK_1_WORDS,
-  HSK_2_WORDS,
-  HSK_3_WORDS,
-  HSK_4_WORDS,
-  HSK_5_WORDS,
-  HSK_6_WORDS,
-} from "data";
 import type { LanguageConfig } from "shared/types";
 
 export const language: LanguageConfig = {
@@ -14,11 +6,35 @@ export const language: LanguageConfig = {
   preferredVoice: "Google 普通话（中国大陆）",
   startLevel: "HSK1",
   levels: [
-    { id: "HSK1", tone: "green", words: HSK_1_WORDS },
-    { id: "HSK2", tone: "teal", words: HSK_2_WORDS },
-    { id: "HSK3", tone: "blue", words: HSK_3_WORDS },
-    { id: "HSK4", tone: "purple", words: HSK_4_WORDS },
-    { id: "HSK5", tone: "ochre", words: HSK_5_WORDS },
-    { id: "HSK6", tone: "red", words: HSK_6_WORDS },
+    {
+      id: "HSK1",
+      tone: "green",
+      load: () => import("data/words/chinese/HSK_1_WORDS.json"),
+    },
+    {
+      id: "HSK2",
+      tone: "teal",
+      load: () => import("data/words/chinese/HSK_2_WORDS.json"),
+    },
+    {
+      id: "HSK3",
+      tone: "blue",
+      load: () => import("data/words/chinese/HSK_3_WORDS.json"),
+    },
+    {
+      id: "HSK4",
+      tone: "purple",
+      load: () => import("data/words/chinese/HSK_4_WORDS.json"),
+    },
+    {
+      id: "HSK5",
+      tone: "ochre",
+      load: () => import("data/words/chinese/HSK_5_WORDS.json"),
+    },
+    {
+      id: "HSK6",
+      tone: "red",
+      load: () => import("data/words/chinese/HSK_6_WORDS.json"),
+    },
   ],
 };

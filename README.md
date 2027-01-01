@@ -6,7 +6,7 @@
 <br>
 <br>
 
-- React, TypeScript, PWA 기반
+- Next.js, React, TypeScript 기반
 - turbo 기반 monorepo (서비스 4개, 공통 패키지 2개)
 - 일본어, 중국어, 영어, 프랑스어 제공
 - 일본어 9221개, 중국어 6312개, 영어 5811개, 프랑스어 250개
@@ -23,7 +23,10 @@
 화면은 모두 `packages/shared`에 있고, `apps/*`에는 언어마다 다른 설정만 있다.
 
 - `apps/<언어>/src/language.ts`: 제목, 급수, 급수 색, 단어, 음성 언어
-- `apps/<언어>/src/index.css`: 단어와 예문 글꼴
+- `apps/<언어>/src/app`: 주소와 화면 연결, 글꼴
+
+단어 데이터는 급수마다 나뉘어 있어서, 급수에 들어갈 때 그 급수의 단어만 받는다.
+메인 화면에 필요한 전체 개수와 첫 단어는 빌드할 때 뽑아 둔다.
 
 ```bash
 npm install

@@ -1,10 +1,3 @@
-import {
-  JLPT_N1_WORDS,
-  JLPT_N2_WORDS,
-  JLPT_N3_WORDS,
-  JLPT_N4_WORDS,
-  JLPT_N5_WORDS,
-} from "data";
 import type { LanguageConfig } from "shared/types";
 
 export const language: LanguageConfig = {
@@ -13,10 +6,30 @@ export const language: LanguageConfig = {
   preferredVoice: "Microsoft Haruka - Japanese (Japan)",
   startLevel: "N5",
   levels: [
-    { id: "N1", tone: "red", words: JLPT_N1_WORDS },
-    { id: "N2", tone: "purple", words: JLPT_N2_WORDS },
-    { id: "N3", tone: "blue", words: JLPT_N3_WORDS },
-    { id: "N4", tone: "teal", words: JLPT_N4_WORDS },
-    { id: "N5", tone: "green", words: JLPT_N5_WORDS },
+    {
+      id: "N1",
+      tone: "red",
+      load: () => import("data/words/japanese/JLPT_N1_WORDS.json"),
+    },
+    {
+      id: "N2",
+      tone: "purple",
+      load: () => import("data/words/japanese/JLPT_N2_WORDS.json"),
+    },
+    {
+      id: "N3",
+      tone: "blue",
+      load: () => import("data/words/japanese/JLPT_N3_WORDS.json"),
+    },
+    {
+      id: "N4",
+      tone: "teal",
+      load: () => import("data/words/japanese/JLPT_N4_WORDS.json"),
+    },
+    {
+      id: "N5",
+      tone: "green",
+      load: () => import("data/words/japanese/JLPT_N5_WORDS.json"),
+    },
   ],
 };

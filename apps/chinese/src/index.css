@@ -1,7 +1,0 @@
-@import "@fontsource-variable/noto-sans-sc/index.css";
-@import "shared/styles.css";
-
-:root {
-  --font-word: "Noto Sans SC Variable", "PingFang SC", "Microsoft YaHei", sans-serif;
-  --font-sentence: var(--font-word);
-}
