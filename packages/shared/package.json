@@ -4,19 +4,14 @@
   "version": "0.0.0",
   "type": "module",
   "exports": {
-    "./components": "./src/components/index.ts",
-    "./ui": "./src/components/ui/index.ts",
-    "./utils": "./src/utils/index.ts",
-    "./pages": "./src/pages/index.ts",
-    "./context": "./src/context/index.ts",
-    "./hooks": "./src/hooks/index.ts",
+    ".": "./src/startApp.tsx",
     "./types": "./src/types/index.ts",
-    "./constants": "./src/constants/index.ts"
+    "./styles.css": "./src/styles.css",
+    "./tailwind": "./tailwind.preset.js"
   },
   "scripts": {
-    "dev": "vite",
-    "build": "tsc -b && vite build",
-    "lint": "eslint .",
-    "preview": "vite preview"
+    "lint": "eslint . --ext ts,tsx --report-unused-disable-directives",
+    "check-types": "tsc -p tsconfig.app.json",
+    "test": "vitest run"
   }
 }

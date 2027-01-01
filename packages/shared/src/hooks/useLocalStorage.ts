@@ -1,38 +1,24 @@
-import { useRef, useSyncExternalStore } from "react";
+import { useSyncExternalStore } from "react";
 
-const useLocalStorage = <T>(key: string, defaultValue: T): T => {
-  const snapshotRef = useRef<T>(defaultValue);
-
-  const getSnapshot = (): T => {
-    const storedValue = localStorage.getItem(key);
-    const parsedValue =
-      storedValue !== null ? JSON.parse(storedValue) : defaultValue;
-
-    if (JSON.stringify(snapshotRef.current) !== JSON.stringify(parsedValue)) {
-      snapshotRef.current = parsedValue;
-    }
-
-    return snapshotRef.current;
-  };
-
-  const subscribe = (callback: () => void): (() => void) => {
-    const handler = (): void => {
-      callback();
-    };
-
-    window.addEventListener("storage", handler);
-
-    return () => {
-      window.removeEventListener("storage", handler);
-    };
-  };
-
-  return useSyncExternalStore(subscribe, getSnapshot);
+const subscribe = (callback: () => void) => {
+  window.addEventListener("storage", callback);
+  return () => window.removeEventListener("storage", callback);
 };
 
-const setLocalStorage = (key: string, value: Object): void => {
+/** 저장된 문자열을 그대로 돌려준다. 문자열이라 값이 같으면 다시 렌더링하지 않는다 */
+export const useLocalStorage = (key: string) =>
+  useSyncExternalStore(subscribe, () => localStorage.getItem(key));
+
+export const setLocalStorage = (key: string, value: unknown) => {
   localStorage.setItem(key, JSON.stringify(value));
+  // storage 이벤트는 다른 탭에만 발생하므로 이 탭에도 알린다
   window.dispatchEvent(new Event("storage"));
 };
 
-export { useLocalStorage, setLocalStorage };
+export const parseJson = (text: string | null): unknown => {
+  try {
+    return text === null ? null : JSON.parse(text);
+  } catch {
+    return null;
+  }
+};
