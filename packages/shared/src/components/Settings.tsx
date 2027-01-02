@@ -7,6 +7,7 @@ import { readProgress, saveProgress, useAccount } from "../sync";
 import type { LevelSummary } from "../types";
 import { parseTheme, setTheme, THEME_KEY } from "../utils";
 import Account from "./Account";
+import VoiceSettings from "./VoiceSettings";
 import {
   Button,
   Dialog,
@@ -24,7 +25,7 @@ const THEMES = [
 ] as const;
 
 const Settings = () => {
-  const { levels } = useLanguage();
+  const { levels, voices } = useLanguage();
   const { open } = useDialog();
   const account = useAccount();
   const theme = parseTheme(useLocalStorage(THEME_KEY));
@@ -52,7 +53,9 @@ const Settings = () => {
       <DialogContent className="max-h-[calc(100dvh-2rem)] w-[calc(100%-2rem)] max-w-md overflow-y-auto rounded-lg">
         <DialogHeader className="text-left">
           <DialogTitle>설정</DialogTitle>
-          <DialogDescription>화면 밝기는 이 기기에만 적용돼요.</DialogDescription>
+          <DialogDescription>
+            {voices ? "화면 밝기와 음성은" : "화면 밝기는"} 이 기기에만 적용돼요.
+          </DialogDescription>
         </DialogHeader>
 
         <Account />
@@ -81,6 +84,8 @@ const Settings = () => {
             ))}
           </div>
         </fieldset>
+
+        <VoiceSettings />
 
         <section>
           <h3 className="mb-1 font-semibold">진도 초기화</h3>

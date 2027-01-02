@@ -1,9 +1,18 @@
-import { useRef, useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import { ChevronDown, Volume2 } from "lucide-react";
 import { useLanguage } from "../context/LanguageContext";
+import { useVoice } from "../hooks";
 import { cn } from "../lib/utils";
 import type { Sentence } from "../types";
-import { extractReading, readSentence, removeFurigana, stripTags } from "../utils";
+import {
+  extractReading,
+  playVoice,
+  preloadVoices,
+  readSentence,
+  removeFurigana,
+  stopVoice,
+  stripTags,
+} from "../utils";
 
 interface SentencesProps {
   sentences: Sentence[];
@@ -11,10 +20,20 @@ interface SentencesProps {
 
 const Sentences = ({ sentences }: SentencesProps) => {
   const { lang, preferredVoice } = useLanguage();
+  const { voiceId, rate, getUrl } = useVoice();
   const [openIndexes, setOpenIndexes] = useState<number[]>([]);
   const [readingIndex, setReadingIndex] = useState<number | null>(null);
   // 상태는 다음 렌더링에야 바뀌므로, 연달아 누른 클릭은 ref로 막는다
   const isReading = useRef(false);
+
+  useEffect(() => {
+    if (getUrl) preloadVoices(sentences.map(({ original }) => getUrl(original)));
+    // getUrl은 렌더링마다 새로 만들어지므로 목소리가 바뀔 때만 다시 받는다
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [sentences, voiceId]);
+
+  // 다음 단어로 넘어가면 읽던 예문을 멈춘다
+  useEffect(() => stopVoice, []);
 
   if (!sentences?.length) return null;
 
@@ -25,12 +44,23 @@ const Sentences = ({ sentences }: SentencesProps) => {
       prev.includes(index) ? prev.filter((i) => i !== index) : [...prev, index]
     );
 
+  const read = async ({ original }: Sentence) => {
+    if (getUrl) {
+      try {
+        return await playVoice(getUrl(original), rate);
+      } catch (error) {
+        console.warn("음성 파일을 재생하지 못해 브라우저 음성으로 읽습니다.", error);
+      }
+    }
+    await readSentence(extractReading(original), lang, preferredVoice, rate);
+  };
+
   const handleRead = async (sentence: Sentence, index: number) => {
     if (isReading.current) return;
     isReading.current = true;
     setReadingIndex(index);
     try {
-      await readSentence(extractReading(sentence.original), lang, preferredVoice);
+      await read(sentence);
     } catch (error) {
       console.error("음성 읽기 오류:", error);
     } finally {

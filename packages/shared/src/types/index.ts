@@ -30,6 +30,15 @@ export interface LevelSummary {
   firstWord: string;
 }
 
+export interface VoiceConfig {
+  /** 음성 파일이 있는 주소. 파일은 <주소>/<목소리 id>/<예문 키>.mp3에 둔다 */
+  baseUrl: string;
+  /** 미리 듣기에 쓰는 예문. 단어 데이터에 있는 것이어야 음성이 있다 */
+  sample: string;
+  /** 첫 번째가 기본 목소리다 */
+  options: { id: string; name: string; image: string; credit: string }[];
+}
+
 export interface LanguageConfig {
   /** 서버에 진도를 저장할 때 쓰는 이름. 없으면 회원 기능을 쓰지 않는다 */
   language?: string;
@@ -39,6 +48,8 @@ export interface LanguageConfig {
   /** HTML lang 속성과 음성 합성에 함께 쓴다 (예: ja-JP) */
   lang: string;
   preferredVoice: string;
+  /** 미리 만들어 둔 예문 음성. 없으면 브라우저 음성으로만 읽는다 */
+  voices?: VoiceConfig;
   levels: LevelConfig[];
   /** 처음 온 사용자에게 권하는 급수 */
   startLevel: string;
