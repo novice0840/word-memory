@@ -9,17 +9,20 @@
     "start": "node dist/main.js",
     "check-types": "tsc --noEmit",
     "lint": "eslint src test --ext ts --report-unused-disable-directives --max-warnings 0",
-    "test": "tsc --outDir .test && node --test \".test/test/*.test.js\""
+    "test": "tsc --outDir .test && node --test \".test/test/*.test.js\"",
+    "db:generate": "drizzle-kit generate"
   },
   "devDependencies": {
     "@types/express": "^5.0.6",
-    "@types/node": "^22.20.8"
+    "@types/node": "^22.20.8",
+    "drizzle-kit": "^0.31.11"
   },
   "dependencies": {
     "@nestjs/common": "^12.8.0",
     "@nestjs/core": "^12.8.0",
     "@nestjs/platform-express": "^12.8.0",
     "@nestjs/throttler": "^6.8.0",
+    "drizzle-orm": "^0.45.4",
     "mysql2": "^3.27.0",
     "reflect-metadata": "^0.2.2",
     "rxjs": "^7.8.2",

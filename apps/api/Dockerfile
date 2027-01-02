@@ -15,6 +15,7 @@ ENV NODE_ENV=production
 COPY --from=build /app/node_modules /app/node_modules
 COPY --from=build /app/apps/api/package.json ./
 COPY --from=build /app/apps/api/dist ./dist
+COPY --from=build /app/apps/api/drizzle ./drizzle
 USER node
 # 배열 형식이어야 node가 종료 신호를 직접 받아 처리 중인 요청을 마친다
 CMD ["node", "dist/main.js"]
