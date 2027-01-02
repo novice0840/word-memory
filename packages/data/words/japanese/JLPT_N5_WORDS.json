@@ -121,8 +121,6 @@
     "pronunciation": "あかる-い",
     "level": "N5",
     "sentences": [
-      { "korean": "훤하게 밝다.", "original": "<strong>明るい</strong>。" },
-      { "korean": "빤히 환하다.", "original": "<strong>明るい</strong>。" },
       {
         "korean": "달아 달아 밝은 달아",
         "original": "<ruby><rb>月</rb><rt>つき</rt></ruby>よ,<ruby><rb>月</rb><rt>つき</rt></ruby>よ,<ruby><rb>明</rb><rt>あか</rt></ruby>るい<ruby><rb>月</rb><rt>つき</rt></ruby>よ"
@@ -319,14 +317,6 @@
     "level": "N5",
     "sentences": [
       {
-        "korean": "조반; 아침밥",
-        "original": "<ruby><rb>朝</rb><rt>あさ</rt></ruby>ご<ruby><rb>飯</rb><rt>はん</rt></ruby>"
-      },
-      {
-        "korean": "조반",
-        "original": "<ruby><rb>朝</rb><rt>あさ</rt></ruby>ご<ruby><rb>飯</rb><rt>はん</rt></ruby>"
-      },
-      {
         "korean": "아침을 안 먹고 출근하다",
         "original": "<ruby><rb>朝</rb><rt>あさ</rt></ruby>ご<ruby><rb>飯</rb><rt>はん</rt></ruby><ruby><rb>抜</rb><rt>ぬ</rt></ruby>きで<ruby><rb>出勤</rb><rt>しゅっきん</rt></ruby>する"
       },
@@ -522,10 +512,6 @@
     "level": "N5",
     "sentences": [
       {
-        "korean": "새롭다",
-        "original": "<ruby><rb>新</rb><rt>あたら</rt></ruby>しい"
-      },
-      {
         "korean": "새 포도주를 새 가죽 부대에 담다((새 사상을 새 형식으로 표현하다)).",
         "original": "<ruby><rb>新</rb><rt>あたら</rt></ruby>しいぶどう<ruby><rb>酒</rb><rt>しゅ</rt></ruby>を<ruby><rb>新</rb><rt>あたら</rt></ruby>しい<ruby><rb>皮袋</rb><rt>かわぶくろ</rt></ruby>に<ruby><rb>盛</rb><rt>も</rt></ruby>る"
       },
@@ -563,10 +549,6 @@
         "original": "はるか<ruby><rb>彼方</rb><rt>かなた</rt></ruby>に<ruby><rb>見</rb><rt>み</rt></ruby>える<ruby><rb>島</rb><rt>しま</rt></ruby>"
       },
       {
-        "korean": "저 멀리 보이는 섬",
-        "original": "はるか<ruby><rb>彼方</rb><rt>かなた</rt></ruby>に<ruby><rb>見</rb><rt>み</rt></ruby>える<ruby><rb>島</rb><rt>しま</rt></ruby>"
-      },
-      {
         "korean": "백년 전 이야기.",
         "original": "<ruby><rb>百年</rb><rt>ももとせ</rt></ruby><ruby><rb>彼方</rb><rt>あなた</rt></ruby>の<ruby><rb>話</rb><rt>はなし</rt></ruby>"
       }
@@ -579,7 +561,6 @@
     "pronunciation": "あつ-い",
     "level": "N5",
     "sentences": [
-      { "korean": "날씨가 덥다.", "original": "<strong>暑い</strong>。" },
       {
         "korean": "여름의 한창 더울 때",
         "original": "<ruby><rb>夏</rb><rt>なつ</rt></ruby>の<ruby><rb>暑</rb><rt>あつ</rt></ruby>い<ruby><rb>盛</rb><rt>さか</rt></ruby>り"
@@ -670,14 +651,6 @@
       {
         "korean": "세 살 터울의 형",
         "original": "<ruby><rb>三</rb><rt>みっ</rt></ruby>つ<ruby><rb>違</rb><rt>ちが</rt></ruby>いの<ruby><rb>兄</rb><rt>あに</rt></ruby>"
-      },
-      {
-        "korean": "형을 아우로 잘못 보다",
-        "original": "<ruby><rb>兄</rb><rt>あに</rt></ruby>を<ruby><rb>弟</rb><rt>おとうと</rt></ruby>と<ruby><rb>見誤</rb><rt>みあやま</rt></ruby>る"
-      },
-      {
-        "korean": "형을 아우로 잘못 보다",
-        "original": "<ruby><rb>兄</rb><rt>あに</rt></ruby>を<ruby><rb>弟</rb><rt>おとうと</rt></ruby>と<ruby><rb>見誤</rb><rt>みあやま</rt></ruby>る"
       },
       {
         "korean": "형을 아우로 잘못 보다",
@@ -783,10 +756,6 @@
     "pronunciation": "あぶな-い",
     "level": "N5",
     "sentences": [
-      {
-        "korean": "위험해요!",
-        "original": "<ruby><rb>危</rb><rt>あぶ</rt></ruby>ない!"
-      },
       {
         "korean": "위험한 다리를 건너다((위법·모험을 하다))",
         "original": "<ruby><rb>危</rb><rt>あぶ</rt></ruby>ない<ruby><rb>橋</rb><rt>はし</rt></ruby>を<ruby><rb>渡</rb><rt>わた</rt></ruby>る"
@@ -979,17 +948,12 @@
     "pronunciation": "ある-く",
     "level": "N5",
     "sentences": [
-      { "korean": "발길을 놓다.", "original": "<strong>歩く</strong>。" },
       {
         "korean": "발로 더듬어 가면서 걷다.",
         "original": "<ruby><rb>探</rb><rt>さぐ</rt></ruby>り<ruby><rb>足</rb><rt>あし</rt></ruby>で<ruby><rb>歩</rb><rt>ある</rt></ruby>く"
       },
       {
         "korean": "발길 내키는 대로 걷다",
-        "original": "<ruby><rb>足任</rb><rt>あしまか</rt></ruby>せに<ruby><rb>歩</rb><rt>ある</rt></ruby>く"
-      },
-      {
-        "korean": "발 내키는 대로 걷다",
         "original": "<ruby><rb>足任</rb><rt>あしまか</rt></ruby>せに<ruby><rb>歩</rb><rt>ある</rt></ruby>く"
       },
       {
@@ -1101,10 +1065,6 @@
         "original": "こう<ruby><rb>言</rb><rt>い</rt></ruby>えばああ<ruby><rb>言</rb><rt>い</rt></ruby>う"
       },
       {
-        "korean": "이렇게 말하면 저렇게 말한다",
-        "original": "こう<ruby><rb>言</rb><rt>い</rt></ruby>えばああ<ruby><rb>言</rb><rt>い</rt></ruby>う"
-      },
-      {
         "korean": "흥, 무슨 말을 하는 거냐",
         "original": "ふん,<ruby><rb>何</rb><rt>なに</rt></ruby>を<ruby><rb>言</rb><rt>い</rt></ruby>うか"
       },
@@ -1128,10 +1088,6 @@
       {
         "korean": "田中씨의 집은 우리집 다음 다음입니다.",
         "original": "<ruby><rb>田中</rb><rt>たなか</rt></ruby>さんの<ruby><rb>家</rb><rt>いえ</rt></ruby>は<ruby><rb>私</rb><rt>わたし</rt></ruby>の<ruby><rb>家</rb><rt>いえ</rt></ruby>の<ruby><rb>先隣</rb><rt>さきどなり</rt></ruby>です"
-      },
-      {
-        "korean": "대대로 농사를 지어 온 집안",
-        "original": "<ruby><rb>代代</rb><rt>だいだい</rt></ruby><ruby><rb>農業</rb><rt>のうぎょう</rt></ruby>の<ruby><rb>家</rb><rt>いえ</rt></ruby>"
       },
       {
         "korean": "대대로 농사를 지어 온 집안",
@@ -1262,10 +1218,6 @@
         "original": "<ruby><rb>隔日</rb><rt>かくじつ</rt></ruby>に<ruby><rb>医者</rb><rt>いしゃ</rt></ruby>に<ruby><rb>通</rb><rt>かよ</rt></ruby>う"
       },
       {
-        "korean": "남의 건강을 돌볼 의사가 오히려 섭생에 유의하지 않음((언행이 일치하지 않음의 비유))",
-        "original": "<ruby><rb>医者</rb><rt>いしゃ</rt></ruby>の<ruby><rb>不</rb><rt>ふ</rt></ruby><ruby><rb>養生</rb><rt>ようじょう</rt></ruby>"
-      },
-      {
         "korean": "의사가 환자의 병을 보다",
         "original": "<ruby><rb>医者</rb><rt>いしゃ</rt></ruby>が<ruby><rb>病気</rb><rt>びょうき</rt></ruby>を<ruby><rb>見</rb><rt>み</rt></ruby>る"
       }
@@ -1278,10 +1230,6 @@
     "pronunciation": "いす",
     "level": "N5",
     "sentences": [
-      {
-        "korean": "의자를 삐걱삐걱 소리 나게 하다",
-        "original": "<ruby><rb>椅子</rb><rt>いす</rt></ruby>を<ruby><rb>軋</rb><rt>きし</rt></ruby>ます"
-      },
       {
         "korean": "의자를 삐걱삐걱 소리 나게 하다",
         "original": "<ruby><rb>椅子</rb><rt>いす</rt></ruby>を<ruby><rb>軋</rb><rt>きし</rt></ruby>ます"
@@ -1424,15 +1372,7 @@
     "level": "N5",
     "sentences": [
       {
-        "korean": "일 엔",
-        "original": "<ruby><rb>一円</rb><rt>いちえん</rt></ruby>"
-      },
-      {
         "korean": "일 엔을 우습게 여기는 자는 일 엔에 울게 된다",
-        "original": "<ruby><rb>一円</rb><rt>いちえん</rt></ruby>を<ruby><rb>笑</rb><rt>わら</rt></ruby>う<ruby><rb>者</rb><rt>もの</rt></ruby>は<ruby><rb>一円</rb><rt>いちえん</rt></ruby>に<ruby><rb>泣</rb><rt>な</rt></ruby>く"
-      },
-      {
-        "korean": "1엔을 깔보는 사람은 1엔에 운다[쓰라린 경험을 하게 된다]",
         "original": "<ruby><rb>一円</rb><rt>いちえん</rt></ruby>を<ruby><rb>笑</rb><rt>わら</rt></ruby>う<ruby><rb>者</rb><rt>もの</rt></ruby>は<ruby><rb>一円</rb><rt>いちえん</rt></ruby>に<ruby><rb>泣</rb><rt>な</rt></ruby>く"
       },
       {
@@ -1482,10 +1422,6 @@
     "level": "N5",
     "sentences": [
       {
-        "korean": "일시",
-        "original": "<ruby><rb>一時</rb><rt>いちじ</rt></ruby>"
-      },
-      {
         "korean": "맑은 후, 한때 흐림",
         "original": "<ruby><rb>晴</rb><rt>はれ</rt></ruby>、<ruby><rb>一時</rb><rt>いちじ</rt></ruby><ruby><rb>曇</rb><rt>くも</rt></ruby>り"
       },
@@ -1510,18 +1446,6 @@
     "pronunciation": "いちにち",
     "level": "N5",
     "sentences": [
-      {
-        "korean": "일일; 초하루",
-        "original": "<ruby><rb>一日</rb><rt>いちにち</rt></ruby>"
-      },
-      {
-        "korean": "초하루",
-        "original": "<ruby><rb>一日</rb><rt>ついたち</rt></ruby>."
-      },
-      {
-        "korean": "하루",
-        "original": "<ruby><rb>一</rb><rt>いち</rt></ruby><ruby><rb>日</rb><rt>にち</rt></ruby>"
-      },
       {
         "korean": "하루에 세 번 복용하다",
         "original": "<ruby><rb>日</rb><rt>ひ</rt></ruby>に[<ruby><rb>一日</rb><rt>いちにち</rt></ruby>]<ruby><rb>三回</rb><rt>さんかい</rt></ruby><ruby><rb>服用</rb><rt>ふくよう</rt></ruby>する"
@@ -1577,10 +1501,6 @@
         "original": "<ruby><rb>母</rb><rt>はは</rt></ruby>は<ruby><rb>人</rb><rt>ひと</rt></ruby><ruby><rb>一倍</rb><rt>いちばい</rt></ruby><ruby><rb>心配</rb><rt>しんぱい</rt></ruby><ruby><rb>性</rb><rt>しょう</rt></ruby>だ"
       },
       {
-        "korean": "어머니는 유난히 걱정이 많다",
-        "original": "<ruby><rb>母</rb><rt>はは</rt></ruby>は<ruby><rb>人一倍</rb><rt>ひといちばい</rt></ruby><ruby><rb>心配性</rb><rt>しんぱいしょう</rt></ruby>だ"
-      },
-      {
         "korean": "한층 더 노력이 필요하다",
         "original": "<ruby><rb>一倍</rb><rt>いちばい</rt></ruby>の<ruby><rb>努力</rb><rt>どりょく</rt></ruby>を<ruby><rb>要</rb><rt>よう</rt></ruby>する"
       },
@@ -1597,14 +1517,6 @@
     "pronunciation": "いちばん",
     "level": "N5",
     "sentences": [
-      {
-        "korean": "일 번",
-        "original": "<ruby><rb>一番</rb><rt>いちばん</rt></ruby>"
-      },
-      {
-        "korean": "일번; 첫째.",
-        "original": "<ruby><rb>一番</rb><rt>いちばん</rt></ruby>"
-      },
       {
         "korean": "일번수; 제일 먼저 행동을 개시하는 것(부대(部隊) 또는 경주하는 말에 대해서도 말함)",
         "original": "<ruby><rb>一番</rb><rt>いちばん</rt></ruby><ruby><rb>手</rb><rt>て</rt></ruby>"
@@ -1626,14 +1538,6 @@
     "pronunciation": "いちまい",
     "level": "N5",
     "sentences": [
-      {
-        "korean": "한 장",
-        "original": "<ruby><rb>一枚</rb><rt>いちまい</rt></ruby>"
-      },
-      {
-        "korean": "일 매",
-        "original": "<ruby><rb>一</rb><rt>いち</rt></ruby><ruby><rb>枚</rb><rt>まい</rt></ruby>"
-      },
       {
         "korean": "옷을 주섬주섬 주워 입다",
         "original": "<ruby><rb>衣服</rb><rt>いふく</rt></ruby>を<ruby><rb>一枚一枚取</rb><rt>いちまいいちまいと</rt></ruby>り<ruby><rb>上</rb><rt>あ</rt></ruby>げて<ruby><rb>着</rb><rt>き</rt></ruby>る."
@@ -1713,14 +1617,6 @@
     "pronunciation": "いっこ",
     "level": "N5",
     "sentences": [
-      {
-        "korean": "한 개.",
-        "original": "<ruby><rb>一個</rb><rt>いっこ</rt></ruby>"
-      },
-      {
-        "korean": "한 개",
-        "original": "<ruby><rb>一個</rb><rt>いっこ</rt></ruby>"
-      },
       {
         "korean": "한 개당 만 엔",
         "original": "<ruby><rb>一個</rb><rt>いっこ</rt></ruby>につき<ruby><rb>一万</rb><rt>いちまん</rt></ruby><ruby><rb>円</rb><rt>えん</rt></ruby>"
@@ -1805,10 +1701,6 @@
     "level": "N5",
     "sentences": [
       {
-        "korean": "일 배",
-        "original": "<ruby><rb>一杯</rb><rt>いっぱい</rt></ruby>"
-      },
-      {
         "korean": "시간껏 기다리다; (허용된[약속한] 시간의) 끝까지 기다리다",
         "original": "<ruby><rb>時間</rb><rt>じかん</rt></ruby><ruby><rb>一杯</rb><rt>いっぱい</rt></ruby><ruby><rb>待</rb><rt>ま</rt></ruby>つ"
       },
@@ -1844,10 +1736,6 @@
       {
         "korean": "쥐새끼 한 마리 없다",
         "original": "<ruby><rb>猫</rb><rt>ねこ</rt></ruby>の<ruby><rb>子</rb><rt>こ</rt></ruby><ruby><rb>一匹</rb><rt>いっぴき</rt></ruby>いない."
-      },
-      {
-        "korean": "고양이 새끼 한 마리도 없다; 사람의 그림자가 전혀 없다; 인적이 아주 끊기다",
-        "original": "<ruby><rb>猫</rb><rt>ねこ</rt></ruby>の<ruby><rb>子</rb><rt>こ</rt></ruby><ruby><rb>一匹</rb><rt>いっぴき</rt></ruby>いない"
       },
       {
         "korean": "새끼 고양이와 성묘를 한 마리씩 기르다",
@@ -1925,10 +1813,6 @@
     "level": "N5",
     "sentences": [
       {
-        "korean": "몇 시",
-        "original": "<ruby><rb>何時</rb><rt>なんじ</rt></ruby>"
-      },
-      {
         "korean": "몇 시부터 몇 시까지 해요? (관광>관광정보>투어프로그램)",
         "original": "<ruby><rb>何時</rb><rt>なんじ</rt></ruby>から<ruby><rb>何時</rb><rt>なんじ</rt></ruby>までですか。"
       },
@@ -1953,14 +1837,6 @@
     "pronunciation": "いつか",
     "level": "N5",
     "sentences": [
-      {
-        "korean": "오일",
-        "original": "<ruby><rb>五</rb><rt>いつ</rt></ruby><ruby><rb>日</rb><rt>か</rt></ruby>"
-      },
-      {
-        "korean": "비가 닷새 동안이나 계속되다",
-        "original": "<ruby><rb>雨</rb><rt>あめ</rt></ruby>が<ruby><rb>五日</rb><rt>いつか</rt></ruby>も<ruby><rb>続</rb><rt>つづ</rt></ruby>く"
-      },
       {
         "korean": "비가 닷새 동안이나 계속되다",
         "original": "<ruby><rb>雨</rb><rt>あめ</rt></ruby>が<ruby><rb>五日</rb><rt>いつか</rt></ruby>も<ruby><rb>続</rb><rt>つづ</rt></ruby>く"
@@ -2086,10 +1962,6 @@
         "original": "<ruby><rb>今</rb><rt>いま</rt></ruby>か<ruby><rb>今</rb><rt>いま</rt></ruby>かと<ruby><rb>待</rb><rt>ま</rt></ruby>ちわびる"
       },
       {
-        "korean": "이제나저제나 하고 애타게 기다리다",
-        "original": "<ruby><rb>今</rb><rt>いま</rt></ruby>か<ruby><rb>今</rb><rt>いま</rt></ruby>かと<ruby><rb>待</rb><rt>ま</rt></ruby>ちわびる"
-      },
-      {
         "korean": "옛날은 옛날이고 지금은 지금; 옛날은 지금과 다르므로 옛날처럼 해야 한다는 법은 없다",
         "original": "<ruby><rb>昔</rb><rt>むかし</rt></ruby>は<ruby><rb>昔</rb><rt>むかし</rt></ruby>、<ruby><rb>今</rb><rt>いま</rt></ruby>は<ruby><rb>今</rb><rt>いま</rt></ruby>"
       }
@@ -2131,10 +2003,6 @@
     "pronunciation": "いもうと",
     "level": "N5",
     "sentences": [
-      {
-        "korean": "여동생",
-        "original": "<ruby><rb>妹</rb><rt>いもうと</rt></ruby>"
-      },
       {
         "korean": "이 애가 내 누이동생입니다",
         "original": "これが<ruby><rb>私</rb><rt>わたし</rt></ruby>の<ruby><rb>妹</rb><rt>いもうと</rt></ruby>です"
@@ -2188,13 +2056,7 @@
     "koreans": ["어서 오십시오, 어서 오세요"],
     "pronunciation": "いらっしゃいませ",
     "level": "N5",
-    "sentences": [
-      { "korean": "멋지다", "original": "格好いい。" },
-      { "korean": "본때가 나다.", "original": "格好いい。" },
-      { "korean": "본때가 좋다.", "original": "格好いい。" },
-      { "korean": "번듯이 생기다.", "original": "格好いい。" },
-      { "korean": "번듯이 잘생기다.", "original": "格好いい。" }
-    ],
+    "sentences": [],
     "original": "格好いい"
   },
   {
@@ -2641,10 +2503,6 @@
     "level": "N5",
     "sentences": [
       {
-        "korean": "웃[겉]옷",
-        "original": "<ruby><rb>上</rb><rt>うわ</rt></ruby><ruby><rb>着</rb><rt>ぎ</rt></ruby>"
-      },
-      {
         "korean": "저고리를 홱 벗어 던지고",
         "original": "<ruby><rb>上着</rb><rt>うわぎ</rt></ruby>をかなぐり<ruby><rb>捨</rb><rt>す</rt></ruby>てて"
       },
@@ -2732,10 +2590,6 @@
         "original": "<ruby><rb>英語</rb><rt>えいご</rt></ruby>が<ruby><rb>話</rb><rt>はな</rt></ruby>せる"
       },
       {
-        "korean": "영어를 할 줄 안다",
-        "original": "<ruby><rb>英語</rb><rt>えいご</rt></ruby>が<ruby><rb>話</rb><rt>はな</rt></ruby>せる"
-      },
-      {
         "korean": "영어를 할 줄 알다",
         "original": "<ruby><rb>英語</rb><rt>えいご</rt></ruby>ができる"
       },
@@ -2815,10 +2669,6 @@
     "level": "N5",
     "sentences": [
       {
-        "korean": "연필",
-        "original": "<ruby><rb>鉛筆</rb><rt>えんぴつ</rt></ruby>"
-      },
-      {
         "korean": "연필을 한 자루 주시다",
         "original": "<ruby><rb>鉛筆</rb><rt>えんぴつ</rt></ruby>を<ruby><rb>一本</rb><rt>いっぽん</rt></ruby><ruby><rb>下</rb><rt>くだ</rt></ruby>さる"
       },
@@ -2843,8 +2693,6 @@
     "pronunciation": "おいし-い",
     "level": "N5",
     "sentences": [
-      { "korean": "맛이 나다.", "original": "美味しい。" },
-      { "korean": "맛이 있다.", "original": "美味しい。" },
       {
         "korean": "아주 좋은[재미있는] 얘기가 있다",
         "original": "<ruby><rb>美味</rb><rt>おい</rt></ruby>しい<ruby><rb>話</rb><rt>はなし</rt></ruby>がある"
@@ -2871,10 +2719,6 @@
         "original": "<ruby><rb>示唆</rb><rt>しさ</rt></ruby><ruby><rb>多</rb><rt>おお</rt></ruby>い<ruby><rb>労作</rb><rt>ろうさく</rt></ruby>"
       },
       {
-        "korean": "많은 시사를 주는 노작",
-        "original": "<ruby><rb>示唆</rb><rt>しさ</rt></ruby><ruby><rb>多</rb><rt>おお</rt></ruby>い<ruby><rb>労作</rb><rt>ろうさく</rt></ruby>."
-      },
-      {
         "korean": "눈이 많이 오는 지역",
         "original": "<ruby><rb>雪</rb><rt>ゆき</rt></ruby>の<ruby><rb>多</rb><rt>おお</rt></ruby>い<ruby><rb>地域</rb><rt>ちいき</rt></ruby>"
       },
@@ -2896,10 +2740,6 @@
     "level": "N5",
     "sentences": [
       {
-        "korean": "커닿다",
-        "original": "<ruby><rb>大</rb><rt>おお</rt></ruby>きい"
-      },
-      {
         "korean": "(기분상) 약간 크다[큰 것 같다]",
         "original": "<ruby><rb>心持</rb><rt>こころも</rt></ruby>ち<ruby><rb>大</rb><rt>おお</rt></ruby>きい"
       },
@@ -2910,10 +2750,6 @@
       {
         "korean": "그릇이 한층 큰 인물",
         "original": "<ruby><rb>一</rb><rt>ひと</rt></ruby><ruby><rb>回</rb><rt>まわ</rt></ruby>り<ruby><rb>大</rb><rt>おお</rt></ruby>きい<ruby><rb>人物</rb><rt>じんぶつ</rt></ruby>"
-      },
-      {
-        "korean": "한결 스케일이 큰 인물",
-        "original": "<ruby><rb>一回</rb><rt>ひとまわ</rt></ruby>り<ruby><rb>大</rb><rt>おお</rt></ruby>きい<ruby><rb>人物</rb><rt>じんぶつ</rt></ruby>"
       }
     ],
     "original": "大きい"
@@ -3009,10 +2845,6 @@
       {
         "korean": "이 과자는 예상외로 맛이 좋다",
         "original": "このお<ruby><rb>菓子</rb><rt>かし</rt></ruby>は<ruby><rb>存外</rb><rt>ぞんがい</rt></ruby>(に)うまい"
-      },
-      {
-        "korean": "이 과자는 의외로 맛이 좋다",
-        "original": "このお<ruby><rb>菓子</rb><rt>かし</rt></ruby>は<ruby><rb>存外</rb><rt>ぞんがい</rt></ruby>(に)うまい"
       }
     ],
     "original": "お菓子"
@@ -3056,7 +2888,6 @@
     "pronunciation": "おきゃくさん",
     "level": "N5",
     "sentences": [
-      { "korean": "손님", "original": "お客さん。" },
       {
         "korean": "문간까지 나가 손님을 맞았다",
         "original": "お<ruby><rb>客</rb><rt>きゃく</rt></ruby>さんを<ruby><rb>戸口</rb><rt>とぐち</rt></ruby>で<ruby><rb>出迎</rb><rt>でむか</rt></ruby>えた"
@@ -3246,10 +3077,6 @@
       {
         "korean": "사람이 살아가는 도리를 가르치다",
         "original": "<ruby><rb>人</rb><rt>ひと</rt></ruby>の<ruby><rb>生</rb><rt>い</rt></ruby>きる<ruby><rb>道</rb><rt>みち</rt></ruby>を<ruby><rb>教</rb><rt>おし</rt></ruby>える"
-      },
-      {
-        "korean": "사람이 살아가는 도리를 가르치다",
-        "original": "<ruby><rb>人</rb><rt>ひと</rt></ruby>の<ruby><rb>生</rb><rt>い</rt></ruby>きる<ruby><rb>道</rb><rt>みち</rt></ruby>を<ruby><rb>教</rb><rt>おし</rt></ruby>える."
       }
     ],
     "original": "教える"
@@ -3260,10 +3087,6 @@
     "pronunciation": "おじいさん",
     "level": "N5",
     "sentences": [
-      {
-        "korean": "할아버지",
-        "original": "お<ruby><rb>祖父</rb><rt>じい</rt></ruby>さん"
-      },
       {
         "korean": "시골에 계신 할아버지",
         "original": "<ruby><rb>田舎</rb><rt>いなか</rt></ruby>のおじいさん"
@@ -3318,7 +3141,6 @@
     "pronunciation": "お-す",
     "level": "N5",
     "sentences": [
-      { "korean": "밀어뜨리다", "original": "<strong>押す</strong>。" },
       {
         "korean": "(‘밀려고 해도 밀리지 않는’의 뜻에서) 어엿한; 당당한",
         "original": "<ruby><rb>押</rb><rt>お</rt></ruby>すに<ruby><rb>押</rb><rt>お</rt></ruby>されぬ"
@@ -3432,20 +3254,8 @@
     "level": "N5",
     "sentences": [
       {
-        "korean": "남동생",
-        "original": "<ruby><rb>弟</rb><rt>おとうと</rt></ruby>"
-      },
-      {
         "korean": "동생을 못살게 굴지 마라",
         "original": "<ruby><rb>弟</rb><rt>おとうと</rt></ruby>を<ruby><rb>苛</rb><rt>いじ</rt></ruby>めるな"
-      },
-      {
-        "korean": "형을 아우로 잘못 보다",
-        "original": "<ruby><rb>兄</rb><rt>あに</rt></ruby>を<ruby><rb>弟</rb><rt>おとうと</rt></ruby>と<ruby><rb>見誤</rb><rt>みあやま</rt></ruby>る"
-      },
-      {
-        "korean": "형을 아우로 잘못 보다",
-        "original": "<ruby><rb>兄</rb><rt>あに</rt></ruby>を<ruby><rb>弟</rb><rt>おとうと</rt></ruby>と<ruby><rb>見誤</rb><rt>みあやま</rt></ruby>る"
       },
       {
         "korean": "형을 아우로 잘못 보다",
@@ -3489,11 +3299,6 @@
     "pronunciation": "おとこのこ",
     "level": "N5",
     "sentences": [
-      {
-        "korean": "남자 아이[어린이]",
-        "original": "<ruby><rb>男</rb><rt>おとこ</rt></ruby>の<ruby><rb>子</rb><rt>こ</rt></ruby>"
-      },
-      { "korean": "남자 어린이.", "original": "<strong>男の子</strong>。" },
       {
         "korean": "붙임성 좋고 다정한[상냥한] 남자아이",
         "original": "<ruby><rb>人懐</rb><rt>ひとなつ</rt></ruby>こくて<ruby><rb>優</rb><rt>やさ</rt></ruby>しい<ruby><rb>男</rb><rt>おとこ</rt></ruby>の<ruby><rb>子</rb><rt>こ</rt></ruby>"
@@ -3545,10 +3350,6 @@
     "level": "N5",
     "sentences": [
       {
-        "korean": "그저께((=おととい)).",
-        "original": "<ruby><rb>一昨</rb><rt>いっさく</rt></ruby><ruby><rb>日</rb><rt>じつ</rt></ruby>"
-      },
-      {
         "korean": "그저께 출장에서 돌아왔다",
         "original": "<ruby><rb>一昨</rb><rt>おとと</rt></ruby><ruby><rb>日</rb><rt>い</rt></ruby><ruby><rb>出張</rb><rt>しゅっちょう</rt></ruby>から<ruby><rb>帰</rb><rt>かえ</rt></ruby>ってきた"
       },
@@ -3574,10 +3375,6 @@
     "level": "N5",
     "sentences": [
       {
-        "korean": "재작년((=おととし)).",
-        "original": "<ruby><rb>一昨</rb><rt>いっさく</rt></ruby><ruby><rb>年</rb><rt>ねん</rt></ruby>"
-      },
-      {
         "korean": "재작년 여름은 (무척) 더웠다",
         "original": "<ruby><rb>一昨年</rb><rt>おととし</rt></ruby>の<ruby><rb>夏</rb><rt>なつ</rt></ruby>は<ruby><rb>暑</rb><rt>あつ</rt></ruby>かった"
       },
@@ -3602,10 +3399,6 @@
     "pronunciation": "おとな",
     "level": "N5",
     "sentences": [
-      {
-        "korean": "대인.",
-        "original": "<ruby><rb>大人</rb><rt>たいじん</rt></ruby>"
-      },
       {
         "korean": "어른들의 세계를 조금 알아보다",
         "original": "<ruby><rb>大人</rb><rt>おとな</rt></ruby>の<ruby><rb>世界</rb><rt>せかい</rt></ruby>を<ruby><rb>覗</rb><rt>のぞ</rt></ruby>く"
@@ -3727,11 +3520,6 @@
     "level": "N5",
     "sentences": [
       {
-        "korean": "부탁합니다. (기본표현>부탁/요청/수락/거절>부탁/요청할 때)",
-        "original": "お<ruby><rb>願</rb><rt>ねが</rt></ruby>いします。"
-      },
-      { "korean": "Please.", "original": "お願いします。" },
-      {
         "korean": "답변을 해 주세요. (기본표현>질문/대답>질문할 때)",
         "original": "<ruby><rb>答</rb><rt>こたえ</rt></ruby>をお<ruby><rb>願</rb><rt>ねが</rt></ruby>いします。"
       },
@@ -3752,10 +3540,6 @@
     "pronunciation": "おばあさん",
     "level": "N5",
     "sentences": [
-      {
-        "korean": "할머니",
-        "original": "お<ruby><rb>婆</rb><rt>ばあ</rt></ruby>さん"
-      },
       {
         "korean": "시골에 계신 할머님",
         "original": "<ruby><rb>田舎</rb><rt>いなか</rt></ruby>のおばあさん"
@@ -3850,10 +3634,6 @@
       {
         "korean": "도시락은 제가 만들어 오겠습니다",
         "original": "お<ruby><rb>弁当</rb><rt>べんとう</rt></ruby>は<ruby><rb>私</rb><rt>わたくし</rt></ruby>が<ruby><rb>作</rb><rt>つく</rt></ruby>って<ruby><rb>参</rb><rt>まい</rt></ruby>ります"
-      },
-      {
-        "korean": "도시락은 제가 만들어 오겠습니다",
-        "original": "お<ruby><rb>弁当</rb><rt>べんとう</rt></ruby>は<ruby><rb>私</rb><rt>わたくし</rt></ruby>が<ruby><rb>作</rb><rt>つく</rt></ruby>って<ruby><rb>参</rb><rt>まい</rt></ruby>ります."
       },
       {
         "korean": "엄마가 싸 주신 도시락",
@@ -3998,10 +3778,6 @@
     "level": "N5",
     "sentences": [
       {
-        "korean": "헤엄을 치다",
-        "original": "<ruby><rb>泳</rb><rt>およ</rt></ruby>ぐ."
-      },
-      {
         "korean": "물을 헤치고 헤엄쳐 나가다",
         "original": "<ruby><rb>水</rb><rt>みず</rt></ruby>を<ruby><rb>切</rb><rt>き</rt></ruby>って<ruby><rb>泳</rb><rt>およ</rt></ruby>ぐ"
       },
@@ -4104,10 +3880,6 @@
         "original": "<ruby><rb>黒目勝</rb><rt>くろめが</rt></ruby>ちの<ruby><rb>女</rb><rt>おんな</rt></ruby>."
       },
       {
-        "korean": "검은 눈망울이 (크고) 부리부리한 여자.",
-        "original": "<ruby><rb>黒目勝</rb><rt>くろめが</rt></ruby>ちの<ruby><rb>女</rb><rt>おんな</rt></ruby>"
-      },
-      {
         "korean": "같은 중학교에 다니는 여자 친구",
         "original": "おな<ruby><rb>中</rb><rt>ちゅう</rt></ruby>の<ruby><rb>女</rb><rt>おんな</rt></ruby><ruby><rb>友達</rb><rt>ともだち</rt></ruby>"
       },
@@ -4125,20 +3897,8 @@
     "level": "N5",
     "sentences": [
       {
-        "korean": "여자(아이)",
-        "original": "<ruby><rb>女</rb><rt>め</rt></ruby>の<ruby><rb>子</rb><rt>こ</rt></ruby>"
-      },
-      {
         "korean": "열 살쯤 되는 여자아이",
         "original": "<ruby><rb>十</rb><rt>とお</rt></ruby>ばかりの<ruby><rb>女</rb><rt>おんな</rt></ruby>の<ruby><rb>子</rb><rt>こ</rt></ruby>"
-      },
-      {
-        "korean": "열 살쯤 되는 여자아이",
-        "original": "<ruby><rb>十</rb><rt>とお</rt></ruby>ばかりの<ruby><rb>女</rb><rt>おんな</rt></ruby>の<ruby><rb>子</rb><rt>こ</rt></ruby>"
-      },
-      {
-        "korean": "열 살쯤 되는 계집아이",
-        "original": "<ruby><rb>十</rb><rt>とお</rt></ruby>ばかりの<ruby><rb>女</rb><rt>おんな</rt></ruby>の<ruby><rb>子</rb><rt>こ</rt></ruby>."
       },
       {
         "korean": "푸른 눈을 한 여자아이",
@@ -4183,16 +3943,8 @@
     "level": "N5",
     "sentences": [
       {
-        "korean": "회사",
-        "original": "<ruby><rb>会社</rb><rt>かいしゃ</rt></ruby>"
-      },
-      {
         "korean": "회사에서 갖고 있는 주식",
         "original": "<ruby><rb>会社</rb><rt>かいしゃ</rt></ruby>の<ruby><rb>持</rb><rt>も</rt></ruby>ち<ruby><rb>株</rb><rt>かぶ</rt></ruby>"
-      },
-      {
-        "korean": "회사에서 갖고 있는 주",
-        "original": "<ruby><rb>会社</rb><rt>かいしゃ</rt></ruby>の<ruby><rb>持</rb><rt>も</rt></ruby>ち<ruby><rb>株</rb><rt>かぶ</rt></ruby>."
       },
       {
         "korean": "국내 크라우드 펀딩 운용사",
@@ -4211,10 +3963,6 @@
     "pronunciation": "かいしゃいん",
     "level": "N5",
     "sentences": [
-      {
-        "korean": "회사원.",
-        "original": "<ruby><rb>会社</rb><rt>かいしゃ</rt></ruby><ruby><rb>員</rb><rt>いん</rt></ruby>"
-      },
       {
         "korean": "회사를 그만두고 사업을 시작하다",
         "original": "<ruby><rb>会社</rb><rt>かいしゃ</rt></ruby><ruby><rb>員</rb><rt>いん</rt></ruby>を<ruby><rb>辞</rb><rt>や</rt></ruby>めて<ruby><rb>起業</rb><rt>きぎょう</rt></ruby>する"
@@ -4241,20 +3989,12 @@
     "level": "N5",
     "sentences": [
       {
-        "korean": "계단",
-        "original": "<ruby><rb>階段</rb><rt>かいだん</rt></ruby>"
-      },
-      {
         "korean": "계단을 한 계단 헛디디다",
         "original": "<ruby><rb>階段</rb><rt>かいだん</rt></ruby>を<ruby><rb>一段</rb><rt>いちだん</rt></ruby><ruby><rb>踏</rb><rt>ふ</rt></ruby>み<ruby><rb>外</rb><rt>はず</rt></ruby>す"
       },
       {
         "korean": "계단은 어디 있어요? (편의시설>부동산>방문/구경)",
         "original": "<ruby><rb>階段</rb><rt>かいだん</rt></ruby>はどこですか。"
-      },
-      {
-        "korean": "가파른 계단을 뛰어 올라가다",
-        "original": "<ruby><rb>急</rb><rt>きゅう</rt></ruby>な<ruby><rb>階段</rb><rt>かいだん</rt></ruby>を<ruby><rb>駆</rb><rt>か</rt></ruby>け<ruby><rb>上</rb><rt>あ</rt></ruby>がる"
       },
       {
         "korean": "가파른 계단을 뛰어 올라가다",
@@ -4572,10 +4312,6 @@
         "original": "<ruby><rb>風</rb><rt>かぜ</rt></ruby>の<ruby><rb>如</rb><rt>ごと</rt></ruby>く<ruby><rb>来</rb><rt>きた</rt></ruby>り,<ruby><rb>風</rb><rt>かぜ</rt></ruby>の<ruby><rb>如</rb><rt>ごと</rt></ruby>く<ruby><rb>去</rb><rt>さ</rt></ruby>る"
       },
       {
-        "korean": "바람처럼 왔다가 바람처럼 사라지다",
-        "original": "<ruby><rb>風</rb><rt>かぜ</rt></ruby>の<ruby><rb>如</rb><rt>ごと</rt></ruby>く<ruby><rb>来</rb><rt>きた</rt></ruby>り、<ruby><rb>風</rb><rt>かぜ</rt></ruby>の<ruby><rb>如</rb><rt>ごと</rt></ruby>く<ruby><rb>去</rb><rt>さ</rt></ruby>る"
-      },
-      {
         "korean": "호상을 불고 지나가는 바람",
         "original": "<ruby><rb>湖上</rb><rt>こじょう</rt></ruby>を<ruby><rb>渡</rb><rt>わた</rt></ruby>る<ruby><rb>風</rb><rt>かぜ</rt></ruby>."
       },
@@ -4592,10 +4328,6 @@
     "pronunciation": "かぜ",
     "level": "N5",
     "sentences": [
-      {
-        "korean": "감기.",
-        "original": "<ruby><rb>風邪</rb><rt>ふうじゃ·かぜ</rt></ruby>"
-      },
       {
         "korean": "감기에 잘 듣는 약",
         "original": "<ruby><rb>風邪</rb><rt>かぜ</rt></ruby>に<ruby><rb>効</rb><rt>き</rt></ruby>く<ruby><rb>薬</rb><rt>くすり</rt></ruby>"
@@ -4636,10 +4368,6 @@
       {
         "korean": "가족 전원이 함께 외출하다",
         "original": "<ruby><rb>家族</rb><rt>かぞく</rt></ruby><ruby><rb>全員</rb><rt>ぜんいん</rt></ruby>で<ruby><rb>出</rb><rt>で</rt></ruby>かける"
-      },
-      {
-        "korean": "가족 전원이 함께 외출하다",
-        "original": "<ruby><rb>家族</rb><rt>かぞく</rt></ruby><ruby><rb>全員</rb><rt>ぜんいん</rt></ruby>で<ruby><rb>出</rb><rt>で</rt></ruby>かける."
       }
     ],
     "original": "家族"
@@ -4708,14 +4436,6 @@
     "pronunciation": "かびん",
     "level": "N5",
     "sentences": [
-      {
-        "korean": "화병; 꽃병",
-        "original": "<ruby><rb>花瓶</rb><rt>かびん</rt></ruby>"
-      },
-      {
-        "korean": "꽃병",
-        "original": "<ruby><rb>花瓶</rb><rt>かびん</rt></ruby>"
-      },
       {
         "korean": "교탁 위에 꽃병을 놓다",
         "original": "<ruby><rb>教卓</rb><rt>きょうたく</rt></ruby>の<ruby><rb>上</rb><rt>うえ</rt></ruby>に<ruby><rb>花瓶</rb><rt>かびん</rt></ruby>を<ruby><rb>置</rb><rt>お</rt></ruby>く"
@@ -5036,10 +4756,6 @@
         "original": "<ruby><rb>漢字</rb><rt>かんじ</rt></ruby>を<ruby><rb>猛</rb><rt>もう</rt></ruby><ruby><rb>勉強</rb><rt>べんきょう</rt></ruby>する"
       },
       {
-        "korean": "한자 공부를 열심히 하다",
-        "original": "<ruby><rb>漢字</rb><rt>かんじ</rt></ruby>を<ruby><rb>猛</rb><rt>もう</rt></ruby><ruby><rb>勉強</rb><rt>べんきょう</rt></ruby>する"
-      },
-      {
         "korean": "3학년 때 처음 나오는 한자",
         "original": "<ruby><rb>三年生</rb><rt>さんねんせい</rt></ruby>で<ruby><rb>初出</rb><rt>しょしゅつ</rt></ruby>する<ruby><rb>漢字</rb><rt>かんじ</rt></ruby>"
       },
@@ -5057,16 +4773,8 @@
     "level": "N5",
     "sentences": [
       {
-        "korean": "외국인",
-        "original": "<ruby><rb>外国</rb><rt>がいこく</rt></ruby><ruby><rb>人</rb><rt>じん</rt></ruby>"
-      },
-      {
         "korean": "외국인을 까닭 없이 싫어하다.",
         "original": "<ruby><rb>外国人</rb><rt>がいこくじん</rt></ruby>を<ruby><rb>毛嫌</rb><rt>けぎら</rt></ruby>いする"
-      },
-      {
-        "korean": "외국인을 까닭 없이 싫어하다",
-        "original": "<ruby><rb>外国</rb><rt>がいこく</rt></ruby><ruby><rb>人</rb><rt>じん</rt></ruby>を<ruby><rb>毛嫌</rb><rt>けぎら</rt></ruby>いする."
       },
       {
         "korean": "(외국인의) 불법 체류 노동자",
@@ -5120,14 +4828,6 @@
       },
       {
         "korean": "게으름 피우고 학교에 가지 않다",
-        "original": "<ruby><rb>学校</rb><rt>がっこう</rt></ruby>をサボる"
-      },
-      {
-        "korean": "학교에 안 가고 땡땡이를 부리다",
-        "original": "<ruby><rb>学校</rb><rt>がっこう</rt></ruby>をサボる."
-      },
-      {
-        "korean": "게으름 피우고 학교에 가지 않는다",
         "original": "<ruby><rb>学校</rb><rt>がっこう</rt></ruby>をサボる"
       },
       {
@@ -5338,10 +5038,6 @@
       {
         "korean": "그는 뻔질나게 다방에 드나들고 있다.",
         "original": "<ruby><rb>彼</rb><rt>かれ</rt></ruby>は<ruby><rb>繁繁</rb><rt>しげしげ</rt></ruby>と<ruby><rb>喫茶店</rb><rt>きっさてん</rt></ruby>に<ruby><rb>通</rb><rt>かよ</rt></ruby>っている"
-      },
-      {
-        "korean": "그는 뻔질나게 다방에 드나들고 있다",
-        "original": "<ruby><rb>彼</rb><rt>かれ</rt></ruby>は<ruby><rb>繁繁</rb><rt>しげしげ</rt></ruby>と<ruby><rb>喫茶店</rb><rt>きっさてん</rt></ruby>に<ruby><rb>通</rb><rt>かよ</rt></ruby>っている."
       }
     ],
     "original": "喫茶店"
@@ -5382,10 +5078,6 @@
     "level": "N5",
     "sentences": [
       {
-        "korean": "표.",
-        "original": "<ruby><rb>切符</rb><rt>きっぷ</rt></ruby>"
-      },
-      {
         "korean": "표를 펀치로 찍어 검표하다",
         "original": "<ruby><rb>切符</rb><rt>きっぷ</rt></ruby>を<ruby><rb>切</rb><rt>き</rt></ruby>る"
       },
@@ -5396,10 +5088,6 @@
       {
         "korean": "가외 표가 한 장 있다",
         "original": "<ruby><rb>余分</rb><rt>よぶん</rt></ruby>の<ruby><rb>切符</rb><rt>きっぷ</rt></ruby>が<ruby><rb>一枚</rb><rt>いちまい</rt></ruby>ある"
-      },
-      {
-        "korean": "가외 표가 한 장 있다",
-        "original": "<ruby><rb>余分</rb><rt>よぶん</rt></ruby>の<ruby><rb>切符</rb><rt>きっぷ</rt></ruby>が<ruby><rb>一枚</rb><rt>いちまい</rt></ruby>ある."
       }
     ],
     "original": "切符"
@@ -5410,14 +5098,6 @@
     "pronunciation": "きのう",
     "level": "N5",
     "sentences": [
-      {
-        "korean": "어제",
-        "original": "<ruby><rb>昨日</rb><rt>さくじつ·きのう</rt></ruby>"
-      },
-      {
-        "korean": "어제의 적은 오늘의 친구",
-        "original": "<ruby><rb>昨日</rb><rt>きのう</rt></ruby>の<ruby><rb>敵</rb><rt>てき</rt></ruby>は<ruby><rb>今日</rb><rt>きょう</rt></ruby>の<ruby><rb>友</rb><rt>とも</rt></ruby>"
-      },
       {
         "korean": "어제의 적은 오늘의 친구",
         "original": "<ruby><rb>昨日</rb><rt>きのう</rt></ruby>の<ruby><rb>敵</rb><rt>てき</rt></ruby>は<ruby><rb>今日</rb><rt>きょう</rt></ruby>の<ruby><rb>友</rb><rt>とも</rt></ruby>"
@@ -5446,10 +5126,6 @@
       {
         "korean": "아홉 살이 되는 아이",
         "original": "<ruby><rb>九</rb><rt>ここの</rt></ruby>つになる<ruby><rb>子</rb><rt>こ</rt></ruby>"
-      },
-      {
-        "korean": "아홉 살이 되는 아이",
-        "original": "<ruby><rb>九</rb><rt>ここの</rt></ruby>つになる<ruby><rb>子</rb><rt>こ</rt></ruby>."
       },
       {
         "korean": "뒷골목의 게딱지만 한 연립 주택.",
@@ -5491,10 +5167,6 @@
       {
         "korean": "경기는 9회 말에 역전되었다",
         "original": "<ruby><rb>試合</rb><rt>しあい</rt></ruby>は<ruby><rb>九回</rb><rt>きゅうかい</rt></ruby>の<ruby><rb>裏</rb><rt>うら</rt></ruby>にどんでん<ruby><rb>返</rb><rt>がえ</rt></ruby>しになった."
-      },
-      {
-        "korean": "경기는 9회 말에 완전히 역전되었다",
-        "original": "<ruby><rb>試合</rb><rt>しあい</rt></ruby>は<ruby><rb>九回</rb><rt>きゅうかい</rt></ruby>の<ruby><rb>裏</rb><rt>うら</rt></ruby>にどんでん<ruby><rb>返</rb><rt>がえ</rt></ruby>しになった"
       }
     ],
     "original": "九回"
@@ -5631,10 +5303,6 @@
         "original": "<ruby><rb>九分</rb><rt>くぶ</rt></ruby><ruby><rb>通</rb><rt>どお</rt></ruby>り<ruby><rb>完成</rb><rt>かんせい</rt></ruby>した"
       },
       {
-        "korean": "9할 정도 완성했다",
-        "original": "<ruby><rb>九分通</rb><rt>くぶどお</rt></ruby>り<ruby><rb>完成</rb><rt>かんせい</rt></ruby>した"
-      },
-      {
         "korean": "성공은 거의 틀림없다",
         "original": "<ruby><rb>成功</rb><rt>せいこう</rt></ruby>は<ruby><rb>九分</rb><rt>くぶ</rt></ruby>どおり<ruby><rb>間違</rb><rt>まちが</rt></ruby>いない."
       }
@@ -5675,10 +5343,6 @@
     "level": "N5",
     "sentences": [
       {
-        "korean": "금일",
-        "original": "<ruby><rb>今日</rb><rt>きょう</rt></ruby>"
-      },
-      {
         "korean": "이 좋은 날(경사스러운 날)",
         "original": "<ruby><rb>今日</rb><rt>きょう</rt></ruby>の<ruby><rb>良</rb><rt>よ</rt></ruby>き<ruby><rb>日</rb><rt>ひ</rt></ruby>"
       },
@@ -5716,10 +5380,6 @@
         "original": "<ruby><rb>教室</rb><rt>きょうしつ</rt></ruby>に<ruby><rb>入</rb><rt>はい</rt></ruby>ったら<ruby><rb>脱帽</rb><rt>だつぼう</rt></ruby>せよ"
       },
       {
-        "korean": "교실에 들어서면 모자를 벗어라",
-        "original": "<ruby><rb>教室</rb><rt>きょうしつ</rt></ruby>に<ruby><rb>入</rb><rt>はい</rt></ruby>ったら<ruby><rb>脱帽</rb><rt>だつぼう</rt></ruby>せよ"
-      },
-      {
         "korean": "교실 안을 죽 훑어보다",
         "original": "<ruby><rb>教室</rb><rt>きょうしつ</rt></ruby><ruby><rb>内</rb><rt>ない</rt></ruby>をぐるっと<ruby><rb>見回</rb><rt>みまわ</rt></ruby>す"
       }
@@ -5732,14 +5392,6 @@
     "pronunciation": "きょうだい",
     "level": "N5",
     "sentences": [
-      {
-        "korean": "형제.",
-        "original": "<ruby><rb>兄</rb><rt>あに</rt></ruby><ruby><rb>弟</rb><rt>おとと</rt></ruby>"
-      },
-      {
-        "korean": "형제",
-        "original": "<ruby><rb>兄弟</rb><rt>けいてい·きょうだい</rt></ruby>"
-      },
       {
         "korean": "한 살 터울인 3형제",
         "original": "<ruby><rb>年子</rb><rt>としご</rt></ruby>の3<ruby><rb>人</rb><rt>さんにん</rt></ruby><ruby><rb>兄弟</rb><rt>きょうだい</rt></ruby>"
@@ -5762,16 +5414,8 @@
     "level": "N5",
     "sentences": [
       {
-        "korean": "거년",
-        "original": "<ruby><rb>去年</rb><rt>きょねん</rt></ruby>"
-      },
-      {
         "korean": "작년 가을 무렵에 이사했다",
         "original": "<ruby><rb>去年</rb><rt>きょねん</rt></ruby>の<ruby><rb>秋頃</rb><rt>あきごろ</rt></ruby>に<ruby><rb>引</rb><rt>ひ</rt></ruby>っ<ruby><rb>越</rb><rt>こ</rt></ruby>した"
-      },
-      {
-        "korean": "작년부터 미루어 온 일",
-        "original": "<ruby><rb>去年</rb><rt>きょねん</rt></ruby>から<ruby><rb>持</rb><rt>も</rt></ruby>ち<ruby><rb>越</rb><rt>こ</rt></ruby>した<ruby><rb>仕事</rb><rt>しごと</rt></ruby>"
       },
       {
         "korean": "작년부터 미루어 온 일",
@@ -5808,10 +5452,6 @@
       },
       {
         "korean": "남녀 구별 없이 채용하다",
-        "original": "<ruby><rb>男女</rb><rt>だんじょ</rt></ruby>の<ruby><rb>嫌</rb><rt>きら</rt></ruby>いなく<ruby><rb>採用</rb><rt>さいよう</rt></ruby>する"
-      },
-      {
-        "korean": "남녀 차별 없이 채용하다",
         "original": "<ruby><rb>男女</rb><rt>だんじょ</rt></ruby>の<ruby><rb>嫌</rb><rt>きら</rt></ruby>いなく<ruby><rb>採用</rb><rt>さいよう</rt></ruby>する"
       }
     ],
@@ -5853,10 +5493,6 @@
     "level": "N5",
     "sentences": [
       {
-        "korean": "금요일.",
-        "original": "<ruby><rb>金曜</rb><rt>きんよう</rt></ruby><ruby><rb>日</rb><rt>び</rt></ruby>"
-      },
-      {
         "korean": "그럼, 금요일에 만나요. (기본표현>날짜>요일)",
         "original": "では、<ruby><rb>金曜日</rb><rt>きんようび</rt></ruby>に<ruby><rb>会</rb><rt>あ</rt></ruby>いましょう。"
       },
@@ -5882,18 +5518,6 @@
     "level": "N5",
     "sentences": [
       {
-        "korean": "쇠고기",
-        "original": "<ruby><rb>牛肉</rb><rt>ぎゅうにく</rt></ruby>"
-      },
-      {
-        "korean": "소고기",
-        "original": "<ruby><rb>牛肉</rb><rt>ぎゅうにく</rt></ruby>"
-      },
-      {
-        "korean": "쇠고기",
-        "original": "<ruby><rb>牛肉</rb><rt>ぎゅうにく</rt></ruby>"
-      },
-      {
         "korean": "베어 낸 쇠고기 토막.",
         "original": "<ruby><rb>牛肉</rb><rt>ぎゅうにく</rt></ruby>の<ruby><rb>切出</rb><rt>きりだ</rt></ruby>し"
       },
@@ -5910,10 +5534,6 @@
     "pronunciation": "ぎゅうにゅう",
     "level": "N5",
     "sentences": [
-      {
-        "korean": "우유",
-        "original": "<ruby><rb>牛乳</rb><rt>ぎゅうにゅう</rt></ruby>"
-      },
       {
         "korean": "우유의 겉더껑이를 걷어 내다",
         "original": "<ruby><rb>牛乳</rb><rt>ぎゅうにゅう</rt></ruby>の<ruby><rb>薄膜</rb><rt>うすまく</rt></ruby>を<ruby><rb>剥</rb><rt>は</rt></ruby>ぐ."
@@ -5939,10 +5559,6 @@
     "pronunciation": "ぎんこう",
     "level": "N5",
     "sentences": [
-      {
-        "korean": "은행.",
-        "original": "<ruby><rb>銀行</rb><rt>ぎんこう</rt></ruby>"
-      },
       {
         "korean": "(미국의) 연방 준비 은행.",
         "original": "<ruby><rb>連邦</rb><rt>れんぽう</rt></ruby><ruby><rb>準備銀行</rb><rt>じゅんびぎんこう</rt></ruby>"
@@ -5983,10 +5599,6 @@
       {
         "korean": "남극 상공에 있는 오존 홀은 8월 하순에서 9월 상순경에 발생하여 이제까지는 늦어도 12월 상순에는 소멸하였었다.",
         "original": "<ruby><rb>南極</rb><rt>なんきょく</rt></ruby>の<ruby><rb>上空</rb><rt>じょうくう</rt></ruby>にあるオゾン・ホールは，<ruby><rb>八</rb><rt>はち</rt></ruby><ruby><rb>月</rb><rt>がつ</rt></ruby><ruby><rb>下旬</rb><rt>げじゅん</rt></ruby>から<ruby><rb>九</rb><rt>く</rt></ruby><ruby><rb>月</rb><rt>がつ</rt></ruby><ruby><rb>上旬</rb><rt>じょうじゅん</rt></ruby>ごろに<ruby><rb>発生</rb><rt>はっせい</rt></ruby>し，これまでは<ruby><rb>遅</rb><rt>おそ</rt></ruby>くとも<ruby><rb>十</rb><rt>じゅう</rt></ruby><ruby><rb>二</rb><rt>に</rt></ruby><ruby><rb>月</rb><rt>がつ</rt></ruby><ruby><rb>上旬</rb><rt>じょうじゅん</rt></ruby>には<ruby><rb>消滅</rb><rt>しょうめつ</rt></ruby>していた"
-      },
-      {
-        "korean": "서머타임은 5월부터 9월까지 전국 일제히 시곗바늘을 한 시간 앞당겨 일조 시간대를 유효하게 쓰려는 제도이다.",
-        "original": "サマー・タイムは，<ruby><rb>五</rb><rt>ご</rt></ruby><ruby><rb>月</rb><rt>がつ</rt></ruby>から<ruby><rb>九</rb><rt>く</rt></ruby><ruby><rb>月</rb><rt>がつ</rt></ruby>まで，<ruby><rb>全国</rb><rt>ぜんこく</rt></ruby><ruby><rb>一斉</rb><rt>いっせい</rt></ruby>に<ruby><rb>時計</rb><rt>とけい</rt></ruby>の<ruby><rb>針</rb><rt>はり</rt></ruby>を<ruby><rb>一</rb><rt>いち</rt></ruby><ruby><rb>時間</rb><rt>じかん</rt></ruby><ruby><rb>進</rb><rt>すす</rt></ruby>め，<ruby><rb>日照</rb><rt>にっしょう</rt></ruby><ruby><rb>時間</rb><rt>じかん</rt></ruby><ruby><rb>帯</rb><rt>たい</rt></ruby>を<ruby><rb>有効</rb><rt>ゆうこう</rt></ruby>に<ruby><rb>使</rb><rt>つか</rt></ruby>おうという<ruby><rb>制度</rb><rt>せいど</rt></ruby>だ"
       }
     ],
     "original": "九月"
@@ -6086,18 +5698,6 @@
     "sentences": [
       {
         "korean": "입에서 입으로 전래된 전설",
-        "original": "<ruby><rb>口</rb><rt>くち</rt></ruby>から<ruby><rb>口</rb><rt>くち</rt></ruby>へと<ruby><rb>伝</rb><rt>つた</rt></ruby>わった<ruby><rb>伝説</rb><rt>でんせつ</rt></ruby>"
-      },
-      {
-        "korean": "입에서 입으로 전해 내려오는 전설",
-        "original": "<ruby><rb>口</rb><rt>くち</rt></ruby>から<ruby><rb>口</rb><rt>くち</rt></ruby>へと<ruby><rb>伝</rb><rt>つた</rt></ruby>わった<ruby><rb>伝説</rb><rt>でんせつ</rt></ruby>"
-      },
-      {
-        "korean": "입에서 입으로 전해 내려오는 전설",
-        "original": "<ruby><rb>口</rb><rt>くち</rt></ruby>から<ruby><rb>口</rb><rt>くち</rt></ruby>へと<ruby><rb>伝</rb><rt>つた</rt></ruby>わった<ruby><rb>伝説</rb><rt>でんせつ</rt></ruby>."
-      },
-      {
-        "korean": "입에서 입으로 전래된 전설; 구전된 전설",
         "original": "<ruby><rb>口</rb><rt>くち</rt></ruby>から<ruby><rb>口</rb><rt>くち</rt></ruby>へと<ruby><rb>伝</rb><rt>つた</rt></ruby>わった<ruby><rb>伝説</rb><rt>でんせつ</rt></ruby>"
       },
       {
@@ -6296,10 +5896,6 @@
       {
         "korean": "가는 해 오는 해",
         "original": "<ruby><rb>行</rb><rt>ゆ</rt></ruby>く<ruby><rb>年</rb><rt>とし</rt></ruby><ruby><rb>来</rb><rt>く</rt></ruby>る<ruby><rb>年</rb><rt>とし</rt></ruby>"
-      },
-      {
-        "korean": "가는 해 오는 해",
-        "original": "<ruby><rb>行</rb><rt>ゆ</rt></ruby>く<ruby><rb>年</rb><rt>とし</rt></ruby><ruby><rb>来</rb><rt>く</rt></ruby>る<ruby><rb>年</rb><rt>とし</rt></ruby>"
       }
     ],
     "original": "来る"
@@ -6317,10 +5913,6 @@
       {
         "korean": "트렁크 공간이 넓은 차",
         "original": "<ruby><rb>荷室</rb><rt>にしつ</rt></ruby>の<ruby><rb>広</rb><rt>ひろ</rt></ruby>い<ruby><rb>車</rb><rt>くるま</rt></ruby>"
-      },
-      {
-        "korean": "차를 조금 뒤로 물리다",
-        "original": "<ruby><rb>車</rb><rt>くるま</rt></ruby>を<ruby><rb>少</rb><rt>すこ</rt></ruby>し<ruby><rb>戻</rb><rt>もど</rt></ruby>す"
       },
       {
         "korean": "차를 세 대 굴리다",
@@ -6350,10 +5942,6 @@
       {
         "korean": "범죄 혐의가 있다는 소문이 끊이지 않다",
         "original": "<ruby><rb>黒</rb><rt>くろ</rt></ruby>い<ruby><rb>噂</rb><rt>うわさ</rt></ruby>が<ruby><rb>絶</rb><rt>た</rt></ruby>えない"
-      },
-      {
-        "korean": "볕에 타서 거무스름한 얼굴",
-        "original": "<ruby><rb>日</rb><rt>ひ</rt></ruby>に<ruby><rb>焼</rb><rt>や</rt></ruby>けた<ruby><rb>黒</rb><rt>くろ</rt></ruby>い<ruby><rb>顔</rb><rt>かお</rt></ruby>"
       },
       {
         "korean": "볕에 타서 거무스름한 얼굴",
@@ -6435,10 +6023,6 @@
         "original": "<ruby><rb>今朝</rb><rt>けさ</rt></ruby>は<ruby><rb>早起</rb><rt>はやお</rt></ruby>きした"
       },
       {
-        "korean": "오늘 아침은 일찍 일어났다",
-        "original": "<ruby><rb>今朝</rb><rt>けさ</rt></ruby>は<ruby><rb>早起</rb><rt>はやお</rt></ruby>きした"
-      },
-      {
         "korean": "오늘 아침부터 열이 있다",
         "original": "<ruby><rb>今朝</rb><rt>けさ</rt></ruby>から<ruby><rb>熱</rb><rt>ねつ</rt></ruby>がある"
       },
@@ -6464,10 +6048,6 @@
         "original": "<ruby><rb>水</rb><rt>みず</rt></ruby>をかけて<ruby><rb>火</rb><rt>ひ</rt></ruby>を<ruby><rb>消</rb><rt>け</rt></ruby>す"
       },
       {
-        "korean": "물을 뿌려 불을 끄다",
-        "original": "<ruby><rb>水</rb><rt>みず</rt></ruby>をかけて<ruby><rb>火</rb><rt>ひ</rt></ruby>を<ruby><rb>消</rb><rt>け</rt></ruby>す"
-      },
-      {
         "korean": "잘못된 곳에 꺾자 놓아 지우다",
         "original": "<ruby><rb>誤</rb><rt>あやま</rt></ruby>りに<ruby><rb>棒線</rb><rt>ぼうせん</rt></ruby>を<ruby><rb>引</rb><rt>ひ</rt></ruby>いて<ruby><rb>消</rb><rt>け</rt></ruby>す."
       },
@@ -6484,10 +6064,6 @@
     "pronunciation": "けっこん",
     "level": "N5",
     "sentences": [
-      {
-        "korean": "결혼",
-        "original": "<ruby><rb>結婚</rb><rt>けっこん</rt></ruby>"
-      },
       {
         "korean": "결혼 축하 선물을 보내다",
         "original": "<ruby><rb>結婚</rb><rt>けっこん</rt></ruby><ruby><rb>祝</rb><rt>いわ</rt></ruby>いの<ruby><rb>贈</rb><rt>おく</rt></ruby>り<ruby><rb>物</rb><rt>もの</rt></ruby>を<ruby><rb>送</rb><rt>おく</rt></ruby>る; <ruby><rb>結婚</rb><rt>けっこん</rt></ruby>のお<ruby><rb>祝</rb><rt>いわ</rt></ruby>いを<ruby><rb>送</rb><rt>おく</rt></ruby>る"
@@ -6514,10 +6090,6 @@
     "level": "N5",
     "sentences": [
       {
-        "korean": "월요일",
-        "original": "<ruby><rb>月曜</rb><rt>げつよう</rt></ruby><ruby><rb>日</rb><rt>び</rt></ruby>"
-      },
-      {
         "korean": "다음 주 월요일에 출항한다",
         "original": "<ruby><rb>来週</rb><rt>らいしゅう</rt></ruby>の<ruby><rb>月曜</rb><rt>げつよう</rt></ruby><ruby><rb>日</rb><rt>び</rt></ruby>に<ruby><rb>船出</rb><rt>ふなで</rt></ruby>する"
       },
@@ -6542,10 +6114,6 @@
     "pronunciation": "げんき",
     "level": "N5",
     "sentences": [
-      {
-        "korean": "원기.",
-        "original": "<ruby><rb>元気</rb><rt>げんき</rt></ruby>"
-      },
       {
         "korean": "<ruby><rb>中村</rb><rt>なかむら</rt></ruby> 군, 잘 지내?",
         "original": "<ruby><rb>中村</rb><rt>なかむら</rt></ruby><ruby><rb>君</rb><rt>くん</rt></ruby>、<ruby><rb>元気</rb><rt>げんき</rt></ruby>か"
@@ -6601,14 +6169,6 @@
     "level": "N5",
     "sentences": [
       {
-        "korean": "홍차.",
-        "original": "<ruby><rb>紅茶</rb><rt>こうちゃ</rt></ruby>"
-      },
-      {
-        "korean": "홍차",
-        "original": "<ruby><rb>紅茶</rb><rt>こうちゃ</rt></ruby>"
-      },
-      {
         "korean": "홍차에 꿀을 넣어 마시다",
         "original": "<ruby><rb>紅茶</rb><rt>こうちゃ</rt></ruby>に<ruby><rb>蜂蜜</rb><rt>はちみつ</rt></ruby>を<ruby><rb>入</rb><rt>い</rt></ruby>れて<ruby><rb>飲</rb><rt>の</rt></ruby>む"
       },
@@ -6629,10 +6189,6 @@
     "pronunciation": "こうばん",
     "level": "N5",
     "sentences": [
-      {
-        "korean": "경찰관 파출소",
-        "original": "<ruby><rb>交番</rb><rt>こうばん</rt></ruby>"
-      },
       {
         "korean": "도둑을 파출소까지 끌고 가다[연행하다]",
         "original": "<ruby><rb>泥棒</rb><rt>どろぼう</rt></ruby>を<ruby><rb>交番</rb><rt>こうばん</rt></ruby>まで<ruby><rb>引</rb><rt>ひ</rt></ruby>く"
@@ -6717,10 +6273,6 @@
     "level": "N5",
     "sentences": [
       {
-        "korean": "9일",
-        "original": "<ruby><rb>九日</rb><rt>ここのか</rt></ruby>"
-      },
-      {
         "korean": "배로 아흐레 걸린다",
         "original": "<ruby><rb>船</rb><rt>ふね</rt></ruby>で<ruby><rb>九日</rb><rt>ここのか</rt></ruby>かかる."
       },
@@ -6745,7 +6297,6 @@
     "pronunciation": "こた-える",
     "level": "N5",
     "sentences": [
-      { "korean": "대답이 떨어지다.", "original": "<strong>答える</strong>。" },
       {
         "korean": "부르면 대답할 정도의 가까운 거리; 지호지간",
         "original": "<ruby><rb>呼</rb><rt>よ</rt></ruby>べば<ruby><rb>答</rb><rt>こた</rt></ruby>える<ruby><rb>距離</rb><rt>きょり</rt></ruby>"
@@ -6829,14 +6380,6 @@
     "pronunciation": "ことし",
     "level": "N5",
     "sentences": [
-      {
-        "korean": "금년.",
-        "original": "<ruby><rb>今年</rb><rt>こんねん</rt></ruby>"
-      },
-      {
-        "korean": "금년.",
-        "original": "<ruby><rb>今年</rb><rt>ことし·こんねん</rt></ruby>"
-      },
       {
         "korean": "올해는 비가 많이 내린다",
         "original": "<ruby><rb>今年</rb><rt>ことし</rt></ruby>は<ruby><rb>雨</rb><rt>あめ</rt></ruby>が<ruby><rb>多</rb><rt>おお</rt></ruby>い"
@@ -6979,14 +6522,6 @@
     "level": "N5",
     "sentences": [
       {
-        "korean": "이번 달",
-        "original": "<ruby><rb>今月</rb><rt>こんげつ</rt></ruby>"
-      },
-      {
-        "korean": "이번 달",
-        "original": "<ruby><rb>今月</rb><rt>こんげつ</rt></ruby>"
-      },
-      {
         "korean": "이달엔 100만 엔 밑졌다",
         "original": "<ruby><rb>今月</rb><rt>こんげつ</rt></ruby>は<ruby><rb>百万</rb><rt>ひゃくまん</rt></ruby><ruby><rb>円</rb><rt>えん</rt></ruby><ruby><rb>凹</rb><rt>へこ</rt></ruby>んだ"
       },
@@ -7007,10 +6542,6 @@
     "pronunciation": "こんしゅう",
     "level": "N5",
     "sentences": [
-      {
-        "korean": "이번 주",
-        "original": "<ruby><rb>今週</rb><rt>こんしゅう</rt></ruby>"
-      },
       {
         "korean": "이번 주의 신마전 결과",
         "original": "<ruby><rb>今週</rb><rt>こんしゅう</rt></ruby>の<ruby><rb>新馬</rb><rt>しんば</rt></ruby><ruby><rb>戦</rb><rt>せん</rt></ruby><ruby><rb>結果</rb><rt>けっか</rt></ruby>"
@@ -7095,10 +6626,6 @@
     "level": "N5",
     "sentences": [
       {
-        "korean": "오늘 밤[저녁]",
-        "original": "<ruby><rb>今晩</rb><rt>こんばん</rt></ruby>"
-      },
-      {
         "korean": "오늘 밤 TV 프로그램",
         "original": "<ruby><rb>今晩</rb><rt>こんばん</rt></ruby>のテレビ<ruby><rb>番組</rb><rt>ばんぐみ</rt></ruby>"
       },
@@ -7123,10 +6650,6 @@
     "pronunciation": "こんばんは",
     "level": "N5",
     "sentences": [
-      {
-        "korean": "안녕하십니까; 안녕하세요(밤 인사)",
-        "original": "<ruby><rb>今晩</rb><rt>こんばん</rt></ruby>は"
-      },
       {
         "korean": "오늘 밤에는 댁에 계십니까?",
         "original": "<ruby><rb>今晩</rb><rt>こんばん</rt></ruby>はお<ruby><rb>宅</rb><rt>たく</rt></ruby>においでになりますか"
@@ -7210,10 +6733,6 @@
     "pronunciation": "ごかい",
     "level": "N5",
     "sentences": [
-      {
-        "korean": "5층",
-        "original": "<ruby><rb>五</rb><rt>ご</rt></ruby><ruby><rb>階</rb><rt>かい</rt></ruby>"
-      },
       {
         "korean": "2층에서 5층이 계단통으로 되어 있는 중앙 콩코스는 (도쿄)도내의 일류 호텔을 의식한 설계로 되어 있다.",
         "original": "<ruby><rb>二</rb><rt>に</rt></ruby><ruby><rb>階</rb><rt>かい</rt></ruby>から<ruby><rb>五</rb><rt>ご</rt></ruby><ruby><rb>階</rb><rt>かい</rt></ruby>が<ruby><rb>吹き抜</rb><rt>ふきぬ</rt></ruby>けになっている<ruby><rb>中央</rb><rt>ちゅうおう</rt></ruby>コンコースは，<ruby><rb>都内</rb><rt>とない</rt></ruby>の<ruby><rb>一流</rb><rt>いちりゅう</rt></ruby>ホテルを<ruby><rb>意識</rb><rt>いしき</rt></ruby>した<ruby><rb>設計</rb><rt>せっけい</rt></ruby>になっている"
@@ -7385,10 +6904,6 @@
     "level": "N5",
     "sentences": [
       {
-        "korean": "오전.",
-        "original": "<ruby><rb>午前</rb><rt>ごぜん</rt></ruby>"
-      },
-      {
         "korean": "오전 아홉 시에 문을 연다",
         "original": "<ruby><rb>午前</rb><rt>ごぜん</rt></ruby><ruby><rb>9時</rb><rt>くじ</rt></ruby>に<ruby><rb>開門</rb><rt>かいもん</rt></ruby>する"
       },
@@ -7413,8 +6928,6 @@
     "pronunciation": "ごちそうさまでした",
     "level": "N5",
     "sentences": [
-      { "korean": "잘 먹었습니다", "original": "ごちそうさまでした" },
-      { "korean": "잘 먹었습니다.", "original": "ごちそうさまでした。" },
       {
         "korean": "일전에는 대접 잘 받았습니다",
         "original": "<ruby><rb>先日</rb><rt>せんじつ</rt></ruby>はご<ruby><rb>馳走</rb><rt>ちそう</rt></ruby><ruby><rb>様</rb><rt>さま</rt></ruby>でした"
@@ -7436,10 +6949,6 @@
     "pronunciation": "ごにん",
     "level": "N5",
     "sentences": [
-      {
-        "korean": "다섯 사람",
-        "original": "<ruby><rb>五人</rb><rt>ごにん</rt></ruby>"
-      },
       {
         "korean": "다섯 사람 아니 여섯 사람이었다",
         "original": "<ruby><rb>五人</rb><rt>ごにん</rt></ruby>,いや<ruby><rb>六人</rb><rt>ろくにん</rt></ruby>だった"
@@ -7466,10 +6975,6 @@
     "level": "N5",
     "sentences": [
       {
-        "korean": "오 년",
-        "original": "<ruby><rb>五</rb><rt>ご</rt></ruby><ruby><rb>年</rb><rt>ごねん</rt></ruby>"
-      },
-      {
         "korean": "금후 5년 내지 10년",
         "original": "<ruby><rb>今後</rb><rt>こんご</rt></ruby><ruby><rb>五年</rb><rt>ごねん</rt></ruby>ないし<ruby><rb>十年</rb><rt>じゅうねん</rt></ruby>"
       },
@@ -7495,10 +7000,6 @@
     "level": "N5",
     "sentences": [
       {
-        "korean": "오 배",
-        "original": "<ruby><rb>五杯</rb><rt>ごはい</rt></ruby>."
-      },
-      {
         "korean": "다섯 척의 수송선으로 선단을 편성하다",
         "original": "<ruby><rb>五杯</rb><rt>ごはい</rt></ruby>の<ruby><rb>輸送</rb><rt>ゆそう</rt></ruby><ruby><rb>船</rb><rt>せん</rt></ruby>で<ruby><rb>船団</rb><rt>せんだん</rt></ruby>を<ruby><rb>編成</rb><rt>へんせい</rt></ruby>する"
       },
@@ -7519,10 +7020,6 @@
     "pronunciation": "ごはん",
     "level": "N5",
     "sentences": [
-      {
-        "korean": "진지",
-        "original": "<ruby><rb>御飯</rb><rt>ごはん</rt></ruby>"
-      },
       {
         "korean": "지저분하게 먹다 남긴 밥.",
         "original": "<ruby><rb>食</rb><rt>た</rt></ruby>べ<ruby><rb>汚</rb><rt>よご</rt></ruby>しの<ruby><rb>御飯</rb><rt>ごはん</rt></ruby>"
@@ -7548,10 +7045,6 @@
     "pronunciation": "ごばい",
     "level": "N5",
     "sentences": [
-      {
-        "korean": "다섯 배",
-        "original": "<ruby><rb>五倍</rb><rt>ごばい</rt></ruby>"
-      },
       {
         "korean": "실물 치수는 이것의 1.5배.",
         "original": "<ruby><rb>原寸</rb><rt>げんすん</rt></ruby>はこれの<ruby><rb>一·五倍</rb><rt>いってんごばい</rt></ruby>"
@@ -7752,10 +7245,6 @@
     "level": "N5",
     "sentences": [
       {
-        "korean": "지갑",
-        "original": "<ruby><rb>財布</rb><rt>さいふ</rt></ruby>"
-      },
-      {
         "korean": "지갑에 있는 돈을 톡톡 다 털다",
         "original": "<ruby><rb>財布</rb><rt>さいふ</rt></ruby>の<ruby><rb>底</rb><rt>そこ</rt></ruby>を<ruby><rb>叩</rb><rt>たた</rt></ruby>く"
       },
@@ -7871,10 +7360,6 @@
     "level": "N5",
     "sentences": [
       {
-        "korean": "작문",
-        "original": "<ruby><rb>作文</rb><rt>さくぶん</rt></ruby>"
-      },
-      {
         "korean": "‘봄’이라는 제목으로 글짓기를 하다",
         "original": "‘<ruby><rb>春</rb><rt>はる</rt></ruby>’という<ruby><rb>題目</rb><rt>だいもく</rt></ruby>で<ruby><rb>作文</rb><rt>さくぶん</rt></ruby>をする"
       },
@@ -7905,10 +7390,6 @@
       },
       {
         "korean": "몸이 움츠러들 정도로 춥다",
-        "original": "<ruby><rb>身</rb><rt>み</rt></ruby>が<ruby><rb>縮</rb><rt>ちぢ</rt></ruby>まるほど<ruby><rb>寒</rb><rt>さむ</rt></ruby>い"
-      },
-      {
-        "korean": "몸이 오그라들 정도로 춥다",
         "original": "<ruby><rb>身</rb><rt>み</rt></ruby>が<ruby><rb>縮</rb><rt>ちぢ</rt></ruby>まるほど<ruby><rb>寒</rb><rt>さむ</rt></ruby>い"
       },
       {
@@ -8029,10 +7510,6 @@
     "level": "N5",
     "sentences": [
       {
-        "korean": "삼 층",
-        "original": "<ruby><rb>三</rb><rt>さん</rt></ruby><ruby><rb>階</rb><rt>がい</rt></ruby>"
-      },
-      {
         "korean": "짐을 삼 층으로 끌어올리다",
         "original": "<ruby><rb>荷物</rb><rt>にもつ</rt></ruby>を<ruby><rb>三階</rb><rt>さんがい</rt></ruby>に<ruby><rb>引</rb><rt>ひ</rt></ruby>き<ruby><rb>上</rb><rt>あ</rt></ruby>げる"
       },
@@ -8058,14 +7535,6 @@
     "level": "N5",
     "sentences": [
       {
-        "korean": "석 달",
-        "original": "<ruby><rb>三</rb><rt>み</rt></ruby><ruby><rb>月</rb><rt>つき</rt></ruby>"
-      },
-      {
-        "korean": "석 달",
-        "original": "<ruby><rb>三</rb><rt>さん</rt></ruby><ruby><rb>月</rb><rt>がつ</rt></ruby>"
-      },
-      {
         "korean": "삼사 월 두 달에 걸쳐 있다.",
         "original": "<ruby><rb>三月</rb><rt>さんがつ</rt></ruby><ruby><rb>四月</rb><rt>しがつ</rt></ruby><ruby><rb>両月</rb><rt>りょうげつ</rt></ruby>にわたっている"
       },
@@ -8086,14 +7555,6 @@
     "pronunciation": "さんこ",
     "level": "N5",
     "sentences": [
-      {
-        "korean": "세 개",
-        "original": "<ruby><rb>三個</rb><rt>さんこ</rt></ruby>"
-      },
-      {
-        "korean": "세 개",
-        "original": "<ruby><rb>三</rb><rt>さん</rt></ruby><ruby><rb>個</rb><rt>こ</rt></ruby>"
-      },
       {
         "korean": "한 사람당 세 개를 분배하다",
         "original": "ひとりあて<ruby><rb>三個</rb><rt>さんこ</rt></ruby>を<ruby><rb>割当</rb><rt>わりあ</rt></ruby>てる"
@@ -8134,10 +7595,6 @@
       {
         "korean": "연극은 오후 3시에 개연한다.",
         "original": "<ruby><rb>演劇</rb><rt>えんげき</rt></ruby>は<ruby><rb>午後</rb><rt>ごご</rt></ruby><ruby><rb>三時</rb><rt>さんじ</rt></ruby>に<ruby><rb>開演</rb><rt>かいえん</rt></ruby>する"
-      },
-      {
-        "korean": "연극은 오후 3시에 개연한다",
-        "original": "<ruby><rb>演劇</rb><rt>えんげき</rt></ruby>は<ruby><rb>午後</rb><rt>ごご</rt></ruby><ruby><rb>三時</rb><rt>さんじ</rt></ruby>に<ruby><rb>開演</rb><rt>かいえん</rt></ruby>する."
       }
     ],
     "original": "三時"
@@ -8206,14 +7663,6 @@
     "pronunciation": "さんにん",
     "level": "N5",
     "sentences": [
-      {
-        "korean": "삼인.",
-        "original": "<ruby><rb>三人</rb><rt>さんにん</rt></ruby>"
-      },
-      {
-        "korean": "세 사람",
-        "original": "<ruby><rb>三人</rb><rt>さんにん</rt></ruby>"
-      },
       {
         "korean": "세 사람 몫의 요리",
         "original": "<ruby><rb>三人</rb><rt>さんにん</rt></ruby><ruby><rb>前</rb><rt>まえ</rt></ruby>の<ruby><rb>料理</rb><rt>りょうり</rt></ruby>"
@@ -8306,10 +7755,6 @@
         "original": "<ruby><rb>晩酌</rb><rt>ばんしゃく</rt></ruby>は<ruby><rb>三杯</rb><rt>さんばい</rt></ruby>と<ruby><rb>決</rb><rt>き</rt></ruby>めている"
       },
       {
-        "korean": "저녁 반주는 석 잔으로 정해 놓고 있다",
-        "original": "<ruby><rb>晩酌</rb><rt>ばんしゃく</rt></ruby>は<ruby><rb>三杯</rb><rt>さんぱい</rt></ruby>と<ruby><rb>決</rb><rt>き</rt></ruby>めている."
-      },
-      {
         "korean": "술 석 잔에 머리가 삥 돌다",
         "original": "<ruby><rb>三杯</rb><rt>さんばい</rt></ruby>の<ruby><rb>酒</rb><rt>さけ</rt></ruby>で<ruby><rb>頭</rb><rt>あたま</rt></ruby>がくらくらする."
       }
@@ -8333,10 +7778,6 @@
       {
         "korean": "삼 번 타자의 빈자리를 메우다",
         "original": "<ruby><rb>三番</rb><rt>さんばん</rt></ruby><ruby><rb>打者</rb><rt>だしゃ</rt></ruby>の<ruby><rb>穴</rb><rt>あな</rt></ruby>を<ruby><rb>埋</rb><rt>う</rt></ruby>める"
-      },
-      {
-        "korean": "3번 타자의 빈자리를 메우다",
-        "original": "<ruby><rb>三番</rb><rt>さんばん</rt></ruby><ruby><rb>打者</rb><rt>だしゃ</rt></ruby>の<ruby><rb>穴</rb><rt>あな</rt></ruby>を<ruby><rb>埋</rb><rt>う</rt></ruby>める."
       },
       {
         "korean": "번호가 세 개 빠져 있다",
@@ -8382,16 +7823,8 @@
         "original": "<ruby><rb>一</rb><rt>いっ</rt></ruby><ruby><rb>通話</rb><rt>つうわ</rt></ruby><ruby><rb>三分以内</rb><rt>さんぷんいない</rt></ruby>"
       },
       {
-        "korean": "한 통화 3분 이내",
-        "original": "<ruby><rb>一</rb><rt>いっ</rt></ruby><ruby><rb>通話</rb><rt>つうわ</rt></ruby><ruby><rb>三分</rb><rt>さんぷん</rt></ruby><ruby><rb>以内</rb><rt>いない</rt></ruby>"
-      },
-      {
         "korean": "불과 2, 3분 차이로 늦었다",
         "original": "ほんの<ruby><rb>二</rb><rt>に</rt></ruby>,<ruby><rb>三分</rb><rt>さんぷん</rt></ruby><ruby><rb>違</rb><rt>ちが</rt></ruby>いで<ruby><rb>遅</rb><rt>おく</rt></ruby>れた"
-      },
-      {
-        "korean": "불과 이삼 분 차이로 늦었다",
-        "original": "ほんの<ruby><rb>二</rb><rt>に</rt></ruby>、<ruby><rb>三分</rb><rt>さんぷん</rt></ruby><ruby><rb>違</rb><rt>ちが</rt></ruby>いで<ruby><rb>遅</rb><rt>おく</rt></ruby>れた"
       },
       {
         "korean": "시계가 3분쯤 더 간다",
@@ -8436,10 +7869,6 @@
     "level": "N5",
     "sentences": [
       {
-        "korean": "산책.",
-        "original": "<ruby><rb>散歩</rb><rt>さんぽ</rt></ruby>"
-      },
-      {
         "korean": "영화 구경[산책]에 데리고 나가다",
         "original": "<ruby><rb>映画</rb><rt>えいが</rt></ruby>[<ruby><rb>散歩</rb><rt>さんぽ</rt></ruby>]に<ruby><rb>連出</rb><rt>つれだ</rt></ruby>す"
       },
@@ -8476,10 +7905,6 @@
         "original": "<ruby><rb>三枚</rb><rt>さんまい</rt></ruby>におろす"
       },
       {
-        "korean": "생선을 배를 갈라 발리다",
-        "original": "<ruby><rb>三枚</rb><rt>さんまい</rt></ruby>に<ruby><rb>下</rb><rt>お</rt></ruby>ろす"
-      },
-      {
         "korean": "만 원짜리 석 장",
         "original": "<ruby><rb>万</rb><rt>まん</rt></ruby>ウォン<ruby><rb>札</rb><rt>さつ</rt></ruby><ruby><rb>三枚</rb><rt>さんまい</rt></ruby>."
       },
@@ -8496,10 +7921,6 @@
     "pronunciation": "ざっし",
     "level": "N5",
     "sentences": [
-      {
-        "korean": "잡지",
-        "original": "<ruby><rb>雑誌</rb><rt>ざっし</rt></ruby>"
-      },
       {
         "korean": "그달 것이 아닌(그 이전에 발간된) 잡지.",
         "original": "<ruby><rb>月後</rb><rt>つきおく</rt></ruby>れの<ruby><rb>雑誌</rb><rt>ざっし</rt></ruby>"
@@ -8540,10 +7961,6 @@
       {
         "korean": "사통오달로 교통이 편리한 곳",
         "original": "<ruby><rb>四通</rb><rt>しつう</rt></ruby><ruby><rb>八達</rb><rt>はったつ</rt></ruby>の<ruby><rb>地</rb><rt>ち</rt></ruby>."
-      },
-      {
-        "korean": "사통팔달로 교통이 편리한 곳; 강구(康衢).",
-        "original": "<ruby><rb>四通八達</rb><rt>しつうはったつ</rt></ruby>の<ruby><rb>地</rb><rt>ち</rt></ruby>"
       }
     ],
     "original": "四"
@@ -8613,19 +8030,11 @@
     "level": "N5",
     "sentences": [
       {
-        "korean": "일",
-        "original": "<ruby><rb>仕事</rb><rt>しごと</rt></ruby>"
-      },
-      {
         "korean": "손이 많이 가는 일",
         "original": "<ruby><rb>手間</rb><rt>てま</rt></ruby>のかかる<ruby><rb>仕事</rb><rt>しごと</rt></ruby>; <ruby><rb>手</rb><rt>て</rt></ruby>の<ruby><rb>込</rb><rt>こ</rt></ruby>んだ<ruby><rb>仕事</rb><rt>しごと</rt></ruby>"
       },
       {
         "korean": "전문 분야가 아닌 일",
-        "original": "<ruby><rb>畑違</rb><rt>はたけちが</rt></ruby>いの<ruby><rb>仕事</rb><rt>しごと</rt></ruby>"
-      },
-      {
-        "korean": "전문 분야가 다른[아닌] 일.",
         "original": "<ruby><rb>畑違</rb><rt>はたけちが</rt></ruby>いの<ruby><rb>仕事</rb><rt>しごと</rt></ruby>"
       },
       {
@@ -8729,10 +8138,6 @@
     "level": "N5",
     "sentences": [
       {
-        "korean": "7개월",
-        "original": "<ruby><rb>七</rb><rt>なな</rt></ruby><ruby><rb>月</rb><rt>つき</rt></ruby>"
-      },
-      {
         "korean": "일본 아시아 항공은 7월부터 1등석을 폐지한다.",
         "original": "<ruby><rb>日本</rb><rt>にほん</rt></ruby>アジア<ruby><rb>航空</rb><rt>こうくう</rt></ruby>は<ruby><rb>七</rb><rt>しち</rt></ruby><ruby><rb>月</rb><rt>がつ</rt></ruby>からファースト・クラスを<ruby><rb>廃止</rb><rt>はいし</rt></ruby>する"
       },
@@ -8760,10 +8165,6 @@
       {
         "korean": "6시 개장 7시 상연",
         "original": "<ruby><rb>六時</rb><rt>ろくじ</rt></ruby><ruby><rb>開場</rb><rt>かいじょう</rt></ruby>,<ruby><rb>七時</rb><rt>しちじ</rt></ruby><ruby><rb>開演</rb><rt>かいえん</rt></ruby>"
-      },
-      {
-        "korean": "6시 개장, 7시 상연 개시.",
-        "original": "<ruby><rb>六時</rb><rt>ろくじ</rt></ruby><ruby><rb>開場</rb><rt>かいじょう</rt></ruby>、<ruby><rb>七時</rb><rt>しちじ</rt></ruby><ruby><rb>開演</rb><rt>かいえん</rt></ruby>"
       },
       {
         "korean": "내일 7시에 집합할 것",
@@ -8889,12 +8290,6 @@
     "level": "N5",
     "sentences": [
       {
-        "korean": "실례합니다. (기본표현>부탁/요청/수락/거절>부탁/요청할 때)",
-        "original": "<ruby><rb>失礼</rb><rt>しつれい</rt></ruby>します。"
-      },
-      { "korean": "May I be excused?", "original": "失礼します。" },
-      { "korean": "Excuse me.", "original": "失礼します。" },
-      {
         "korean": "먼저 들어갈게요. (기본표현>인사/안부>작별 인사)",
         "original": "お<ruby><rb>先</rb><rt>さき</rt></ruby>に<ruby><rb>失礼</rb><rt>しつれい</rt></ruby>します。"
       },
@@ -8911,7 +8306,6 @@
     "pronunciation": "し-ぬ",
     "level": "N5",
     "sentences": [
-      { "korean": "구천의 흙이 되다.", "original": "<strong>死ぬ</strong>。" },
       {
         "korean": "자기 집에서 죽다((비명횡사·변사(變死)가 아닌, 자연사를 하다))",
         "original": "<ruby><rb>畳</rb><rt>たたみ</rt></ruby>の<ruby><rb>上</rb><rt>うえ</rt></ruby>で<ruby><rb>死</rb><rt>し</rt></ruby>ぬ"
@@ -8958,10 +8352,6 @@
         "original": "<ruby><rb>店</rb><rt>みせ</rt></ruby>は<ruby><rb>夜</rb><rt>よる</rt></ruby><ruby><rb>10時</rb><rt>じゅうじ</rt></ruby>に<ruby><rb>閉</rb><rt>し</rt></ruby>めるそうです"
       },
       {
-        "korean": "가게는 밤 10시에 닫는답디다",
-        "original": "<ruby><rb>店</rb><rt>みせ</rt></ruby>は<ruby><rb>夜</rb><rt>よる</rt></ruby><ruby><rb>10時</rb><rt>じゅうじ</rt></ruby>に<ruby><rb>閉</rb><rt>し</rt></ruby>めるそうです."
-      },
-      {
         "korean": "바람이 가지 않도록 문을 닫다",
         "original": "<ruby><rb>風</rb><rt>かぜ</rt></ruby>が<ruby><rb>行</rb><rt>ゆ</rt></ruby>かないように<ruby><rb>戸</rb><rt>と</rt></ruby>を<ruby><rb>閉</rb><rt>し</rt></ruby>める"
       }
@@ -8976,10 +8366,6 @@
     "sentences": [
       {
         "korean": "장부를 마감하(여 합계를 내)다",
-        "original": "<ruby><rb>帳簿</rb><rt>ちょうぼ</rt></ruby>を<ruby><rb>締</rb><rt>し</rt></ruby>める"
-      },
-      {
-        "korean": "장부를 마감하여 합계를 내다",
         "original": "<ruby><rb>帳簿</rb><rt>ちょうぼ</rt></ruby>を<ruby><rb>締</rb><rt>し</rt></ruby>める"
       },
       {
@@ -9003,10 +8389,6 @@
     "pronunciation": "しゃしん",
     "level": "N5",
     "sentences": [
-      {
-        "korean": "사진.",
-        "original": "<ruby><rb>写真</rb><rt>しゃしん</rt></ruby>"
-      },
       {
         "korean": "프로[전문] 사진가와 아마추어 사진가의 차이",
         "original": "プロ<ruby><rb>写真</rb><rt>しゃしん</rt></ruby><ruby><rb>家</rb><rt>か</rt></ruby>とアマチュア<ruby><rb>写真</rb><rt>しゃしん</rt></ruby><ruby><rb>家</rb><rt>か</rt></ruby>の<ruby><rb>違</rb><rt>ちが</rt></ruby>い"
@@ -9032,10 +8414,6 @@
     "pronunciation": "しゅくだい",
     "level": "N5",
     "sentences": [
-      {
-        "korean": "숙제",
-        "original": "<ruby><rb>宿題</rb><rt>しゅくだい</rt></ruby>"
-      },
       {
         "korean": "숙제하는 것을 깜빡 잊다",
         "original": "<ruby><rb>宿題</rb><rt>しゅくだい</rt></ruby>を<ruby><rb>忘</rb><rt>わす</rt></ruby>れる"
@@ -9120,10 +8498,6 @@
     "level": "N5",
     "sentences": [
       {
-        "korean": "신문",
-        "original": "<ruby><rb>新聞</rb><rt>しんぶん</rt></ruby>"
-      },
-      {
         "korean": "이 신문이나 저 신문이나 내용은 매한가지다",
         "original": "この<ruby><rb>新聞</rb><rt>しんぶん</rt></ruby>もあの<ruby><rb>新聞</rb><rt>しんぶん</rt></ruby>も<ruby><rb>内容</rb><rt>ないよう</rt></ruby>は<ruby><rb>同</rb><rt>おな</rt></ruby>じだ."
       },
@@ -9148,10 +8522,6 @@
     "pronunciation": "じかん",
     "level": "N5",
     "sentences": [
-      {
-        "korean": "시간",
-        "original": "<ruby><rb>時間</rb><rt>じかん</rt></ruby>"
-      },
       {
         "korean": "내리 세 시간 잇달아",
         "original": "<ruby><rb>三</rb><rt>さん</rt></ruby><ruby><rb>時間</rb><rt>じかん</rt></ruby><ruby><rb>通</rb><rt>とお</rt></ruby>して"
@@ -9181,20 +8551,12 @@
     "level": "N5",
     "sentences": [
       {
-        "korean": "사서",
-        "original": "<ruby><rb>辞書</rb><rt>じしょ</rt></ruby>"
-      },
-      {
         "korean": "오래 써서 낡은 만년필[사전].",
         "original": "<ruby><rb>持古</rb><rt>もちふる</rt></ruby>した<ruby><rb>万年筆</rb><rt>まんねんひつ</rt></ruby>[<ruby><rb>辞書</rb><rt>じしょ</rt></ruby>]"
       },
       {
         "korean": "오래 써서 낡은 사서",
         "original": "<ruby><rb>使</rb><rt>つか</rt></ruby>い<ruby><rb>古</rb><rt>ふる</rt></ruby>した<ruby><rb>辞書</rb><rt>じしょ</rt></ruby>"
-      },
-      {
-        "korean": "오래 써서 낡은 사서",
-        "original": "<ruby><rb>使</rb><rt>つか</rt></ruby>い<ruby><rb>古</rb><rt>ふる</rt></ruby>した<ruby><rb>辞書</rb><rt>じしょ</rt></ruby>."
       },
       {
         "korean": "표지가 떨어진 낡은 사전",
@@ -9209,10 +8571,6 @@
     "pronunciation": "じっかい",
     "level": "N5",
     "sentences": [
-      {
-        "korean": "십 회",
-        "original": "<ruby><rb>十回</rb><rt>じっかい</rt></ruby>"
-      },
       {
         "korean": "K는 해외에서도 지젤을 춤출 기회가 있었고, 이번이 10번째의 지젤.",
         "original": "Ｋは<ruby><rb>海外</rb><rt>かいがい</rt></ruby>でもジゼルを<ruby><rb>踊</rb><rt>おど</rt></ruby>るチャンスがあり，こんどが<ruby><rb>十</rb><rt>じっ</rt></ruby><ruby><rb>回</rb><rt>かい</rt></ruby><ruby><rb>目</rb><rt>め</rt></ruby>のジゼル"
@@ -9449,10 +8807,6 @@
       {
         "korean": "Our train left Osaka at 8:00, arriving in Tokyo by 11:00.",
         "original": "私達の列車は八時に大阪を出て、十一時についた。"
-      },
-      {
-        "korean": "I woke up at eleven.",
-        "original": "私は十一時に起きました。"
       }
     ],
     "original": "十一時"
@@ -9492,14 +8846,6 @@
     "pronunciation": "じゅうがつ",
     "level": "N5",
     "sentences": [
-      {
-        "korean": "열 달",
-        "original": "<ruby><rb>十</rb><rt>と</rt></ruby><ruby><rb>月</rb><rt>つき</rt></ruby>"
-      },
-      {
-        "korean": "열 달",
-        "original": "<ruby><rb>十</rb><rt>じゅう</rt></ruby><ruby><rb>月</rb><rt>がつ</rt></ruby>"
-      },
       {
         "korean": "자 사월 지 시월.",
         "original": "<ruby><rb>自四月</rb><rt>じしがつ</rt></ruby><ruby><rb>至十月</rb><rt>しじゅうがつ</rt></ruby>"
@@ -9696,14 +9042,6 @@
     "level": "N5",
     "sentences": [
       {
-        "korean": "12시.",
-        "original": "<ruby><rb>十二時</rb><rt>じゅうにじ</rt></ruby>"
-      },
-      {
-        "korean": "12시",
-        "original": "<ruby><rb>十</rb><rt>じゅう</rt></ruby><ruby><rb>二</rb><rt>に</rt></ruby><ruby><rb>時</rb><rt>じ</rt></ruby>"
-      },
-      {
         "korean": "벌써 열두 시가 넘었다",
         "original": "もはや<ruby><rb>十二時</rb><rt>じゅうにじ</rt></ruby>が<ruby><rb>過</rb><rt>す</rt></ruby>ぎた."
       },
@@ -9753,10 +9091,6 @@
     "pronunciation": "じゅうにん",
     "level": "N5",
     "sentences": [
-      {
-        "korean": "십 인",
-        "original": "<ruby><rb>十人</rb><rt>じゅうにん</rt></ruby>"
-      },
       {
         "korean": "열[천] 사람 몫의 힘.",
         "original": "<ruby><rb>十人</rb><rt>じゅうにん</rt></ruby>[<ruby><rb>千人</rb><rt>せんにん</rt></ruby>]<ruby><rb>力</rb><rt>りき</rt></ruby>"
@@ -9840,10 +9174,6 @@
     "pronunciation": "じゅうばい",
     "level": "N5",
     "sentences": [
-      {
-        "korean": "십 배",
-        "original": "<ruby><rb>十倍</rb><rt>じゅうばい</rt></ruby>"
-      },
       {
         "korean": "5명의 승무원이 방사선 방호복을 입고 ‘TNT-27’(=러시아 해군의 방사성 폐기물의 해양 투기 전용선)에서 15미터 거리까지 접근하였다. 검지기로 대기중의 방사능을 측정하였던 바 자연계의 방사선치의 약 10배에서 70배의 방사능을 검출했다고 한다.",
         "original": "五人の乗組員が放射線防護服を着て「ＴＮＴ-２７」から十五メートルの距離まで接近した。検知器で大気中の放射能を測定したところ，自然界のバックグラウンドの約十倍から七十倍の放射能を検出したという。"
@@ -10008,10 +9338,6 @@
     "level": "N5",
     "sentences": [
       {
-        "korean": "십 회",
-        "original": "<ruby><rb>十回</rb><rt>じっかい</rt></ruby>"
-      },
-      {
         "korean": "K는 해외에서도 지젤을 춤출 기회가 있었고, 이번이 10번째의 지젤.",
         "original": "Ｋは<ruby><rb>海外</rb><rt>かいがい</rt></ruby>でもジゼルを<ruby><rb>踊</rb><rt>おど</rt></ruby>るチャンスがあり，こんどが<ruby><rb>十</rb><rt>じっ</rt></ruby><ruby><rb>回</rb><rt>かい</rt></ruby><ruby><rb>目</rb><rt>め</rt></ruby>のジゼル"
       },
@@ -10165,10 +9491,6 @@
     "level": "N5",
     "sentences": [
       {
-        "korean": "위쪽",
-        "original": "<ruby><rb>上</rb><rt>かみ</rt></ruby><ruby><rb>手</rb><rt>て</rt></ruby>"
-      },
-      {
         "korean": "그 분야에 능숙한 사람",
         "original": "その<ruby><rb>道</rb><rt>みち</rt></ruby>の<ruby><rb>上手</rb><rt>じょうず</rt></ruby>"
       },
@@ -10194,14 +9516,6 @@
     "level": "N5",
     "sentences": [
       {
-        "korean": "장부.",
-        "original": "<ruby><rb>丈夫</rb><rt>じょうふ</rt></ruby>"
-      },
-      {
-        "korean": "꽤 튼튼한 것 같다",
-        "original": "<ruby><rb>相当</rb><rt>そうとう</rt></ruby><ruby><rb>丈夫</rb><rt>じょうぶ</rt></ruby>らしい"
-      },
-      {
         "korean": "꽤 튼튼한 것 같다",
         "original": "<ruby><rb>相当</rb><rt>そうとう</rt></ruby><ruby><rb>丈夫</rb><rt>じょうぶ</rt></ruby>らしい"
       },
@@ -10222,10 +9536,6 @@
     "pronunciation": "すいようび",
     "level": "N5",
     "sentences": [
-      {
-        "korean": "수요일.",
-        "original": "<ruby><rb>水曜</rb><rt>すいよう</rt></ruby><ruby><rb>日</rb><rt>び</rt></ruby>"
-      },
       {
         "korean": "그 영화는 이번 주 수요일에 공개된다",
         "original": "その<ruby><rb>映画</rb><rt>えいが</rt></ruby>は<ruby><rb>今週</rb><rt>こんしゅう</rt></ruby>の<ruby><rb>水曜</rb><rt>すいよう</rt></ruby><ruby><rb>日</rb><rt>び</rt></ruby>に<ruby><rb>公開</rb><rt>こうかい</rt></ruby>される"
@@ -10266,10 +9576,6 @@
       {
         "korean": "담배를 한 대 피우다",
         "original": "タバコを<ruby><rb>一服</rb><rt>いっぷく</rt></ruby><ruby><rb>吸</rb><rt>す</rt></ruby>う"
-      },
-      {
-        "korean": "담배를 한 모금 빨다",
-        "original": "タバコを<ruby><rb>一服</rb><rt>いっぷく</rt></ruby><ruby><rb>吸</rb><rt>す</rt></ruby>う."
       }
     ],
     "original": "吸う"
@@ -10322,10 +9628,6 @@
         "original": "<ruby><rb>少</rb><rt>すく</rt></ruby>ない<ruby><rb>費用</rb><rt>ひよう</rt></ruby>で<ruby><rb>賄</rb><rt>まかな</rt></ruby>う"
       },
       {
-        "korean": "적은 비용으로 꾸려 가다",
-        "original": "<ruby><rb>少</rb><rt>すく</rt></ruby>ない<ruby><rb>費用</rb><rt>ひよう</rt></ruby>で<ruby><rb>賄</rb><rt>まかな</rt></ruby>う"
-      },
-      {
         "korean": "올해는 비가 적게 내린다",
         "original": "<ruby><rb>今年</rb><rt>ことし</rt></ruby>は<ruby><rb>雨</rb><rt>あめ</rt></ruby>が<ruby><rb>少</rb><rt>すく</rt></ruby>ない"
       }
@@ -10367,10 +9669,6 @@
     "pronunciation": "すこし",
     "level": "N5",
     "sentences": [
-      {
-        "korean": "차를 조금 뒤로 물리다",
-        "original": "<ruby><rb>車</rb><rt>くるま</rt></ruby>を<ruby><rb>少</rb><rt>すこ</rt></ruby>し<ruby><rb>戻</rb><rt>もど</rt></ruby>す"
-      },
       {
         "korean": "차를 조금 뒤로 물리다",
         "original": "<ruby><rb>車</rb><rt>くるま</rt></ruby>を<ruby><rb>少</rb><rt>すこ</rt></ruby>し<ruby><rb>戻</rb><rt>もど</rt></ruby>す"
@@ -10583,10 +9881,6 @@
     "level": "N5",
     "sentences": [
       {
-        "korean": "절검",
-        "original": "<ruby><rb>節倹</rb><rt>せっけん</rt></ruby>"
-      },
-      {
         "korean": "근면과 절약을 좌우명으로 삼고 있다",
         "original": "<ruby><rb>勤勉</rb><rt>きんべん</rt></ruby>と<ruby><rb>節倹</rb><rt>せっけん</rt></ruby>を<ruby><rb>座右</rb><rt>ざゆう</rt></ruby>の<ruby><rb>銘</rb><rt>めい</rt></ruby>としている"
       },
@@ -10597,10 +9891,6 @@
       {
         "korean": "지독하게 절약하다",
         "original": "<ruby><rb>厳</rb><rt>きび</rt></ruby>しく<ruby><rb>節倹</rb><rt>せっけん</rt></ruby>を<ruby><rb>行</rb><rt>おこな</rt></ruby>う"
-      },
-      {
-        "korean": "절약을 으뜸으로 치다",
-        "original": "<ruby><rb>節倹</rb><rt>せっけん</rt></ruby>を<ruby><rb>旨</rb><rt>むね</rt></ruby>とする"
       }
     ],
     "original": "節倹"
@@ -10611,10 +9901,6 @@
     "pronunciation": "せっけん",
     "level": "N5",
     "sentences": [
-      {
-        "korean": "비누",
-        "original": "<ruby><rb>石鹸</rb><rt>せっけん</rt></ruby>"
-      },
       {
         "korean": "고체형 재생비누를 물에 녹여 액체 비누로 만들다",
         "original": "<ruby><rb>固形</rb><rt>こけい</rt></ruby>タイプの<ruby><rb>廃油</rb><rt>はいゆ</rt></ruby><ruby><rb>石鹸</rb><rt>せっけん</rt></ruby>を<ruby><rb>水</rb><rt>みず</rt></ruby>で<ruby><rb>溶</rb><rt>と</rt></ruby>かして<ruby><rb>液体</rb><rt>えきたい</rt></ruby><ruby><rb>石鹸</rb><rt>せっけん</rt></ruby>にする"
@@ -10699,10 +9985,6 @@
     "level": "N5",
     "sentences": [
       {
-        "korean": "지난달",
-        "original": "<ruby><rb>先月</rb><rt>せんげつ</rt></ruby>"
-      },
-      {
         "korean": "지난달부터 비가 오지 않는다",
         "original": "<ruby><rb>先月</rb><rt>せんげつ</rt></ruby><ruby><rb>以来</rb><rt>いらい</rt></ruby><ruby><rb>雨</rb><rt>あめ</rt></ruby>が<ruby><rb>降</rb><rt>ふ</rt></ruby>らない"
       },
@@ -10756,10 +10038,6 @@
     "pronunciation": "せんせい",
     "level": "N5",
     "sentences": [
-      {
-        "korean": "선생",
-        "original": "<ruby><rb>先生</rb><rt>せんせい</rt></ruby>"
-      },
       {
         "korean": "선생님이 학교에 나오시는 날",
         "original": "<ruby><rb>先生</rb><rt>せんせい</rt></ruby>の<ruby><rb>出校</rb><rt>しゅっこう</rt></ruby><ruby><rb>日</rb><rt>び</rt></ruby>"
@@ -11026,10 +10304,6 @@
         "original": "<ruby><rb>大変</rb><rt>たいへん</rt></ruby>な<ruby><rb>暑</rb><rt>あつ</rt></ruby>がり<ruby><rb>屋</rb><rt>や</rt></ruby>."
       },
       {
-        "korean": "몹시 더위 타는 사람.",
-        "original": "<ruby><rb>大変</rb><rt>たいへん</rt></ruby>な<ruby><rb>暑</rb><rt>あつ</rt></ruby>がり<ruby><rb>屋</rb><rt>や</rt></ruby>"
-      },
-      {
         "korean": "이번의 큰 변고((나쁜 의미의))",
         "original": "このたびの<ruby><rb>大変</rb><rt>たいへん</rt></ruby>"
       },
@@ -11076,20 +10350,12 @@
     "level": "N5",
     "sentences": [
       {
-        "korean": "많음.",
-        "original": "<ruby><rb>沢山</rb><rt>たくさん</rt></ruby>"
-      },
-      {
         "korean": "가난한 사람에게[집에] 자식이 많다.",
         "original": "<ruby><rb>貧乏人</rb><rt>びんぼうにん</rt></ruby>の<ruby><rb>子沢山</rb><rt>こだくさん</rt></ruby>"
       },
       {
         "korean": "성실하고 정직한 사람 자식이 많다",
         "original": "<ruby><rb>律儀者</rb><rt>りちぎもの</rt></ruby>の<ruby><rb>子沢山</rb><rt>こだくさん</rt></ruby>."
-      },
-      {
-        "korean": "고지식한 사람은 (가정에 충실하여) 자식이 많다",
-        "original": "<ruby><rb>律儀</rb><rt>りちぎ</rt></ruby><ruby><rb>者</rb><rt>もの</rt></ruby>の<ruby><rb>子</rb><rt>こ</rt></ruby><ruby><rb>沢山</rb><rt>だくさん</rt></ruby>"
       },
       {
         "korean": "일손이 모자라서 폐점하는 곳도 많이 있다",
@@ -11138,16 +10404,8 @@
         "original": "<ruby><rb>粗造</rb><rt>あらづく</rt></ruby>りの<ruby><rb>建物</rb><rt>たてもの</rt></ruby>"
       },
       {
-        "korean": "건목만 얼추 지은 건물",
-        "original": "<ruby><rb>粗造</rb><rt>あらづく</rt></ruby>りの<ruby><rb>建物</rb><rt>たてもの</rt></ruby>."
-      },
-      {
         "korean": "일본식과 양식을 절충한 건물",
         "original": "<ruby><rb>和洋</rb><rt>わよう</rt></ruby><ruby><rb>折衷</rb><rt>せっちゅう</rt></ruby>の<ruby><rb>建物</rb><rt>たてもの</rt></ruby>"
-      },
-      {
-        "korean": "일본식과 서양식을 절충한 건물",
-        "original": "<ruby><rb>和洋</rb><rt>わよう</rt></ruby><ruby><rb>折衷</rb><rt>せっちゅう</rt></ruby>の<ruby><rb>建物</rb><rt>たてもの</rt></ruby>."
       },
       {
         "korean": "15세기 건물의 기둥 구멍",
@@ -11162,7 +10420,6 @@
     "pronunciation": "たのし-い",
     "level": "N5",
     "sentences": [
-      { "korean": "재미가 좋다.", "original": "<strong>楽しい</strong>。" },
       {
         "korean": "더할 수 없이 즐겁다",
         "original": "こよなく<ruby><rb>楽</rb><rt>たの</rt></ruby>しい"
@@ -11263,10 +10520,6 @@
         "original": "<ruby><rb>卵</rb><rt>たまご</rt></ruby>を<ruby><rb>握</rb><rt>にぎ</rt></ruby>りつぶす"
       },
       {
-        "korean": "달걀을 꽉 쥐어 으스러뜨리다",
-        "original": "<ruby><rb>卵</rb><rt>たまご</rt></ruby>を<ruby><rb>握</rb><rt>にぎ</rt></ruby>りつぶす"
-      },
-      {
         "korean": "달걀을 저어서 거품이 일게 하다",
         "original": "<ruby><rb>卵</rb><rt>たまご</rt></ruby>をかき<ruby><rb>立</rb><rt>た</rt></ruby>てる"
       }
@@ -11313,10 +10566,6 @@
     "level": "N5",
     "sentences": [
       {
-        "korean": "대학",
-        "original": "<ruby><rb>大学</rb><rt>だいがく</rt></ruby>"
-      },
-      {
         "korean": "대학의 장래는 어떻게 될 것인가?",
         "original": "<ruby><rb>大学</rb><rt>だいがく</rt></ruby>の<ruby><rb>将来</rb><rt>しょうらい</rt></ruby><ruby><rb>如何</rb><rt>いかん</rt></ruby>"
       },
@@ -11342,10 +10591,6 @@
     "level": "N5",
     "sentences": [
       {
-        "korean": "대장부.",
-        "original": "<ruby><rb>大丈夫</rb><rt>だいじょうふ</rt></ruby>"
-      },
-      {
         "korean": "당신, 괜찮아요? (긴급상황(SOS)>교통사고>사고 상황)",
         "original": "<ruby><rb>大丈夫</rb><rt>だいじょうぶ</rt></ruby>ですか。"
       },
@@ -11356,10 +10601,6 @@
       {
         "korean": "틀림없이 내일은 날씨가 갠다",
         "original": "<ruby><rb>大</rb><rt>だい</rt></ruby><ruby><rb>丈夫</rb><rt>じょうぶ</rt></ruby><ruby><rb>明日</rb><rt>あした</rt></ruby>は<ruby><rb>天気</rb><rt>てんき</rt></ruby>だ"
-      },
-      {
-        "korean": "틀림없이 내일은 날씨가 갠다",
-        "original": "<ruby><rb>大丈夫</rb><rt>だいじょうぶ</rt></ruby><ruby><rb>明日</rb><rt>あした</rt></ruby>は<ruby><rb>天気</rb><rt>てんき</rt></ruby>だ"
       }
     ],
     "original": "大丈夫"
@@ -11406,10 +10647,6 @@
       {
         "korean": "(a)부엌에서 설거지를 하다; (b)부엌에서 빨래를 하다.",
         "original": "<ruby><rb>台所</rb><rt>だいどころ</rt></ruby>で<ruby><rb>洗</rb><rt>あら</rt></ruby>い<ruby><rb>物</rb><rt>もの</rt></ruby>をする"
-      },
-      {
-        "korean": "회사의 재정 형편은 말이 아니다",
-        "original": "<ruby><rb>会社</rb><rt>かいしゃ</rt></ruby>の<ruby><rb>台所</rb><rt>だいどころ</rt></ruby>は<ruby><rb>火</rb><rt>ひ</rt></ruby>の<ruby><rb>車</rb><rt>くるま</rt></ruby>だ"
       },
       {
         "korean": "회사의 재정 형편은 말이 아니다",
@@ -11544,8 +10781,6 @@
     "pronunciation": "ちいさ-い",
     "level": "N5",
     "sentences": [
-      { "korean": "크기가 작다.", "original": "<strong>小さい</strong>。" },
-      { "korean": "아담하게 생기다.", "original": "<strong>小さい</strong>。" },
       {
         "korean": "한 사이즈 작은 구두",
         "original": "<ruby><rb>一回</rb><rt>ひとまわ</rt></ruby>り<ruby><rb>小</rb><rt>ちい</rt></ruby>さい<ruby><rb>靴</rb><rt>くつ</rt></ruby>"
@@ -11655,10 +10890,6 @@
     "level": "N5",
     "sentences": [
       {
-        "korean": "지하철",
-        "original": "<ruby><rb>地下鉄</rb><rt>ちかてつ</rt></ruby>"
-      },
-      {
         "korean": "(지하철의) 여성 전용 차량",
         "original": "(<ruby><rb>地下鉄</rb><rt>ちかてつ</rt></ruby>の)<ruby><rb>女性</rb><rt>じょせい</rt></ruby><ruby><rb>専用</rb><rt>せんよう</rt></ruby><ruby><rb>車両</rb><rt>しゃりょう</rt></ruby>."
       },
@@ -11713,10 +10944,6 @@
     "level": "N5",
     "sentences": [
       {
-        "korean": "한치; 조금.",
-        "original": "<ruby><rb>一寸</rb><rt>いっすん·ちょっと</rt></ruby>"
-      },
-      {
         "korean": "조심조심 좁은 걸음으로 나아가다.",
         "original": "<ruby><rb>一寸</rb><rt>いっすん</rt></ruby><ruby><rb>刻</rb><rt>きざ</rt></ruby>みに<ruby><rb>進</rb><rt>すす</rt></ruby>む"
       },
@@ -11741,18 +10968,6 @@
     "pronunciation": "ついたち",
     "level": "N5",
     "sentences": [
-      {
-        "korean": "일일; 초하루",
-        "original": "<ruby><rb>一日</rb><rt>いちにち</rt></ruby>"
-      },
-      {
-        "korean": "초하루",
-        "original": "<ruby><rb>一日</rb><rt>ついたち</rt></ruby>."
-      },
-      {
-        "korean": "하루",
-        "original": "<ruby><rb>一</rb><rt>いち</rt></ruby><ruby><rb>日</rb><rt>にち</rt></ruby>"
-      },
       {
         "korean": "하루에 세 번 복용하다",
         "original": "<ruby><rb>日</rb><rt>ひ</rt></ruby>に[<ruby><rb>一日</rb><rt>いちにち</rt></ruby>]<ruby><rb>三回</rb><rt>さんかい</rt></ruby><ruby><rb>服用</rb><rt>ふくよう</rt></ruby>する"
@@ -11830,10 +11045,6 @@
     "sentences": [
       {
         "korean": "책상과 책상을 떼어 놓다",
-        "original": "<ruby><rb>机</rb><rt>つくえ</rt></ruby>と<ruby><rb>机</rb><rt>つくえ</rt></ruby>とを<ruby><rb>離</rb><rt>はな</rt></ruby>す"
-      },
-      {
-        "korean": "책상과 책상 사이를 떼다",
         "original": "<ruby><rb>机</rb><rt>つくえ</rt></ruby>と<ruby><rb>机</rb><rt>つくえ</rt></ruby>とを<ruby><rb>離</rb><rt>はな</rt></ruby>す"
       },
       {
@@ -11920,10 +11131,6 @@
         "original": "<ruby><rb>手</rb><rt>て</rt></ruby>に<ruby><rb>手</rb><rt>て</rt></ruby>を<ruby><rb>取</rb><rt>と</rt></ruby>って"
       },
       {
-        "korean": "손에 손을 잡고; 한마음 한뜻으로",
-        "original": "<ruby><rb>手</rb><rt>て</rt></ruby>に<ruby><rb>手</rb><rt>て</rt></ruby>を<ruby><rb>取</rb><rt>と</rt></ruby>って"
-      },
-      {
         "korean": "손에 손에 기를 들다.",
         "original": "<ruby><rb>手</rb><rt>て</rt></ruby>に<ruby><rb>手</rb><rt>て</rt></ruby>に<ruby><rb>旗</rb><rt>はた</rt></ruby>を<ruby><rb>持</rb><rt>も</rt></ruby>つ"
       },
@@ -11957,10 +11164,6 @@
         "original": "<ruby><rb>文意</rb><rt>ぶんい</rt></ruby><ruby><rb>不通</rb><rt>ふつう</rt></ruby>の<ruby><rb>手紙</rb><rt>てがみ</rt></ruby>"
       },
       {
-        "korean": "글의 뜻이 통하지 않는 편지",
-        "original": "<ruby><rb>文意</rb><rt>ぶんい</rt></ruby><ruby><rb>不通</rb><rt>ふつう</rt></ruby>の<ruby><rb>手紙</rb><rt>てがみ</rt></ruby>"
-      },
-      {
         "korean": "편지를 (끝내) 못쓰고 말다.",
         "original": "<ruby><rb>手紙</rb><rt>てがみ</rt></ruby>を<ruby><rb>書</rb><rt>か</rt></ruby>き<ruby><rb>倦</rb><rt>あぐ</rt></ruby>む"
       }
@@ -11984,10 +11187,6 @@
       {
         "korean": "가랑비가 올 듯한 날씨.",
         "original": "<ruby><rb>小雨</rb><rt>こさめ</rt></ruby><ruby><rb>模様</rb><rt>もよう</rt></ruby>の<ruby><rb>天気</rb><rt>てんき</rt></ruby>"
-      },
-      {
-        "korean": "가랑비가 올 듯한 날씨",
-        "original": "<ruby><rb>小雨模様</rb><rt>こさめもよう</rt></ruby>の<ruby><rb>天気</rb><rt>てんき</rt></ruby>"
       },
       {
         "korean": "흐린 때가 많은 날씨",
@@ -12090,10 +11289,6 @@
     "level": "N5",
     "sentences": [
       {
-        "korean": "전기.",
-        "original": "<ruby><rb>電気</rb><rt>でんき</rt></ruby>"
-      },
-      {
         "korean": "불 꺼 주세요. (생활/가정>가정생활>침실)",
         "original": "<ruby><rb>電気</rb><rt>でんき</rt></ruby><ruby><rb>消</rb><rt>け</rt></ruby>して。"
       },
@@ -12181,14 +11376,6 @@
         "original": "<ruby><rb>夫側</rb><rt>おっとがわ</rt></ruby>の<ruby><rb>遠</rb><rt>とお</rt></ruby>い<ruby><rb>親戚</rb><rt>しんせき</rt></ruby>"
       },
       {
-        "korean": "남편 쪽 먼 친척",
-        "original": "<ruby><rb>夫側</rb><rt>おっとがわ</rt></ruby>の<ruby><rb>遠</rb><rt>とお</rt></ruby>い<ruby><rb>親戚</rb><rt>しんせき</rt></ruby>"
-      },
-      {
-        "korean": "가깝고도 먼 이웃 나라",
-        "original": "<ruby><rb>近</rb><rt>ちか</rt></ruby>くて<ruby><rb>遠</rb><rt>とお</rt></ruby>い<ruby><rb>隣</rb><rt>となり</rt></ruby>の<ruby><rb>国</rb><rt>くに</rt></ruby>"
-      },
-      {
         "korean": "가깝고도 먼 이웃 나라",
         "original": "<ruby><rb>近</rb><rt>ちか</rt></ruby>くて<ruby><rb>遠</rb><rt>とお</rt></ruby>い<ruby><rb>隣</rb><rt>となり</rt></ruby>の<ruby><rb>国</rb><rt>くに</rt></ruby>"
       },
@@ -12205,10 +11392,6 @@
     "pronunciation": "とおか",
     "level": "N5",
     "sentences": [
-      {
-        "korean": "십 일",
-        "original": "<ruby><rb>十日</rb><rt>とおか</rt></ruby>"
-      },
       {
         "korean": "때늦음의 비유((꽃 잔치가 있는 중양절 다음 날인 9월 10일에 핀 국화꽃이란 뜻))",
         "original": "<ruby><rb>十日</rb><rt>とおか</rt></ruby>の<ruby><rb>菊</rb><rt>きく</rt></ruby>"
@@ -12278,10 +11461,6 @@
       {
         "korean": "시곗바늘을 돌려 더 가게 하다",
         "original": "<ruby><rb>時計</rb><rt>とけい</rt></ruby>の<ruby><rb>針</rb><rt>はり</rt></ruby>を<ruby><rb>進</rb><rt>すす</rt></ruby>める"
-      },
-      {
-        "korean": "시곗바늘을 돌려 빨리 가게 하다",
-        "original": "<ruby><rb>時計</rb><rt>とけい</rt></ruby>の<ruby><rb>針</rb><rt>はり</rt></ruby>を<ruby><rb>進</rb><rt>すす</rt></ruby>める."
       }
     ],
     "original": "時計"
@@ -12328,18 +11507,6 @@
       {
         "korean": "가는 해 오는 해",
         "original": "<ruby><rb>行</rb><rt>ゆ</rt></ruby>く<ruby><rb>年</rb><rt>とし</rt></ruby><ruby><rb>来</rb><rt>く</rt></ruby>る<ruby><rb>年</rb><rt>とし</rt></ruby>"
-      },
-      {
-        "korean": "가는 해 오는 해",
-        "original": "<ruby><rb>行</rb><rt>ゆ</rt></ruby>く<ruby><rb>年</rb><rt>とし</rt></ruby><ruby><rb>来</rb><rt>く</rt></ruby>る<ruby><rb>年</rb><rt>とし</rt></ruby>"
-      },
-      {
-        "korean": "가는 해 오는 해",
-        "original": "<ruby><rb>行</rb><rt>ゆ</rt></ruby>く<ruby><rb>年</rb><rt>とし</rt></ruby><ruby><rb>来</rb><rt>く</rt></ruby>る<ruby><rb>年</rb><rt>とし</rt></ruby>"
-      },
-      {
-        "korean": "가는 해 오는 해",
-        "original": "<ruby><rb>行</rb><rt>ゆ</rt></ruby>く<ruby><rb>年</rb><rt>とし</rt></ruby><ruby><rb>来</rb><rt>く</rt></ruby>る<ruby><rb>年</rb><rt>とし</rt></ruby>"
       }
     ],
     "original": "年·歳"
@@ -12350,14 +11517,6 @@
     "pronunciation": "としょかん",
     "level": "N5",
     "sentences": [
-      {
-        "korean": "도서관",
-        "original": "<ruby><rb>図書館</rb><rt>としょかん</rt></ruby>"
-      },
-      {
-        "korean": "도서관",
-        "original": "<ruby><rb>図書</rb><rt>としょ</rt></ruby><ruby><rb>館</rb><rt>かん</rt></ruby>."
-      },
       {
         "korean": "도서관을 문턱이 닳도록 다녔다",
         "original": "<ruby><rb>図書</rb><rt>としょ</rt></ruby><ruby><rb>館</rb><rt>かん</rt></ruby>に<ruby><rb>足繁</rb><rt>あししげ</rt></ruby>く<ruby><rb>通</rb><rt>かよ</rt></ruby>った"
@@ -12423,10 +11582,6 @@
       {
         "korean": "가깝고도 먼 이웃 나라",
         "original": "<ruby><rb>近</rb><rt>ちか</rt></ruby>くて<ruby><rb>遠</rb><rt>とお</rt></ruby>い<ruby><rb>隣</rb><rt>となり</rt></ruby>の<ruby><rb>国</rb><rt>くに</rt></ruby>"
-      },
-      {
-        "korean": "가깝고도 먼 이웃 나라",
-        "original": "<ruby><rb>近</rb><rt>ちか</rt></ruby>くて<ruby><rb>遠</rb><rt>とお</rt></ruby>い<ruby><rb>隣</rb><rt>となり</rt></ruby>の<ruby><rb>国</rb><rt>くに</rt></ruby>"
       }
     ],
     "original": "隣·鄰"
@@ -12467,10 +11622,6 @@
     "level": "N5",
     "sentences": [
       {
-        "korean": "친구들.",
-        "original": "<ruby><rb>友達</rb><rt>ともだち</rt></ruby>"
-      },
-      {
         "korean": "남의 말 하기 좋아하는 친구",
         "original": "<ruby><rb>噂好</rb><rt>うわさず</rt></ruby>きの<ruby><rb>友達</rb><rt>ともだち</rt></ruby>"
       },
@@ -12510,10 +11661,6 @@
       {
         "korean": "새가 처마 끝에 둥지를 틀다",
         "original": "<ruby><rb>鳥</rb><rt>とり</rt></ruby>が<ruby><rb>軒先</rb><rt>のきさき</rt></ruby>に<ruby><rb>宿</rb><rt>やど</rt></ruby>る"
-      },
-      {
-        "korean": "새가 처마 끝에 둥지를 틀다",
-        "original": "<ruby><rb>鳥</rb><rt>とり</rt></ruby>が<ruby><rb>軒先</rb><rt>のきさき</rt></ruby>に<ruby><rb>宿</rb><rt>やど</rt></ruby>る."
       }
     ],
     "original": "鳥"
@@ -12540,10 +11687,6 @@
       {
         "korean": "모두 함께 사진을 찍다",
         "original": "みんな<ruby><rb>一緒</rb><rt>いっしょ</rt></ruby>に<ruby><rb>写真</rb><rt>しゃしん</rt></ruby>を<ruby><rb>撮</rb><rt>と</rt></ruby>る"
-      },
-      {
-        "korean": "호수를 배경으로 사진을 찍다",
-        "original": "<ruby><rb>湖</rb><rt>みずうみ</rt></ruby>を<ruby><rb>背景</rb><rt>はいけい</rt></ruby>にして<ruby><rb>写真</rb><rt>しゃしん</rt></ruby>を<ruby><rb>撮</rb><rt>と</rt></ruby>る"
       },
       {
         "korean": "호수를 배경으로 사진을 찍다",
@@ -12690,10 +11833,6 @@
     "pronunciation": "どうぶつ",
     "level": "N5",
     "sentences": [
-      {
-        "korean": "동물",
-        "original": "<ruby><rb>動物</rb><rt>どうぶつ</rt></ruby>"
-      },
       {
         "korean": "(몸이) 작은 동물의 종류",
         "original": "<ruby><rb>小</rb><rt>しょう</rt></ruby><ruby><rb>動物</rb><rt>どうぶつ</rt></ruby>の<ruby><rb>類</rb><rt>たぐ</rt></ruby>い"
@@ -12865,14 +12004,6 @@
     "level": "N5",
     "sentences": [
       {
-        "korean": "토요일",
-        "original": "<ruby><rb>土曜日</rb><rt>どようび</rt></ruby>"
-      },
-      {
-        "korean": "다음 주 토요일에 만납시다",
-        "original": "<ruby><rb>来週</rb><rt>らいしゅう</rt></ruby>の<ruby><rb>土曜</rb><rt>どよう</rt></ruby><ruby><rb>日</rb><rt>び</rt></ruby>に<ruby><rb>会</rb><rt>あ</rt></ruby>いましょう"
-      },
-      {
         "korean": "다음 주 토요일에 만납시다",
         "original": "<ruby><rb>来週</rb><rt>らいしゅう</rt></ruby>の<ruby><rb>土曜</rb><rt>どよう</rt></ruby><ruby><rb>日</rb><rt>び</rt></ruby>に<ruby><rb>会</rb><rt>あ</rt></ruby>いましょう"
       },
@@ -12926,10 +12057,6 @@
       {
         "korean": "어디에 사는 어느 분인지는 모르나…",
         "original": "どこの<ruby><rb>何様</rb><rt>なにさま</rt></ruby>か<ruby><rb>知</rb><rt>し</rt></ruby>らないが…."
-      },
-      {
-        "korean": "어디에 사는 어느 분인지는 모르지만",
-        "original": "どこの<ruby><rb>何様</rb><rt>なにさま</rt></ruby>か<ruby><rb>知</rb><rt>し</rt></ruby>らないが"
       },
       {
         "korean": "자기가 무슨 대단한 사람이라고 생각하는 거냐.",
@@ -13093,15 +12220,6 @@
     "pronunciation": "なつやすみ",
     "level": "N5",
     "sentences": [
-      {
-        "korean": "여름휴가; 여름 방학",
-        "original": "<ruby><rb>夏</rb><rt>なつ</rt></ruby><ruby><rb>休</rb><rt>やす</rt></ruby>み"
-      },
-      {
-        "korean": "여름휴가[방학]",
-        "original": "<ruby><rb>夏休</rb><rt>なつやす</rt></ruby>み"
-      },
-      { "korean": "하절기 방학.", "original": "<strong>夏休み</strong>。" },
       {
         "korean": "여름 방학 내내 놀다",
         "original": "<ruby><rb>夏休</rb><rt>なつやす</rt></ruby>み<ruby><rb>中</rb><rt>じゅう</rt></ruby><ruby><rb>遊</rb><rt>あそ</rt></ruby>ぶ"
@@ -13393,10 +12511,6 @@
         "original": "<ruby><rb>何</rb><rt>なに</rt></ruby>が<ruby><rb>何</rb><rt>なん</rt></ruby>でもやり<ruby><rb>通</rb><rt>とお</rt></ruby>す"
       },
       {
-        "korean": "무엇이 어떻든 기어코 해내다",
-        "original": "<ruby><rb>何</rb><rt>なに</rt></ruby>が<ruby><rb>何</rb><rt>なん</rt></ruby>でもやり<ruby><rb>通</rb><rt>とお</rt></ruby>す"
-      },
-      {
         "korean": "하나에서 열까지 모두 남에게 맡김[의지함]",
         "original": "<ruby><rb>何</rb><rt>なに</rt></ruby>から<ruby><rb>何</rb><rt>なに</rt></ruby>まで<ruby><rb>他人</rb><rt>たにん</rt></ruby>まかせ"
       }
@@ -13501,10 +12615,6 @@
     "level": "N5",
     "sentences": [
       {
-        "korean": "몇 회; 몇 번",
-        "original": "<ruby><rb>何回</rb><rt>なんかい</rt></ruby>"
-      },
-      {
         "korean": "몇 번이나 다시 읽다",
         "original": "<ruby><rb>何回</rb><rt>なんかい</rt></ruby>も<ruby><rb>読</rb><rt>よ</rt></ruby>み <ruby><rb>直</rb><rt>なお</rt></ruby>す"
       },
@@ -13593,10 +12703,6 @@
       },
       {
         "korean": "귤이라면 몇 개라도 먹을 수 있다",
-        "original": "みかんなら<ruby><rb>何個</rb><rt>なんこ</rt></ruby>でも<ruby><rb>食</rb><rt>た</rt></ruby>べられる"
-      },
-      {
-        "korean": "귤이라면 몇 개라도 먹을 수 있다",
         "original": "ミカンなら<ruby><rb>何個</rb><rt>なんこ</rt></ruby>でも<ruby><rb>食</rb><rt>た</rt></ruby>べられる"
       },
       {
@@ -13616,10 +12722,6 @@
     "pronunciation": "なんじ",
     "level": "N5",
     "sentences": [
-      {
-        "korean": "몇 시",
-        "original": "<ruby><rb>何時</rb><rt>なんじ</rt></ruby>"
-      },
       {
         "korean": "몇 시부터 몇 시까지 해요? (관광>관광정보>투어프로그램)",
         "original": "<ruby><rb>何時</rb><rt>なんじ</rt></ruby>から<ruby><rb>何時</rb><rt>なんじ</rt></ruby>までですか。"
@@ -13674,14 +12776,6 @@
     "pronunciation": "なんにん",
     "level": "N5",
     "sentences": [
-      {
-        "korean": "몇 사람",
-        "original": "<ruby><rb>何人</rb><rt>なんにん</rt></ruby>"
-      },
-      {
-        "korean": "몇 사람",
-        "original": "<ruby><rb>何</rb><rt>なん</rt></ruby><ruby><rb>人</rb><rt>にん</rt></ruby>"
-      },
       {
         "korean": "다친 사람이 몇 명이에요? (긴급상황(SOS)>교통사고>사고 신고)",
         "original": "けが<ruby><rb>人</rb><rt>にん</rt></ruby>は、<ruby><rb>何人</rb><rt>なんにん</rt></ruby>ですか。"
@@ -13853,19 +12947,11 @@
         "original": "<ruby><rb>何分</rb><rt>なにぶん</rt></ruby><ruby><rb>若</rb><rt>わか</rt></ruby>いので<ruby><rb>失敗</rb><rt>しっぱい</rt></ruby>も<ruby><rb>多</rb><rt>おお</rt></ruby>い"
       },
       {
-        "korean": "아무래도 젊으니까는 실패도 많다",
-        "original": "<ruby><rb>何分</rb><rt>なにぶん</rt></ruby><ruby><rb>若</rb><rt>わか</rt></ruby>いので<ruby><rb>失敗</rb><rt>しっぱい</rt></ruby>も<ruby><rb>多</rb><rt>おお</rt></ruby>い"
-      },
-      {
         "korean": "역까지 대략 몇 분 걸리나요?",
         "original": "<ruby><rb>駅</rb><rt>えき</rt></ruby>まで<ruby><rb>大体</rb><rt>だいたい</rt></ruby><ruby><rb>何分</rb><rt>なんぷん</rt></ruby>かかりますか"
       },
       {
         "korean": "아무래도 밤이라서 가기 어렵겠습니다",
-        "original": "<ruby><rb>何分</rb><rt>なにぶん</rt></ruby><ruby><rb>夜</rb><rt>よる</rt></ruby>ですので<ruby><rb>参</rb><rt>まい</rt></ruby>りかねます"
-      },
-      {
-        "korean": "아무래도 밤이라서 가기가 어렵겠습니다",
         "original": "<ruby><rb>何分</rb><rt>なにぶん</rt></ruby><ruby><rb>夜</rb><rt>よる</rt></ruby>ですので<ruby><rb>参</rb><rt>まい</rt></ruby>りかねます"
       }
     ],
@@ -13877,10 +12963,6 @@
     "pronunciation": "なんぼん",
     "level": "N5",
     "sentences": [
-      {
-        "korean": "몇 자루[개비]",
-        "original": "<ruby><rb>何本</rb><rt>なんぼん</rt></ruby>"
-      },
       {
         "korean": "하루에 담배를 얼마나 피우세요? (생활/가정>일상생활>담배)",
         "original": "1<ruby><rb>日</rb><rt>いちにち</rt></ruby>にタバコを<ruby><rb>何本</rb><rt>なんぼん</rt></ruby><ruby><rb>吸</rb><rt>す</rt></ruby>いますか。"
@@ -14033,10 +13115,6 @@
       {
         "korean": "일 년에 두 번 상여가 있다[지급된다]",
         "original": "<ruby><rb>年</rb><rt>ねん</rt></ruby>に<ruby><rb>二回</rb><rt>にかい</rt></ruby><ruby><rb>賞与</rb><rt>しょうよ</rt></ruby>がある."
-      },
-      {
-        "korean": "1년에 두 번 상여가 있다[지급된다].",
-        "original": "<ruby><rb>年</rb><rt>ねん</rt></ruby>に<ruby><rb>二回</rb><rt>にかい</rt></ruby><ruby><rb>賞与</rb><rt>しょうよ</rt></ruby>がある"
       }
     ],
     "original": "二回"
@@ -14047,14 +13125,6 @@
     "pronunciation": "にかい",
     "level": "N5",
     "sentences": [
-      {
-        "korean": "2층.",
-        "original": "<ruby><rb>二階</rb><rt>にかい</rt></ruby>"
-      },
-      {
-        "korean": "이 층",
-        "original": "<ruby><rb>二階</rb><rt>にかい</rt></ruby>"
-      },
       {
         "korean": "서관 2층 창구 안내",
         "original": "<ruby><rb>西棟</rb><rt>にしとう</rt></ruby><ruby><rb>二階</rb><rt>にかい</rt></ruby>の<ruby><rb>窓口</rb><rt>まどぐち</rt></ruby><ruby><rb>案内</rb><rt>あんない</rt></ruby>"
@@ -14410,10 +13480,6 @@
       {
         "korean": "The party was held on May <strong>22</strong>nd.",
         "original": "パーティーは５月２２日に行われた。"
-      },
-      {
-        "korean": "The party was held on May <strong>22</strong>.",
-        "original": "パーティーは５月２２日に行われた。"
       }
     ],
     "original": "22日"
@@ -14438,10 +13504,6 @@
       },
       {
         "korean": "The month of February has only twenty-eight days.",
-        "original": "2月は28日しかない。"
-      },
-      {
-        "korean": "In February there are only <strong>28</strong> days.",
         "original": "2月は28日しかない。"
       }
     ],
@@ -14497,10 +13559,6 @@
       {
         "korean": "Yesterday was Tuesday, 2010, January the <strong>26</strong>th.",
         "original": "昨日は2010年1月26日火曜日だった。"
-      },
-      {
-        "korean": "Yesterday was Tuesday, January <strong>26</strong>, 2010.",
-        "original": "昨日は2010年1月26日火曜日だった。"
       }
     ],
     "original": "26日"
@@ -14511,10 +13569,6 @@
     "pronunciation": "にちようび",
     "level": "N5",
     "sentences": [
-      {
-        "korean": "일요일",
-        "original": "<ruby><rb>日曜</rb><rt>にちよう</rt></ruby><ruby><rb>日</rb><rt>び</rt></ruby>"
-      },
       {
         "korean": "매월 첫째 일요일에 개최하다",
         "original": "<ruby><rb>毎月</rb><rt>まいつき</rt></ruby><ruby><rb>第１</rb><rt>だいいち</rt></ruby><ruby><rb>日曜</rb><rt>にちよう</rt></ruby><ruby><rb>日</rb><rt>び</rt></ruby>に<ruby><rb>開催</rb><rt>かいさい</rt></ruby>する"
@@ -14599,10 +13653,6 @@
     "level": "N5",
     "sentences": [
       {
-        "korean": "이 배",
-        "original": "<ruby><rb>二倍</rb><rt>にばい</rt></ruby>"
-      },
-      {
         "korean": "약 두 배가 된다",
         "original": "<ruby><rb>約</rb><rt>やく</rt></ruby><ruby><rb>二倍</rb><rt>にばい</rt></ruby>になる"
       },
@@ -14628,16 +13678,8 @@
     "level": "N5",
     "sentences": [
       {
-        "korean": "이번",
-        "original": "<ruby><rb>二番</rb><rt>にばん</rt></ruby>"
-      },
-      {
         "korean": "목숨 다음가는 중요한 것",
         "original": "<ruby><rb>命</rb><rt>いのち</rt></ruby>から<ruby><rb>二番</rb><rt>にばん</rt></ruby><ruby><rb>目</rb><rt>め</rt></ruby>"
-      },
-      {
-        "korean": "목숨 다음으로 중요한 것",
-        "original": "<ruby><rb>命</rb><rt>いのち</rt></ruby>から<ruby><rb>二番目</rb><rt>にばんめ</rt></ruby>"
       },
       {
         "korean": "두 판 뒤에 다시 맞붙다.",
@@ -14686,10 +13728,6 @@
     "level": "N5",
     "sentences": [
       {
-        "korean": "이분; 둘로 나눔",
-        "original": "<ruby><rb>二分</rb><rt>にぶん</rt></ruby>"
-      },
-      {
         "korean": "타율 3할 2푼 5리.",
         "original": "<ruby><rb>打率</rb><rt>だりつ</rt></ruby><ruby><rb>三割</rb><rt>さんわり</rt></ruby><ruby><rb>二分</rb><rt>にぶ</rt></ruby><ruby><rb>五</rb><rt>ご</rt></ruby><ruby><rb>厘</rb><rt>りん</rt></ruby>"
       },
@@ -14723,10 +13761,6 @@
         "original": "<ruby><rb>虫歯</rb><rt>むしば</rt></ruby>が<ruby><rb>二本</rb><rt>にほん</rt></ruby>ある"
       },
       {
-        "korean": "충치가 두 개 있다",
-        "original": "<ruby><rb>虫歯</rb><rt>むしば</rt></ruby>が<ruby><rb>二本</rb><rt>にほん</rt></ruby>ある"
-      },
-      {
         "korean": "영화를 연달아 두 편 보다",
         "original": "<ruby><rb>映画</rb><rt>えいが</rt></ruby>を<ruby><rb>続</rb><rt>つづ</rt></ruby>けて<ruby><rb>二本</rb><rt>にほん</rt></ruby><ruby><rb>見</rb><rt>み</rt></ruby>る"
       },
@@ -14743,10 +13777,6 @@
     "pronunciation": "にほんじん",
     "level": "N5",
     "sentences": [
-      {
-        "korean": "일본 사람",
-        "original": "<ruby><rb>日本</rb><rt>にほん</rt></ruby><ruby><rb>人</rb><rt>にほんじん</rt></ruby>"
-      },
       {
         "korean": "일본인은 생선을 즐겨 먹는다",
         "original": "<ruby><rb>日本</rb><rt>にほん</rt></ruby><ruby><rb>人</rb><rt>じん</rt></ruby>は<ruby><rb>魚</rb><rt>さかな</rt></ruby>を<ruby><rb>好</rb><rt>この</rt></ruby>んで<ruby><rb>食</rb><rt>た</rt></ruby>べる"
@@ -14845,10 +13875,6 @@
       {
         "korean": "손바닥만 한 마당; 아주 좁은 마당",
         "original": "<ruby><rb>猫</rb><rt>ねこ</rt></ruby>の<ruby><rb>額</rb><rt>ひたい</rt></ruby>ほどの<ruby><rb>庭</rb><rt>にわ</rt></ruby>"
-      },
-      {
-        "korean": "고양이 이마빼기만 한 뜰",
-        "original": "<ruby><rb>猫</rb><rt>ねこ</rt></ruby>の<ruby><rb>額</rb><rt>ひたい</rt></ruby>ほどの<ruby><rb>庭</rb><rt>にわ</rt></ruby>."
       }
     ],
     "original": "猫"
@@ -14866,10 +13892,6 @@
       {
         "korean": "풀밭을 베개 삼아 자다",
         "original": "<ruby><rb>草</rb><rt>くさ</rt></ruby>を<ruby><rb>枕</rb><rt>まくら</rt></ruby>に<ruby><rb>寝</rb><rt>ね</rt></ruby>る"
-      },
-      {
-        "korean": "풀밭을 베개 삼아 자다",
-        "original": "<ruby><rb>草</rb><rt>くさ</rt></ruby>を<ruby><rb>枕</rb><rt>まくら</rt></ruby>に<ruby><rb>寝</rb><rt>ね</rt></ruby>る."
       },
       {
         "korean": "머리를 동쪽으로 향하고[베개를 동쪽으로 하고] 자다",
@@ -14943,7 +13965,6 @@
     "pronunciation": "の-む",
     "level": "N5",
     "sentences": [
-      { "korean": "술병을 까다.", "original": "<strong>飲む</strong>。" },
       {
         "korean": "(끓이지 않은) 냉수를 마시지 마라.",
         "original": "<ruby><rb>生水</rb><rt>なまみず</rt></ruby>を<ruby><rb>飲</rb><rt>の</rt></ruby>むな"
@@ -15027,10 +14048,6 @@
     "pronunciation": "はいざら",
     "level": "N5",
     "sentences": [
-      {
-        "korean": "재떨이",
-        "original": "<ruby><rb>灰皿</rb><rt>はいざら</rt></ruby>"
-      },
       {
         "korean": "재떨이를 주세요. (식당>주문>추가 주문/요청)",
         "original": "<ruby><rb>灰皿</rb><rt>はいざら</rt></ruby>ください。"
@@ -15280,10 +14297,6 @@
     "pronunciation": "はちじ",
     "level": "N5",
     "sentences": [
-      {
-        "korean": "여덟 시",
-        "original": "<ruby><rb>八時</rb><rt>はちじ</rt></ruby>."
-      },
       {
         "korean": "매일 아침 여덟 시에 집을 나선다",
         "original": "<ruby><rb>毎朝</rb><rt>まいあさ</rt></ruby><ruby><rb>八時</rb><rt>はちじ</rt></ruby>に<ruby><rb>家</rb><rt>いえ</rt></ruby>を<ruby><rb>出</rb><rt>で</rt></ruby>る"
@@ -15606,10 +14619,6 @@
     "level": "N5",
     "sentences": [
       {
-        "korean": "이십 일",
-        "original": "<ruby><rb>二十</rb><rt>にじゅう</rt></ruby><ruby><rb>日</rb><rt>はつか</rt></ruby>"
-      },
-      {
         "korean": "반딧불이는 스무날, 매미는 사흘; 한창때가 짧음의 비유((메뚜기도 유월이 한철이라))",
         "original": "<ruby><rb>蛍</rb><rt>ほたる</rt></ruby><ruby><rb>二十日</rb><rt>はつか</rt></ruby>に<ruby><rb>蟬</rb><rt>せみ</rt></ruby><ruby><rb>三日</rb><rt>みっか</rt></ruby>"
       },
@@ -15725,8 +14734,6 @@
     "pronunciation": "はな-す",
     "level": "N5",
     "sentences": [
-      { "korean": "말이 떨어지다.", "original": "<strong>話す</strong>。" },
-      { "korean": "말을 나누다.", "original": "<strong>話す</strong>。" },
       {
         "korean": "딱딱하고 격식차린 투로 이야기하다.",
         "original": "<ruby><rb>切口上</rb><rt>きりこうじょう</rt></ruby>で<ruby><rb>話</rb><rt>はな</rt></ruby>す"
@@ -15734,10 +14741,6 @@
       {
         "korean": "진담 반 농담 반으로 말하다.",
         "original": "<ruby><rb>冗談半分</rb><rt>じょうだんはんぶん</rt></ruby>に<ruby><rb>話</rb><rt>はな</rt></ruby>す"
-      },
-      {
-        "korean": "반농담[진담 반 농담 반]으로 말하다",
-        "original": "<ruby><rb>冗談</rb><rt>じょうだん</rt></ruby><ruby><rb>半分</rb><rt>はんぶん</rt></ruby>に<ruby><rb>話</rb><rt>はな</rt></ruby>す"
       }
     ],
     "original": "話す"
@@ -15759,10 +14762,6 @@
       {
         "korean": "두 아이의 어머니가 되다",
         "original": "<ruby><rb>二児</rb><rt>にじ</rt></ruby>の<ruby><rb>母</rb><rt>はは</rt></ruby>となる"
-      },
-      {
-        "korean": "두 아이의 어머니가 되다",
-        "original": "<ruby><rb>二児</rb><rt>にじ</rt></ruby>の<ruby><rb>母</rb><rt>はは</rt></ruby>となる."
       },
       {
         "korean": "어렸을 때 어머니와 사별했다",
@@ -15983,10 +14982,6 @@
     "level": "N5",
     "sentences": [
       {
-        "korean": "비행기",
-        "original": "<ruby><rb>飛行</rb><rt>ひこう</rt></ruby><ruby><rb>機</rb><rt>き</rt></ruby>"
-      },
-      {
         "korean": "(가다가) 비행기로 갈아타고 가다",
         "original": "<ruby><rb>飛行</rb><rt>ひこう</rt></ruby><ruby><rb>機</rb><rt>き</rt></ruby>を<ruby><rb>乗</rb><rt>の</rt></ruby>り<ruby><rb>継</rb><rt>つ</rt></ruby>ぐ"
       },
@@ -16070,20 +15065,12 @@
     "level": "N5",
     "sentences": [
       {
-        "korean": "한 사람",
-        "original": "<ruby><rb>一人</rb><rt>ひとり</rt></ruby>"
-      },
-      {
         "korean": "누구 한 사람 없다.",
         "original": "<ruby><rb>誰一人</rb><rt>だれひとり</rt></ruby>いない"
       },
       {
         "korean": "혼자서 마구 지껄여 대다.",
         "original": "<ruby><rb>一人</rb><rt>ひとり</rt></ruby>で<ruby><rb>喋</rb><rt>しゃべ</rt></ruby>り<ruby><rb>捲</rb><rt>まく</rt></ruby>る"
-      },
-      {
-        "korean": "마음 내키는 대로 홀로 하는 여행",
-        "original": "<ruby><rb>気任</rb><rt>きまか</rt></ruby>せな<ruby><rb>一人旅</rb><rt>ひとりたび</rt></ruby>"
       },
       {
         "korean": "마음 내키는 대로 홀로 하는 여행",
@@ -16109,10 +15096,6 @@
       {
         "korean": "숨 돌릴 사이도 없다",
         "original": "<ruby><rb>息</rb><rt>いき</rt></ruby>をつく<ruby><rb>暇</rb><rt>ひま</rt></ruby>もない"
-      },
-      {
-        "korean": "책을 읽을 틈이 없다",
-        "original": "<ruby><rb>本</rb><rt>ほん</rt></ruby>を<ruby><rb>読</rb><rt>よ</rt></ruby>む<ruby><rb>暇</rb><rt>ひま</rt></ruby>がない"
       },
       {
         "korean": "책을 읽을 틈이 없다",
@@ -16156,10 +15139,6 @@
     "pronunciation": "ひゃくてん",
     "level": "N5",
     "sentences": [
-      {
-        "korean": "100점",
-        "original": "<ruby><rb>百点</rb><rt>ひゃくてん</rt></ruby>"
-      },
       {
         "korean": "영어에서 백 점을 맞다",
         "original": "<ruby><rb>英語</rb><rt>えいご</rt></ruby>で<ruby><rb>百点</rb><rt>ひゃくてん</rt></ruby>をもらう."
@@ -16252,10 +15231,6 @@
     "level": "N5",
     "sentences": [
       {
-        "korean": "병원",
-        "original": "<ruby><rb>病院</rb><rt>びょういん</rt></ruby>"
-      },
-      {
         "korean": "시설이 좋지 않은 병원",
         "original": "<ruby><rb>設備</rb><rt>せつび</rt></ruby>の<ruby><rb>悪</rb><rt>わる</rt></ruby>い<ruby><rb>病院</rb><rt>びょういん</rt></ruby>"
       },
@@ -16328,10 +15303,6 @@
       {
         "korean": "때에 결어 번들거리는 옷.",
         "original": "あか<ruby><rb>光</rb><rt>びか</rt></ruby>りの<ruby><rb>服</rb><rt>ふく</rt></ruby>"
-      },
-      {
-        "korean": "때에 절어 번들거리는 옷",
-        "original": "あか<ruby><rb>光</rb><rt>びか</rt></ruby>りの<ruby><rb>服</rb><rt>ふく</rt></ruby>"
       }
     ],
     "original": "服"
@@ -16371,18 +15342,6 @@
     "pronunciation": "ふたり",
     "level": "N5",
     "sentences": [
-      {
-        "korean": "두 사람",
-        "original": "<ruby><rb>二人</rb><rt>ににん·ふたり</rt></ruby>"
-      },
-      {
-        "korean": "두 사람",
-        "original": "<ruby><rb>二人</rb><rt>ふたり</rt></ruby>"
-      },
-      {
-        "korean": "두 사람",
-        "original": "<ruby><rb>二人</rb><rt>ふたり</rt></ruby>"
-      },
       {
         "korean": "서로 소곤거리는 두 사람",
         "original": "<ruby><rb>囁</rb><rt>ささや</rt></ruby>き<ruby><rb>合</rb><rt>あ</rt></ruby>う<ruby><rb>二人</rb><rt>ふたり</rt></ruby>"
@@ -16554,10 +15513,6 @@
     "level": "N5",
     "sentences": [
       {
-        "korean": "공부",
-        "original": "<ruby><rb>勉強</rb><rt>べんきょう</rt></ruby>"
-      },
-      {
         "korean": "첫째도 공부, 둘째도 공부다",
         "original": "<ruby><rb>一</rb><rt>いち</rt></ruby>にも<ruby><rb>勉強</rb><rt>べんきょう</rt></ruby>,<ruby><rb>二</rb><rt>に</rt></ruby>にも<ruby><rb>勉強</rb><rt>べんきょう</rt></ruby>だ."
       },
@@ -16568,10 +15523,6 @@
       {
         "korean": "죽자 사자 하고 공부하다",
         "original": "<ruby><rb>必死</rb><rt>ひっし</rt></ruby>で<ruby><rb>勉強</rb><rt>べんきょう</rt></ruby>する."
-      },
-      {
-        "korean": "죽자 사자[기를 쓰고] 공부하다",
-        "original": "<ruby><rb>必死</rb><rt>ひっし</rt></ruby>で<ruby><rb>勉強</rb><rt>べんきょう</rt></ruby>する"
       }
     ],
     "original": "勉強"
@@ -16582,10 +15533,6 @@
     "pronunciation": "べんり",
     "level": "N5",
     "sentences": [
-      {
-        "korean": "편리.",
-        "original": "<ruby><rb>便利</rb><rt>べんり</rt></ruby>"
-      },
       {
         "korean": "편리하고 맛있는 편의점 도시락",
         "original": "<ruby><rb>便利</rb><rt>べんり</rt></ruby>で<ruby><rb>美味</rb><rt>おい</rt></ruby>しいビニ<ruby><rb>弁</rb><rt>べん</rt></ruby>"
@@ -16699,10 +15646,6 @@
     "level": "N5",
     "sentences": [
       {
-        "korean": "매일 아침",
-        "original": "<ruby><rb>毎朝</rb><rt>まいあさ</rt></ruby>"
-      },
-      {
         "korean": "매일 아침 여섯 시에 일어난다",
         "original": "<ruby><rb>毎朝</rb><rt>まいあさ</rt></ruby><ruby><rb>6時</rb><rt>ろくじ</rt></ruby>に<ruby><rb>起</rb><rt>お</rt></ruby>きる"
       },
@@ -16727,10 +15670,6 @@
     "pronunciation": "まいげつ",
     "level": "N5",
     "sentences": [
-      {
-        "korean": "매월",
-        "original": "<ruby><rb>毎月</rb><rt>まいげつ</rt></ruby>"
-      },
       {
         "korean": "매달 5만 엔 보낸다",
         "original": "<ruby><rb>毎月</rb><rt>まいつき</rt></ruby><ruby><rb>5万</rb><rt>ごまん</rt></ruby><ruby><rb>円</rb><rt>えん</rt></ruby><ruby><rb>送</rb><rt>おく</rt></ruby>る"
@@ -16757,10 +15696,6 @@
     "level": "N5",
     "sentences": [
       {
-        "korean": "매주",
-        "original": "<ruby><rb>毎週</rb><rt>まいしゅう</rt></ruby>"
-      },
-      {
         "korean": "그는 매주 산에 간다",
         "original": "<ruby><rb>彼</rb><rt>かれ</rt></ruby>は<ruby><rb>毎週</rb><rt>まいしゅう</rt></ruby><ruby><rb>山</rb><rt>やま</rt></ruby>に<ruby><rb>登</rb><rt>のぼ</rt></ruby>る."
       },
@@ -16786,20 +15721,8 @@
     "level": "N5",
     "sentences": [
       {
-        "korean": "매일",
-        "original": "<ruby><rb>毎日</rb><rt>まいにち</rt></ruby>"
-      },
-      {
         "korean": "매일 같은 일의 반복이다",
         "original": "<ruby><rb>毎日</rb><rt>まいにち</rt></ruby><ruby><rb>毎日同</rb><rt>まいにちおな</rt></ruby>じ<ruby><rb>事</rb><rt>こと</rt></ruby>の<ruby><rb>繰</rb><rt>く</rt></ruby>り<ruby><rb>返</rb><rt>かえ</rt></ruby>しだ."
-      },
-      {
-        "korean": "매일매일 같은 일의 되풀이다",
-        "original": "<ruby><rb>毎日</rb><rt>まいにち</rt></ruby><ruby><rb>毎日</rb><rt>まいにち</rt></ruby><ruby><rb>同</rb><rt>おな</rt></ruby>じ<ruby><rb>事</rb><rt>こと</rt></ruby>の<ruby><rb>繰</rb><rt>く</rt></ruby>り<ruby><rb>返</rb><rt>かえ</rt></ruby>しだ"
-      },
-      {
-        "korean": "매일매일 똑같은 일의 반복[연속]이다",
-        "original": "<ruby><rb>毎日</rb><rt>まいにち</rt></ruby><ruby><rb>毎日</rb><rt>まいにち</rt></ruby><ruby><rb>同</rb><rt>おな</rt></ruby>じ<ruby><rb>事</rb><rt>こと</rt></ruby>の<ruby><rb>繰</rb><rt>く</rt></ruby>り<ruby><rb>返</rb><rt>かえ</rt></ruby>しだ"
       },
       {
         "korean": "매일매일을 고양이를 벗으로 지내다",
@@ -16814,10 +15737,6 @@
     "pronunciation": "まいねん",
     "level": "N5",
     "sentences": [
-      {
-        "korean": "매년",
-        "original": "<ruby><rb>毎年</rb><rt>まいねん</rt></ruby>"
-      },
       {
         "korean": "매년 수회[몇 번] 외국에 간다.",
         "original": "<ruby><rb>毎年</rb><rt>まいねん</rt></ruby><ruby><rb>数回</rb><rt>すうかい</rt></ruby><ruby><rb>外国</rb><rt>がいこく</rt></ruby>へ<ruby><rb>行</rb><rt>い</rt></ruby>く"
@@ -16843,14 +15762,6 @@
     "pronunciation": "まいばん",
     "level": "N5",
     "sentences": [
-      {
-        "korean": "매일 밤; 밤마다.",
-        "original": "<ruby><rb>毎晩</rb><rt>まいばん</rt></ruby>"
-      },
-      {
-        "korean": "매일 밤",
-        "original": "<ruby><rb>毎晩</rb><rt>まいばん</rt></ruby>"
-      },
       {
         "korean": "매일 밤 악몽을 꾼다",
         "original": "<ruby><rb>毎晩</rb><rt>まいばん</rt></ruby><ruby><rb>悪夢</rb><rt>あくむ</rt></ruby>を<ruby><rb>見</rb><rt>み</rt></ruby>る"
@@ -17170,7 +16081,6 @@
     "pronunciation": "みが-く",
     "level": "N5",
     "sentences": [
-      { "korean": "도야를 하다.", "original": "<strong>磨く</strong>。" },
       {
         "korean": "닦으면 닦을수록 광이[윤이] 난다",
         "original": "<ruby><rb>磨</rb><rt>みが</rt></ruby>けば<ruby><rb>磨</rb><rt>みが</rt></ruby>くほど<ruby><rb>光</rb><rt>ひか</rt></ruby>る[つやが<ruby><rb>出</rb><rt>で</rt></ruby>る]."
@@ -17462,10 +16372,6 @@
     "level": "N5",
     "sentences": [
       {
-        "korean": "여러분",
-        "original": "<ruby><rb>皆</rb><rt>みな</rt></ruby>さん"
-      },
-      {
         "korean": "여러분, 새해 복 많이 받으세요!",
         "original": "<ruby><rb>皆</rb><rt>みな</rt></ruby>さん、<ruby><rb>良</rb><rt>よ</rt></ruby>いお<ruby><rb>年</rb><rt>とし</rt></ruby>を!"
       },
@@ -17694,10 +16600,6 @@
     "level": "N5",
     "sentences": [
       {
-        "korean": "안경",
-        "original": "<ruby><rb>眼鏡</rb><rt>がんきょう·めがね</rt></ruby>"
-      },
-      {
         "korean": "윗사람의 눈에 들다; 좋다고 인정받다",
         "original": "お<ruby><rb>眼鏡</rb><rt>めがね</rt></ruby>に<ruby><rb>適</rb><rt>かな</rt></ruby>う"
       },
@@ -17722,9 +16624,6 @@
     "pronunciation": "もういちど",
     "level": "N5",
     "sentences": [
-      { "korean": "다시 한 번.", "original": "もう一度。" },
-      { "korean": "One more time?", "original": "もう一度？" },
-      { "korean": "Again?", "original": "もう一度？" },
       {
         "korean": "뭐, 다시 한번 말해 봐요",
         "original": "<ruby><rb>何</rb><rt>なに</rt></ruby>,もう<ruby><rb>一度言</rb><rt>いちどい</rt></ruby>ってごらん"
@@ -17742,10 +16641,6 @@
     "pronunciation": "もくようび",
     "level": "N5",
     "sentences": [
-      {
-        "korean": "목요일.",
-        "original": "<ruby><rb>木曜</rb><rt>もくよう</rt></ruby><ruby><rb>日</rb><rt>び</rt></ruby>"
-      },
       {
         "korean": "이번 주 목요일에 수학 시험이 있다",
         "original": "<ruby><rb>今週</rb><rt>こんしゅう</rt></ruby>の<ruby><rb>木曜</rb><rt>もくよう</rt></ruby><ruby><rb>日</rb><rt>び</rt></ruby>に<ruby><rb>数学</rb><rt>すうがく</rt></ruby>のテストがある"
@@ -17771,10 +16666,6 @@
     "pronunciation": "もしもし",
     "level": "N5",
     "sentences": [
-      {
-        "korean": "여보세요? (전화>일반 전화통화>전화를 받을 때)",
-        "original": "もしもし。"
-      },
       {
         "korean": "여보세요, 전화 바꿨습니다",
         "original": "もしもし、お<ruby><rb>電話</rb><rt>でんわ</rt></ruby><ruby><rb>替</rb><rt>か</rt></ruby>わりました"
@@ -17921,10 +16812,6 @@
     "level": "N5",
     "sentences": [
       {
-        "korean": "문제.",
-        "original": "<ruby><rb>問題</rb><rt>もんだい</rt></ruby>"
-      },
-      {
         "korean": "A 문제보다 B의 문제가 선행된다",
         "original": "A(エー)の<ruby><rb>問題</rb><rt>もんだい</rt></ruby>よりB(ビー)の<ruby><rb>問題</rb><rt>もんだい</rt></ruby>が<ruby><rb>先行</rb><rt>せんこう</rt></ruby>する."
       },
@@ -17953,22 +16840,6 @@
     "level": "N5",
     "sentences": [
       {
-        "korean": "채소 가게[장수]",
-        "original": "<ruby><rb>八百</rb><rt>やお</rt></ruby><ruby><rb>屋</rb><rt>や</rt></ruby>"
-      },
-      {
-        "korean": "채소 가게",
-        "original": "<ruby><rb>八百屋</rb><rt>やおや</rt></ruby>"
-      },
-      {
-        "korean": "남새 상점",
-        "original": "<ruby><rb>八百屋</rb><rt>やおや</rt></ruby>."
-      },
-      {
-        "korean": "채소 가게",
-        "original": "<ruby><rb>八百屋</rb><rt>やおや</rt></ruby>"
-      },
-      {
         "korean": "야채 장수가 (물건 사라고) 외치는 소리",
         "original": "<ruby><rb>八百屋</rb><rt>やおや</rt></ruby>の<ruby><rb>売</rb><rt>う</rt></ruby>り<ruby><rb>声</rb><rt>ごえ</rt></ruby>"
       }
@@ -17981,10 +16852,6 @@
     "pronunciation": "やさい",
     "level": "N5",
     "sentences": [
-      {
-        "korean": "야채.",
-        "original": "<ruby><rb>野菜</rb><rt>やさい</rt></ruby>"
-      },
       {
         "korean": "야채를 꽃 모양으로 자르다.",
         "original": "<ruby><rb>野菜</rb><rt>やさい</rt></ruby>を<ruby><rb>花形</rb><rt>はながた</rt></ruby>に<ruby><rb>切</rb><rt>き</rt></ruby>る"
@@ -18114,10 +16981,6 @@
         "original": "<ruby><rb>山</rb><rt>やま</rt></ruby>が<ruby><rb>好</rb><rt>す</rt></ruby>きで<ruby><rb>山</rb><rt>やま</rt></ruby>に<ruby><rb>登</rb><rt>のぼ</rt></ruby>る"
       },
       {
-        "korean": "산이 좋아 산에 오른다",
-        "original": "<ruby><rb>山</rb><rt>やま</rt></ruby>が<ruby><rb>好</rb><rt>す</rt></ruby>きで<ruby><rb>山</rb><rt>やま</rt></ruby>に<ruby><rb>登</rb><rt>のぼ</rt></ruby>る"
-      },
-      {
         "korean": "산불로 산림이 잿더미로 변하다",
         "original": "<ruby><rb>山</rb><rt>やま</rt></ruby><ruby><rb>火事</rb><rt>かじ</rt></ruby>で<ruby><rb>山林</rb><rt>さんりん</rt></ruby>が<ruby><rb>灰</rb><rt>はい</rt></ruby>の<ruby><rb>山</rb><rt>やま</rt></ruby>となる"
       },
@@ -18134,10 +16997,6 @@
     "pronunciation": "ゆうがた",
     "level": "N5",
     "sentences": [
-      {
-        "korean": "저녁나절",
-        "original": "<ruby><rb>夕方</rb><rt>ゆうがた</rt></ruby>"
-      },
       {
         "korean": "으스스 추워 보이는 (스산한) 겨울 저녁",
         "original": "<ruby><rb>寒々</rb><rt>さむざむ</rt></ruby>しい<ruby><rb>冬</rb><rt>ふゆ</rt></ruby>の<ruby><rb>夕方</rb><rt>ゆうがた</rt></ruby>"
@@ -18163,10 +17022,6 @@
     "pronunciation": "ゆうはん",
     "level": "N5",
     "sentences": [
-      {
-        "korean": "저녁 식사",
-        "original": "<ruby><rb>夕飯</rb><rt>ゆうはん</rt></ruby>"
-      },
       {
         "korean": "볼일을[셈을, 저녁 식사를] 끝내다",
         "original": "<ruby><rb>用事</rb><rt>ようじ</rt></ruby>[<ruby><rb>勘定</rb><rt>かんじょう</rt></ruby>, <ruby><rb>夕飯</rb><rt>ゆうはん</rt></ruby>]を<ruby><rb>済</rb><rt>す</rt></ruby>ます"
@@ -18221,7 +17076,6 @@
     "pronunciation": "ゆっくり",
     "level": "N5",
     "sentences": [
-      { "korean": "천천히", "original": "ゆっくり。" },
       {
         "korean": "충분히 세 사람 앉을 수 있다",
         "original": "ゆっくり<ruby><rb>三人</rb><rt>さんにん</rt></ruby><ruby><rb>座</rb><rt>すわ</rt></ruby>れる"
@@ -18277,10 +17131,6 @@
     "level": "N5",
     "sentences": [
       {
-        "korean": "팔일; 초여드레",
-        "original": "<ruby><rb>八日</rb><rt>ようか</rt></ruby>"
-      },
-      {
         "korean": "선발대는 8일 미명에 출발한다",
         "original": "<ruby><rb>先発隊</rb><rt>せんぱつたい</rt></ruby>は<ruby><rb>八日</rb><rt>ようか</rt></ruby><ruby><rb>未明</rb><rt>みめい</rt></ruby>に<ruby><rb>出発</rb><rt>しゅっぱつ</rt></ruby>する."
       },
@@ -18308,10 +17158,6 @@
       {
         "korean": "맞추고서 찾아가지 않은 양복",
         "original": "<ruby><rb>注文</rb><rt>ちゅうもん</rt></ruby><ruby><rb>流</rb><rt>なが</rt></ruby>れの<ruby><rb>洋服</rb><rt>ようふく</rt></ruby>"
-      },
-      {
-        "korean": "맞추고 찾아가지 않은 양복.",
-        "original": "<ruby><rb>注文流</rb><rt>ちゅうもんなが</rt></ruby>れの<ruby><rb>洋服</rb><rt>ようふく</rt></ruby>"
       },
       {
         "korean": "양복을 한 벌 맞추다",
@@ -18468,14 +17314,6 @@
     "level": "N5",
     "sentences": [
       {
-        "korean": "4인.",
-        "original": "<ruby><rb>四</rb><rt>よ</rt></ruby><ruby><rb>人</rb><rt>にん</rt></ruby>"
-      },
-      {
-        "korean": "네 사람",
-        "original": "<ruby><rb>四人</rb><rt>よにん</rt></ruby>"
-      },
-      {
         "korean": "네 사람씩 조가 되다",
         "original": "<ruby><rb>四人</rb><rt>よにん</rt></ruby>ずつ<ruby><rb>組</rb><rt>くみ</rt></ruby>になる"
       },
@@ -18496,10 +17334,6 @@
     "pronunciation": "よねん",
     "level": "N5",
     "sentences": [
-      {
-        "korean": "4년",
-        "original": "<ruby><rb>四</rb><rt>よ</rt></ruby><ruby><rb>年</rb><rt>ねん</rt></ruby>"
-      },
       {
         "korean": "이국땅에서 4년째의 설[신년]을 맞다.",
         "original": "<ruby><rb>異境</rb><rt>いきょう</rt></ruby>で<ruby><rb>四年目</rb><rt>よねんめ</rt></ruby>の<ruby><rb>正月</rb><rt>しょうがつ</rt></ruby>を<ruby><rb>迎</rb><rt>むか</rt></ruby>える"
@@ -18532,14 +17366,6 @@
       {
         "korean": "폭풍 같은 감동을 불러일으키다",
         "original": "<ruby><rb>感動</rb><rt>かんどう</rt></ruby>の<ruby><rb>嵐</rb><rt>あらし</rt></ruby>を<ruby><rb>呼</rb><rt>よ</rt></ruby>ぶ"
-      },
-      {
-        "korean": "폭풍 같은 감동을 불러일으키다",
-        "original": "<ruby><rb>感動</rb><rt>かんどう</rt></ruby>の<ruby><rb>嵐</rb><rt>あらし</rt></ruby>を<ruby><rb>呼</rb><rt>よ</rt></ruby>ぶ"
-      },
-      {
-        "korean": "폭풍 같은 감동을 불러일으키다",
-        "original": "<ruby><rb>感動</rb><rt>かんどう</rt></ruby>の<ruby><rb>嵐</rb><rt>あらし</rt></ruby>を<ruby><rb>呼</rb><rt>よ</rt></ruby>ぶ."
       },
       {
         "korean": "소금은 습기를 끈다[습기가 차게 한다]",
@@ -18627,10 +17453,6 @@
       {
         "korean": "이 풀은 점성이 적다",
         "original": "この<ruby><rb>糊</rb><rt>のり</rt></ruby>は<ruby><rb>腰</rb><rt>こし</rt></ruby>が<ruby><rb>弱</rb><rt>よわ</rt></ruby>い"
-      },
-      {
-        "korean": "이 풀은 찰기가 없다",
-        "original": "この<ruby><rb>糊</rb><rt>のり</rt></ruby>は<ruby><rb>腰</rb><rt>こし</rt></ruby>が<ruby><rb>弱</rb><rt>よわ</rt></ruby>い."
       }
     ],
     "original": "弱い"
@@ -18648,10 +17470,6 @@
       {
         "korean": "I took the elevator to the fourth floor.",
         "original": "私は四階までエレベーターで行った。"
-      },
-      {
-        "korean": "I took the lift to the third floor.",
-        "original": "私は四階までエレベーターで行った。"
       }
     ],
     "original": "四階"
@@ -18662,14 +17480,6 @@
     "pronunciation": "よんかい",
     "level": "N5",
     "sentences": [
-      {
-        "korean": "4회; 네 번",
-        "original": "<ruby><rb>四</rb><rt>よん</rt></ruby><ruby><rb>回</rb><rt>かい</rt></ruby>"
-      },
-      {
-        "korean": "4회; 네 번",
-        "original": "<ruby><rb>四回</rb><rt>よんかい</rt></ruby>"
-      },
       {
         "korean": "4회전 점프를 성공시킨 선수",
         "original": "<ruby><rb>四</rb><rt>よん</rt></ruby><ruby><rb>回転</rb><rt>かいてん</rt></ruby>ジャンプを<ruby><rb>決</rb><rt>き</rt></ruby>めた<ruby><rb>選手</rb><rt>せんしゅ</rt></ruby>"
@@ -18731,10 +17541,6 @@
     "level": "N5",
     "sentences": [
       {
-        "korean": "4배.",
-        "original": "<ruby><rb>四</rb><rt>よん</rt></ruby><ruby><rb>倍</rb><rt>ばい</rt></ruby>"
-      },
-      {
         "korean": "세계 유수의 위스키 브랜드인 시바스리갈의 일본에서의 매상고가 작년의 4배 이상의 페이스로 신장하고 있다.",
         "original": "<ruby><rb>世界</rb><rt>せかい</rt></ruby><ruby><rb>有数</rb><rt>ゆうすう</rt></ruby>のウイスキー・ブランドシーバス・リーガルの<ruby><rb>日本</rb><rt>にほん</rt></ruby>での<ruby><rb>売り上</rb><rt>うりあ</rt></ruby>げが，<ruby><rb>昨年</rb><rt>さくねん</rt></ruby>の<ruby><rb>四</rb><rt>よん</rt></ruby><ruby><rb>倍</rb><rt>ばい</rt></ruby><ruby><rb>以上</rb><rt>いじょう</rt></ruby>のペースで<ruby><rb>伸</rb><rt>の</rt></ruby>びている"
       },
@@ -18760,16 +17566,8 @@
     "level": "N5",
     "sentences": [
       {
-        "korean": "4번",
-        "original": "<ruby><rb>四</rb><rt>よん</rt></ruby><ruby><rb>番</rb><rt>ばん</rt></ruby>"
-      },
-      {
         "korean": "4번 타자를 삼진으로[범타로] 아웃시키다[잡다]",
         "original": "<ruby><rb>四番</rb><rt>よばん</rt></ruby><ruby><rb>打者</rb><rt>だしゃ</rt></ruby>を<ruby><rb>三振</rb><rt>さんしん</rt></ruby>[<ruby><rb>凡打</rb><rt>ぼんだ</rt></ruby>]に<ruby><rb>打</rb><rt>う</rt></ruby>ち<ruby><rb>取</rb><rt>と</rt></ruby>る"
-      },
-      {
-        "korean": "4번 타자를 삼루수 라인 드라이브로 아웃시켰다",
-        "original": "<ruby><rb>四番</rb><rt>よんばん</rt></ruby><ruby><rb>打者</rb><rt>だしゃ</rt></ruby>を<ruby><rb>三直</rb><rt>さんちょく</rt></ruby>に<ruby><rb>仕留</rb><rt>しと</rt></ruby>めた"
       },
       {
         "korean": "4번 타자를 삼루수 라인 드라이브로 아웃시켰다",
@@ -18789,10 +17587,6 @@
     "level": "N5",
     "sentences": [
       {
-        "korean": "네 마리",
-        "original": "<ruby><rb>四匹</rb><rt>よんびき</rt></ruby>"
-      },
-      {
         "korean": "Her cat had another four kittens.",
         "original": "彼女の猫、また四匹も産んだんだ。"
       }
@@ -18808,10 +17602,6 @@
       {
         "korean": "사분오열의 상태",
         "original": "<ruby><rb>四分</rb><rt>しぶん</rt></ruby><ruby><rb>五裂</rb><rt>しぶんごれつ</rt></ruby>の<ruby><rb>状態</rb><rt>じょうたい</rt></ruby>"
-      },
-      {
-        "korean": "사분오열의 상태.",
-        "original": "<ruby><rb>四分五裂</rb><rt>しぶんごれつ</rt></ruby>の<ruby><rb>状態</rb><rt>じょうたい</rt></ruby>"
       },
       {
         "korean": "정당이 사분오열하다",
@@ -18855,10 +17645,6 @@
     "level": "N5",
     "sentences": [
       {
-        "korean": "넉 장",
-        "original": "<ruby><rb>四枚</rb><rt>よんまい</rt></ruby>"
-      },
-      {
         "korean": "내력을 알 길이 없는 인물이 들어 있는 다게레오타이프 사진 넉 장.",
         "original": "<ruby><rb>素性</rb><rt>すじょう</rt></ruby>を<ruby><rb>知</rb><rt>し</rt></ruby>る<ruby><rb>手</rb><rt>て</rt></ruby>がかりのない<ruby><rb>人物</rb><rt>じんぶつ</rt></ruby>が<ruby><rb>納</rb><rt>おさ</rt></ruby>まったダゲレオタイプの<ruby><rb>写真</rb><rt>しゃしん</rt></ruby>が<ruby><rb>四</rb><rt>よん</rt></ruby><ruby><rb>枚</rb><rt>まい</rt></ruby>"
       },
@@ -18875,10 +17661,6 @@
     "pronunciation": "らいげつ",
     "level": "N5",
     "sentences": [
-      {
-        "korean": "내월",
-        "original": "<ruby><rb>来月</rb><rt>らいげつ</rt></ruby>"
-      },
       {
         "korean": "다음 달 중순에 결론이 나온다",
         "original": "<ruby><rb>来月</rb><rt>らいげつ</rt></ruby><ruby><rb>中旬</rb><rt>ちゅうじゅん</rt></ruby>に<ruby><rb>結論</rb><rt>けつろん</rt></ruby>が<ruby><rb>出</rb><rt>で</rt></ruby>る"
@@ -18905,10 +17687,6 @@
     "level": "N5",
     "sentences": [
       {
-        "korean": "내주",
-        "original": "<ruby><rb>来週</rb><rt>らいしゅう</rt></ruby>"
-      },
-      {
         "korean": "다음 주에 할게요. (편의시설>부동산>계약)",
         "original": "<ruby><rb>来週</rb><rt>らいしゅう</rt></ruby>、します。"
       },
@@ -18933,10 +17711,6 @@
     "pronunciation": "らいねん",
     "level": "N5",
     "sentences": [
-      {
-        "korean": "내년.",
-        "original": "<ruby><rb>来年</rb><rt>らいねん</rt></ruby>"
-      },
       {
         "korean": "내년에는 스무 살이 된다",
         "original": "<ruby><rb>来年</rb><rt>らいねん</rt></ruby>は<ruby><rb>二十</rb><rt>はたち</rt></ruby>になる"
@@ -18963,14 +17737,6 @@
     "level": "N5",
     "sentences": [
       {
-        "korean": "유학생",
-        "original": "<ruby><rb>留学</rb><rt>りゅうがく</rt></ruby><ruby><rb>生</rb><rt>せい</rt></ruby>"
-      },
-      {
-        "korean": "유학생",
-        "original": "<ruby><rb>留学</rb><rt>りゅうがく</rt></ruby><ruby><rb>生</rb><rt>せい</rt></ruby>"
-      },
-      {
         "korean": "아시아 제국에서 유학생이 오다",
         "original": "アジア<ruby><rb>諸国</rb><rt>しょこく</rt></ruby>から<ruby><rb>留学生</rb><rt>りゅうがくせい</rt></ruby>が<ruby><rb>来</rb><rt>く</rt></ruby>る."
       },
@@ -18995,10 +17761,6 @@
     "pronunciation": "りょうり",
     "level": "N5",
     "sentences": [
-      {
-        "korean": "요리",
-        "original": "<ruby><rb>料理</rb><rt>りょうり</rt></ruby>"
-      },
       {
         "korean": "말린 상어 지느러미 요리를 중심으로 한 정통 중국요리",
         "original": "<ruby><rb>鱶鰭</rb><rt>ふかひれ</rt></ruby><ruby><rb>料理</rb><rt>りょうり</rt></ruby>を<ruby><rb>中心</rb><rt>ちゅうしん</rt></ruby>とした<ruby><rb>本格</rb><rt>ほんかく</rt></ruby><ruby><rb>中華</rb><rt>ちゅうか</rt></ruby><ruby><rb>料理</rb><rt>りょうり</rt></ruby>"
@@ -19067,10 +17829,6 @@
     "level": "N5",
     "sentences": [
       {
-        "korean": "6개월.",
-        "original": "<ruby><rb>六</rb><rt>む</rt></ruby><ruby><rb>月</rb><rt>つき</rt></ruby>"
-      },
-      {
         "korean": "6월 상순에 베이스캠프에 들어가 활동을 진행시켰다.",
         "original": "<ruby><rb>六</rb><rt>ろく</rt></ruby><ruby><rb>月</rb><rt>がつ</rt></ruby><ruby><rb>上旬</rb><rt>じょうじゅん</rt></ruby>にベース・キャンプ<ruby><rb>入</rb><rt>い</rt></ruby>りし，<ruby><rb>活動</rb><rt>かつどう</rt></ruby>を<ruby><rb>進</rb><rt>すす</rt></ruby>めた"
       },
@@ -19096,16 +17854,8 @@
     "level": "N5",
     "sentences": [
       {
-        "korean": "여섯 시",
-        "original": "<ruby><rb>六時</rb><rt>ろくじ</rt></ruby>"
-      },
-      {
         "korean": "6시 개장 7시 상연",
         "original": "<ruby><rb>六時</rb><rt>ろくじ</rt></ruby><ruby><rb>開場</rb><rt>かいじょう</rt></ruby>,<ruby><rb>七時</rb><rt>しちじ</rt></ruby><ruby><rb>開演</rb><rt>かいえん</rt></ruby>"
-      },
-      {
-        "korean": "6시 개장, 7시 상연 개시.",
-        "original": "<ruby><rb>六時</rb><rt>ろくじ</rt></ruby><ruby><rb>開場</rb><rt>かいじょう</rt></ruby>、<ruby><rb>七時</rb><rt>しちじ</rt></ruby><ruby><rb>開演</rb><rt>かいえん</rt></ruby>"
       },
       {
         "korean": "하루 여섯 시간의 수업.",
@@ -19153,14 +17903,6 @@
     "pronunciation": "ろくねん",
     "level": "N5",
     "sentences": [
-      {
-        "korean": "여섯 해",
-        "original": "<ruby><rb>六</rb><rt>む</rt></ruby><ruby><rb>年</rb><rt>とせ</rt></ruby>"
-      },
-      {
-        "korean": "여섯 해",
-        "original": "<ruby><rb>六</rb><rt>ろく</rt></ruby><ruby><rb>年</rb><rt>ねん</rt></ruby>"
-      },
       {
         "korean": "교정에 모여 있던 6학년 학생들 위로 축구 골대가 넘어졌다.",
         "original": "<ruby><rb>校庭</rb><rt>こうてい</rt></ruby>に<ruby><rb>集</rb><rt>あつ</rt></ruby>まっていた<ruby><rb>六</rb><rt>ろく</rt></ruby><ruby><rb>年</rb><rt>ねん</rt></ruby>の<ruby><rb>児童</rb><rt>じどう</rt></ruby>の<ruby><rb>上</rb><rt>うえ</rt></ruby>にサッカーのゴールポストが<ruby><rb>倒</rb><rt>たお</rt></ruby>れた"
@@ -19312,12 +18054,7 @@
     "koreans": ["여섯 잔"],
     "pronunciation": "ろっぱい",
     "level": "N5",
-    "sentences": [
-      {
-        "korean": "여섯 잔",
-        "original": "<ruby><rb>六杯</rb><rt>ろっぱい</rt></ruby>"
-      }
-    ],
+    "sentences": [],
     "original": "六杯"
   },
   {
@@ -19514,7 +18251,6 @@
     "pronunciation": "エレベーター",
     "level": "N5",
     "sentences": [
-      { "korean": "승강기", "original": "エレベーター" },
       {
         "korean": "각 층마다 서는 엘리베이터",
         "original": "<ruby><rb>各階</rb><rt>かくかい</rt></ruby><ruby><rb>止</rb><rt>ど</rt></ruby>まりのエレベーター"
@@ -20564,8 +19300,6 @@
     "pronunciation": "ボールペン",
     "level": "N5",
     "sentences": [
-      { "korean": "볼펜", "original": "ボールペン" },
-      { "korean": "볼펜", "original": "ボールペン" },
       {
         "korean": "볼펜으로 쓰다.",
         "original": "ボール・ペンで<ruby><rb>書</rb><rt>か</rt></ruby>く"
@@ -20587,7 +19321,6 @@
     "pronunciation": "ポケット",
     "level": "N5",
     "sentences": [
-      { "korean": "호주머니", "original": "ポケット。" },
       { "korean": "포켓 사이즈.", "original": "ポケットサイズ" },
       { "korean": "안주머니", "original": "うちポケット" },
       {
