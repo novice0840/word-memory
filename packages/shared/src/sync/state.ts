@@ -8,17 +8,16 @@ const SYNC_KEY = "sync";
 
 interface SyncState {
   userId: string;
-  /** 서버에서 마지막으로 받은 버전 */
-  version: number;
   /** "N5:12" → 바뀐 값과 이 기기의 시각 */
   words: Record<string, { memorized: boolean; at: number }>;
   /** 급수 → 보던 단어와 이 기기의 시각 */
   positions: Record<string, { id: number; at: number }>;
 }
 
-export interface SyncResponse {
-  version: number;
-  words: { level: string; id: number; memorized: boolean }[];
+/** 서버에 저장된 진도 전체 */
+export interface ServerProgress {
+  /** 급수 → 외운 단어 */
+  words: Record<string, number[]>;
   /** 오래된 것부터 온다 */
   positions: { level: string; id: number }[];
 }
@@ -59,7 +58,7 @@ export const linkUser = (userId: string, levels: LevelSummary[]) => {
   const prev = readSyncState();
   if (prev?.userId === userId) return;
 
-  const state: SyncState = { userId, version: 0, words: {}, positions: {} };
+  const state: SyncState = { userId, words: {}, positions: {} };
   if (prev) {
     // 다른 회원이 쓰던 기기다. 그 회원의 진도가 섞이지 않게 비우고 서버에서 받는다
     levels.forEach(({ id }) => localStorage.removeItem(id));
@@ -83,12 +82,14 @@ export const unlinkUser = () => {
   localStorage.removeItem(SYNC_KEY);
 };
 
-export const createRequest = ({ version, words, positions }: SyncState) => {
+export const hasChanges = ({ words, positions }: SyncState) =>
+  Object.keys(words).length + Object.keys(positions).length > 0;
+
+export const createRequest = ({ words, positions }: SyncState) => {
   const now = Date.now();
   // 시계가 뒤로 맞춰졌으면 음수가 될 수 있다
   const age = (at: number) => Math.max(0, now - at);
   return {
-    since: version,
     words: Object.entries(words).map(([key, { memorized, at }]) => {
       const [level, id] = key.split(":");
       return { level, id: Number(id), memorized, age: age(at) };
@@ -101,18 +102,11 @@ export const createRequest = ({ version, words, positions }: SyncState) => {
   };
 };
 
-/**
- * 서버의 변경을 이 기기에 반영한다. sent는 요청을 만들 때의 상태다.
- * 마지막으로 본 급수가 다른 기기에서 바뀌었으면 그 급수를 돌려준다.
- */
-export const applyResponse = (
-  sent: SyncState,
-  response: SyncResponse,
-  levels: LevelSummary[]
-): LevelSummary | null => {
+/** 저장된 변경을 보낼 목록에서 뺀다. sent는 요청을 만들 때의 상태다 */
+export const clearSent = (sent: SyncState) => {
   const state = readSyncState();
   // 응답을 기다리는 동안 다른 탭에서 계정이 바뀌었다
-  if (state?.userId !== sent.userId) return null;
+  if (state?.userId !== sent.userId) return;
 
   // 기다리는 동안 다시 바꾼 것은 남겨 두고 다음에 보낸다
   for (const [key, { at }] of Object.entries(sent.words)) {
@@ -121,27 +115,40 @@ export const applyResponse = (
   for (const [level, { at }] of Object.entries(sent.positions)) {
     if (state.positions[level]?.at === at) delete state.positions[level];
   }
-  state.version = response.version;
+  writeSyncState(state);
+};
+
+/**
+ * 이 기기의 진도를 서버의 진도로 바꾼다. 아직 보내지 못한 변경은 그대로 둔다.
+ * 마지막으로 본 급수가 다른 기기에서 바뀌었으면 그 급수를 돌려준다.
+ */
+export const applyServerProgress = (
+  userId: string,
+  { words, positions }: ServerProgress,
+  levels: LevelSummary[]
+): LevelSummary | null => {
+  const state = readSyncState();
+  // 응답을 기다리는 동안 다른 탭에서 계정이 바뀌었다
+  if (state?.userId !== userId) return null;
 
   let lastLevel: LevelSummary | null = null;
   for (const level of levels) {
     const progress = readProgress(level);
-    const memorized = new Set(progress.memoryList);
-    for (const word of response.words) {
-      if (word.level !== level.id || state.words[`${level.id}:${word.id}`]) continue;
-      if (word.memorized) memorized.add(word.id);
-      else memorized.delete(word.id);
-    }
-    const position = response.positions.find((p) => p.level === level.id);
+    const saved = new Set(words[level.id]);
+    const isMemorized = (id: number) =>
+      state.words[`${level.id}:${id}`]?.memorized ?? saved.has(id);
+    // 이 기기에만 있는 단어는 아직 보내지 못한 것만 남는다
+    const memoryList = [...new Set([...progress.memoryList, ...saved])].filter(isMemorized);
+
+    const position = positions.find((p) => p.level === level.id);
     const curIndex =
       position && !state.positions[level.id] ? position.id : progress.curIndex;
 
-    const next = normalizeProgress({ memoryList: [...memorized], curIndex }, level.total);
+    const next = normalizeProgress({ memoryList, curIndex }, level.total);
     if (JSON.stringify(next) !== JSON.stringify(progress)) setLocalStorage(level.id, next);
-    if (next.curIndex !== progress.curIndex && response.positions.at(-1) === position) {
+    if (next.curIndex !== progress.curIndex && positions.at(-1) === position) {
       lastLevel = level;
     }
   }
-  writeSyncState(state);
   return lastLevel;
 };

@@ -3,6 +3,7 @@ import assert from "node:assert/strict";
 import type { AddressInfo } from "node:net";
 import { after, before, beforeEach, test } from "node:test";
 import type { NestExpressApplication } from "@nestjs/platform-express";
+import type { RowDataPacket } from "mysql2";
 import { createApp } from "../src/app.js";
 import { Google } from "../src/auth/google.js";
 import { Database } from "../src/database.js";
@@ -63,35 +64,32 @@ const login = async (account: string) => {
 };
 
 interface Changes {
-  since?: number;
   words?: { level: string; id: number; memorized: boolean; age: number }[];
   positions?: { level: string; id: number; age: number }[];
 }
-interface Synced {
-  version: number;
-  words: { level: string; id: number; memorized: boolean }[];
+interface Loaded {
+  words: Record<string, number[]>;
   positions: { level: string; id: number }[];
 }
 const getUserId = async (cookie: string) => {
   const response = await call("/me", { headers: { cookie } });
   return ((await response.json()) as { userId: string | null }).userId;
 };
-const post = (cookie: string, body: unknown) =>
-  call("/progress/sync", {
+const post = (cookie: string, body: unknown, path = "/progress") =>
+  call(path, {
     method: "POST",
     headers: { cookie, "content-type": "application/json" },
     body: JSON.stringify(body),
   });
-const sync = async (cookie: string, changes: Changes = {}) => {
-  const response = await post(cookie, {
-    language: "japanese",
-    since: 0,
-    words: [],
-    positions: [],
-    ...changes,
-  });
+const base = { language: "japanese", words: [], positions: [] };
+const save = async (cookie: string, changes: Changes) => {
+  const response = await post(cookie, { ...base, ...changes });
+  assert.equal(response.status, 204);
+};
+const load = async (cookie: string) => {
+  const response = await call("/progress?language=japanese", { headers: { cookie } });
   assert.equal(response.status, 200);
-  return (await response.json()) as Synced;
+  return (await response.json()) as Loaded;
 };
 const word = (id: number, memorized = true, age = 0) => ({ level: "N5", id, memorized, age });
 
@@ -142,53 +140,97 @@ test("다른 사이트에서 보낸 변경 요청은 쿠키가 있어도 거절�
 
 test("두 기기에서 따로 외운 단어가 모두 남는다", async () => {
   const [phone, pc] = [await login("kim"), await login("kim")];
-  const first = await sync(phone, { words: [word(1), word(2)] });
-  const second = await sync(pc, { words: [word(3)] });
-  assert.deepEqual(second.words.map(({ id }) => id), [1, 2, 3]);
-  // 휴대폰은 모르는 것만 받는다
-  const third = await sync(phone, { since: first.version });
-  assert.deepEqual(third.words, [{ level: "N5", id: 3, memorized: true }]);
+  await save(phone, { words: [word(1), word(2)] });
+  await save(pc, { words: [word(3), { ...word(4), level: "N1" }] });
+  for (const cookie of [phone, pc]) {
+    assert.deepEqual((await load(cookie)).words, { N1: [4], N5: [1, 2, 3] });
+  }
 });
 
 test("늦게 도착해도 나중에 바꾼 쪽을 따른다", async () => {
   const cookie = await login("kim");
-  await sync(cookie, { words: [word(1, false, MINUTE)] });
-  const late = await sync(cookie, { words: [word(1, true, 10 * MINUTE)] });
-  assert.deepEqual(late.words, [{ level: "N5", id: 1, memorized: false }]);
-  const newer = await sync(cookie, { words: [word(1, true)] });
-  assert.equal(newer.words[0].memorized, true);
+  await save(cookie, { words: [word(1, false, MINUTE)] });
+  await save(cookie, { words: [word(1, true, 10 * MINUTE)] });
+  assert.deepEqual((await load(cookie)).words, {});
+  await save(cookie, { words: [word(1, true)] });
+  assert.deepEqual((await load(cookie)).words, { N5: [1] });
+});
+
+test("행이 실제로 바뀔 때만 updated_at이 바뀐다", async () => {
+  const cookie = await login("kim");
+  const times = async () => {
+    const [rows] = await app
+      .get(Database)
+      .pool.query<RowDataPacket[]>("SELECT created_at, updated_at FROM word_progress");
+    return rows[0] as { created_at: number; updated_at: number };
+  };
+  const wait = () => new Promise((resolve) => setTimeout(resolve, 20));
+
+  const before = Date.now();
+  await save(cookie, { words: [word(1, true, MINUTE)] });
+  const first = await times();
+  // 서버의 시간대와 상관없이 UTC로 저장한다
+  assert.ok(Math.abs(first.created_at - before) < MINUTE);
+  await wait();
+  await save(cookie, { words: [word(1, false, 10 * MINUTE)] });
+  assert.deepEqual(await times(), first);
+  await save(cookie, { words: [word(1, false)] });
+  const last = await times();
+  assert.equal(last.created_at, first.created_at);
+  assert.ok(last.updated_at > first.updated_at);
+});
+
+test("이전 화면이 보내는 요청도 저장하고, 초기화한 단어까지 돌려준다", async () => {
+  const cookie = await login("kim");
+  await save(cookie, { words: [word(1), word(2, false)] });
+  const response = await post(
+    cookie,
+    { ...base, since: 7, words: [word(3)], positions: [{ level: "N5", id: 4, age: 0 }] },
+    "/progress/sync"
+  );
+  assert.equal(response.status, 200);
+  assert.deepEqual(await response.json(), {
+    version: 0,
+    words: [
+      { level: "N5", id: 1, memorized: true },
+      { level: "N5", id: 2, memorized: false },
+      { level: "N5", id: 3, memorized: true },
+    ],
+    positions: [{ level: "N5", id: 4 }],
+  });
 });
 
 test("마지막으로 본 급수가 맨 뒤에 온다", async () => {
   const cookie = await login("kim");
-  const { positions } = await sync(cookie, {
+  await save(cookie, {
     positions: [
       { level: "N3", id: 7, age: 0 },
       { level: "N5", id: 9, age: MINUTE },
     ],
   });
-  assert.deepEqual(positions, [{ level: "N5", id: 9 }, { level: "N3", id: 7 }]);
+  assert.deepEqual((await load(cookie)).positions, [{ level: "N5", id: 9 }, { level: "N3", id: 7 }]);
 });
 
-test("동시에 보내도 버전이 겹치지 않아 빠지는 변경이 없다", async () => {
+test("동시에 보내도 빠지는 변경이 없다", async () => {
   const cookie = await login("kim");
-  const results = await Promise.all(
-    Array.from({ length: 20 }, (_, i) => sync(cookie, { words: [word(i + 1)] }))
+  await Promise.all(
+    Array.from({ length: 20 }, (_, i) => save(cookie, { words: [word(i + 1)] }))
   );
-  assert.equal(new Set(results.map(({ version }) => version)).size, 20);
-  assert.equal((await sync(cookie)).words.length, 20);
+  assert.equal((await load(cookie)).words.N5.length, 20);
 });
 
 test("일본어 전체 진도를 한 번에 보낼 수 있다", async () => {
   const cookie = await login("kim");
   const words = Array.from({ length: 9221 }, (_, i) => word(i + 1, true, 1_700_000_000_000));
-  assert.equal((await sync(cookie, { words })).words.length, 9221);
+  await save(cookie, { words });
+  assert.equal((await load(cookie)).words.N5.length, 9221);
 });
 
 test("다른 회원의 진도는 보이지 않고, 탈퇴하면 내 것만 지워진다", async () => {
   const [kim, lee] = [await login("kim"), await login("lee")];
-  await sync(kim, { words: [word(1)] });
-  assert.deepEqual((await sync(lee, { words: [word(2)] })).words.map(({ id }) => id), [2]);
+  await save(kim, { words: [word(1)] });
+  await save(lee, { words: [word(2)] });
+  assert.deepEqual((await load(lee)).words, { N5: [2] });
 
   assert.equal((await call("/me", { method: "DELETE", headers: { cookie: kim } })).status, 204);
   assert.equal((await post(kim, {})).status, 401);
@@ -198,7 +240,6 @@ test("다른 회원의 진도는 보이지 않고, 탈퇴하면 내 것만 지�
 
 test("형식이 틀린 요청과 로그인하지 않은 요청은 거절한다", async () => {
   const cookie = await login("kim");
-  const base = { language: "japanese", since: 0, words: [], positions: [] };
   for (const body of [
     {},
     { ...base, language: "klingon" },
@@ -209,5 +250,8 @@ test("형식이 틀린 요청과 로그인하지 않은 요청은 거절한다",
   ]) {
     assert.equal((await post(cookie, body)).status, 400);
   }
+  const klingon = await call("/progress?language=klingon", { headers: { cookie } });
+  assert.equal(klingon.status, 400);
   assert.equal((await post("session=none", base)).status, 401);
+  assert.equal((await call("/progress?language=japanese")).status, 401);
 });

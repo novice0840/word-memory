@@ -14,11 +14,13 @@ const change = {
   age: z.int().min(0),
 };
 
-export const syncSchema = z
+const language = z.enum(Object.keys(LEVELS));
+
+export const loadSchema = z.object({ language });
+
+export const saveSchema = z
   .object({
-    language: z.enum(Object.keys(LEVELS)),
-    /** 이 기기가 마지막으로 받은 버전 */
-    since: z.int().min(0),
+    language,
     words: z.array(z.object({ ...change, memorized: z.boolean() })).max(15_000),
     positions: z.array(z.object(change)).max(10),
   })
@@ -26,4 +28,4 @@ export const syncSchema = z
     [...words, ...positions].every(({ level }) => LEVELS[language].includes(level))
   );
 
-export type SyncRequest = z.infer<typeof syncSchema>;
+export type SaveRequest = z.infer<typeof saveSchema>;

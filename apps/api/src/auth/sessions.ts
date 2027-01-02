@@ -14,12 +14,12 @@ export class Sessions {
 
   /** 처음 온 계정이면 회원을 만들고, 새 세션의 토큰을 돌려준다 */
   async create(googleSub: string) {
-    const now = Date.now();
     await this.db.pool.query(
-      `INSERT INTO users (id, google_sub, created_at) VALUES (?, ?, ?)
+      `INSERT INTO users (id, google_sub) VALUES (?, ?)
        ON DUPLICATE KEY UPDATE id = id`,
-      [randomUUID(), googleSub, now]
+      [randomUUID(), googleSub]
     );
+    const now = Date.now();
     await this.db.pool.query("DELETE FROM sessions WHERE expires_at < ?", [now]);
 
     const token = randomBytes(32).toString("base64url");
