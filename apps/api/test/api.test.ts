@@ -1,11 +1,9 @@
-// 실행하려면 비어 있는 MySQL 8 주소를 TEST_DATABASE_URL로 넘긴다. 테스트마다 데이터를 지운다.
+// 실행하려면 비어 있는 MySQL 주소를 TEST_DATABASE_URL로 넘긴다. 테스트마다 데이터를 지운다.
 import assert from "node:assert/strict";
 import type { AddressInfo } from "node:net";
 import { after, before, beforeEach, test } from "node:test";
 import type { NestExpressApplication } from "@nestjs/platform-express";
 import { count, max, sql } from "drizzle-orm";
-import { createApp } from "../src/app.js";
-import { Google } from "../src/auth/google.js";
 import { Database } from "../src/database.js";
 import {
   levelPosition,
@@ -14,6 +12,7 @@ import {
   wordProgress,
   words as wordTable,
 } from "../src/schema.js";
+import { createTestApp } from "./testApp.js";
 
 const WEB = "http://localhost:5180";
 const MINUTE = 60_000;
@@ -21,23 +20,11 @@ let app: NestExpressApplication;
 let api: string;
 
 before(async () => {
-  const url = process.env.TEST_DATABASE_URL;
-  if (!url || !new URL(url).pathname.includes("test")) {
-    throw new Error("TEST_DATABASE_URL에 이름이 test가 들어간 데이터베이스를 지정하세요");
-  }
-  app = await createApp({
+  app = await createTestApp({
     PORT: 0,
-    DATABASE_URL: url,
     API_URL: "https://api.test",
     WEB_ORIGINS: [WEB, "https://japanese.test"],
-    GOOGLE_CLIENT_ID: "client",
-    GOOGLE_CLIENT_SECRET: "secret",
   });
-  // Google 대신 코드를 그대로 계정 번호로 쓴다
-  app.get(Google).getSub = async (code) => {
-    if (code === "bad") throw new Error("거절");
-    return code;
-  };
   await app.listen(0);
   api = `http://127.0.0.1:${(app.getHttpServer().address() as AddressInfo).port}`;
 });

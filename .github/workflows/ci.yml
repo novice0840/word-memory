@@ -1,0 +1,80 @@
+name: CI
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+# 같은 PR에 새 커밋이 올라오면 이전 커밋의 검사는 멈춘다. main은 커밋마다 끝까지 검사한다
+concurrency:
+  group: ci-${{ github.event.pull_request.number || github.sha }}
+  cancel-in-progress: true
+
+# 셋을 따로 돌려, 하나가 실패해도 나머지 결과를 볼 수 있게 한다
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - run: npm run check-types
+      - run: npm run lint
+      - run: npm test
+
+  api:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    services:
+      mysql: &mysql
+        # 운영 데이터베이스와 같은 버전
+        image: mysql:9
+        env:
+          MYSQL_ALLOW_EMPTY_PASSWORD: "yes"
+          MYSQL_DATABASE: word_memory_test
+        ports: ["3306:3306"]
+        # 준비하는 동안 잠깐 뜨는 임시 서버는 TCP를 받지 않으므로, 주소로 확인해야 진짜 서버를 기다린다
+        options: >-
+          --health-cmd "mysqladmin ping -h 127.0.0.1"
+          --health-interval 2s
+          --health-retries 60
+    env: &test-env
+      TEST_DATABASE_URL: mysql://root@127.0.0.1:3306/word_memory_test
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - run: npm test --workspace=api
+
+  e2e:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    services:
+      mysql: *mysql
+    env: *test-env
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - run: npx playwright install --with-deps --only-shell chromium
+      - run: npm run test:e2e --workspace=japanese
+      # 실패했을 때의 화면과 요청 기록. npx playwright show-report로 연다
+      - uses: actions/upload-artifact@v7
+        if: failure()
+        with:
+          name: playwright-report
+          path: apps/japanese/playwright-report
+          retention-days: 7
