@@ -25,4 +25,5 @@ async function modifyJson(filename) {
   }
 }
 
-modifyJson("../words/japanese/JLPT_N1_WORDS.json");
+// 사용법: node update.js ../words/chinese/HSK_1_WORDS.json
+modifyJson(process.argv[2]);

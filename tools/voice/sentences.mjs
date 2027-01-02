@@ -1,11 +1,10 @@
-import { readFileSync } from "node:fs";
 import { getVoiceKey } from "../../packages/shared/src/utils/voice.ts";
 import {
   extractReading,
   removeFurigana,
 } from "../../packages/shared/src/utils/word.ts";
 
-const WORDS = new URL("../../packages/data/words/japanese/", import.meta.url);
+const WORDS = "https://word-api.magnolia0840.com/words/japanese";
 
 // "映画館[交番]の前"의 대괄호는 바꿔 쓸 수 있는 말이라 함께 읽으면 문장이 깨진다
 const dropAlternatives = (html) =>
@@ -28,13 +27,13 @@ const toParts = (html) =>
     .filter(({ text }) => text);
 
 /** 급수와 단어를 통틀어 서로 다른 예문 목록 */
-export const getSentences = () => {
+export const getSentences = async () => {
   const sentences = new Map();
   for (const level of ["N5", "N4", "N3", "N2", "N1"]) {
-    const words = JSON.parse(
-      readFileSync(new URL(`JLPT_${level}_WORDS.json`, WORDS), "utf8")
-    );
-    for (const { original } of words.flatMap((word) => word.sentences ?? [])) {
+    const response = await fetch(`${WORDS}/${level}`);
+    if (!response.ok) throw new Error(`단어를 받지 못했다: ${response.status}`);
+    const words = await response.json();
+    for (const { original } of words.flatMap((word) => word.sentences)) {
       const key = getVoiceKey(original);
       const source = `${toText(original)}|${toReading(original)}`;
       const known = sentences.get(key);

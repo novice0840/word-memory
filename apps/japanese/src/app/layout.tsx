@@ -3,8 +3,9 @@ import "@fontsource-variable/noto-sans-jp/index.css";
 import "./fonts.css";
 import type { Metadata } from "next";
 import type { ReactNode } from "react";
-import { createMetadata, RootDocument, summarizeLevels } from "shared/document";
+import { createMetadata, RootDocument } from "shared/document";
 import { language } from "../language";
+import { fetchLevels } from "../words";
 import { Providers } from "./providers";
 
 export const metadata: Metadata = {
@@ -16,11 +17,13 @@ export const metadata: Metadata = {
   openGraph: { siteName: language.title, locale: "ko_KR", type: "website" },
 };
 export { viewport } from "shared/document";
+// 급수마다 단어 수를 담고 있어서, 단어 목록(app/data)과 함께 새로 받는다
+export const revalidate = 86400;
 
 export default async function Layout({ children }: { children: ReactNode }) {
   return (
     <RootDocument>
-      <Providers levels={await summarizeLevels(language)}>{children}</Providers>
+      <Providers levels={await fetchLevels()}>{children}</Providers>
     </RootDocument>
   );
 }

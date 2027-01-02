@@ -5,6 +5,8 @@ import type { ReactNode } from "react";
 import type { LanguageConfig, LevelSummary } from "./types";
 import { getWordText } from "./utils/word";
 
+export { getWordText };
+
 // 앱 코드를 받기 전에 밝기를 정해 첫 화면이 번쩍이지 않게 한다 (utils/theme.ts와 같은 판단)
 const themeScript = `(() => {
   const theme = localStorage.getItem("theme");

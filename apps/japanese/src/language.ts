@@ -1,4 +1,4 @@
-import type { LanguageConfig } from "shared/types";
+import type { LanguageConfig, Word } from "shared/types";
 
 // 음성을 올려 둔 주소. 없으면 목소리를 고르는 화면 없이 브라우저 음성으로 읽는다
 const VOICE_URL = process.env.NEXT_PUBLIC_VOICE_URL;
@@ -14,6 +14,13 @@ const voice = (id: string, name: string) => ({
   image: `/voices/${id}.webp`,
   credit: `VOICEVOX:${name}`,
 });
+
+/** 브라우저에서 급수의 단어를 받는다 (app/data) */
+const loadWords = async (level: string): Promise<{ default: Word[] }> => {
+  const response = await fetch(`/data/${level}`);
+  if (!response.ok) throw new Error(`단어를 받지 못했습니다: ${response.status}`);
+  return { default: await response.json() };
+};
 
 export const language: LanguageConfig = {
   language: "japanese",
@@ -41,27 +48,27 @@ export const language: LanguageConfig = {
     {
       id: "N1",
       tone: "red",
-      load: () => import("data/words/japanese/JLPT_N1_WORDS.json"),
+      load: () => loadWords("N1"),
     },
     {
       id: "N2",
       tone: "purple",
-      load: () => import("data/words/japanese/JLPT_N2_WORDS.json"),
+      load: () => loadWords("N2"),
     },
     {
       id: "N3",
       tone: "blue",
-      load: () => import("data/words/japanese/JLPT_N3_WORDS.json"),
+      load: () => loadWords("N3"),
     },
     {
       id: "N4",
       tone: "teal",
-      load: () => import("data/words/japanese/JLPT_N4_WORDS.json"),
+      load: () => loadWords("N4"),
     },
     {
       id: "N5",
       tone: "green",
-      load: () => import("data/words/japanese/JLPT_N5_WORDS.json"),
+      load: () => loadWords("N5"),
     },
   ],
 };

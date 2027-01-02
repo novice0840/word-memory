@@ -47,7 +47,7 @@ const voiceDir = join(outDir, voice.id);
 mkdirSync(voiceDir, { recursive: true });
 await waitForEngine();
 
-const sentences = getSentences().filter(({ text }) => !only || only.includes(text));
+const sentences = (await getSentences()).filter(({ text }) => !only || only.includes(text));
 if (only && sentences.length < only.length)
   throw new Error(`찾지 못한 예문이 있다: ${sentences.length}/${only.length}`);
 const mine = sentences.filter((_, i) => i % shards === Number(shard));
