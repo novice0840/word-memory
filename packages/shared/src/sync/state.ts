@@ -8,7 +8,7 @@ const SYNC_KEY = "sync";
 
 interface SyncState {
   userId: string;
-  /** "N5:12" → 바뀐 값과 이 기기의 시각 */
+  /** "N5:12" → 바뀐 값과 이 기기의 시각. 시각은 보내는 동안 또 바뀌었는지 볼 때만 쓴다 */
   words: Record<string, { memorized: boolean; at: number }>;
   /** 급수 → 보던 단어와 이 기기의 시각 */
   positions: Record<string, { id: number; at: number }>;
@@ -87,17 +87,16 @@ export const hasChanges = ({ words, positions }: SyncState) =>
 
 export const createRequest = ({ words, positions }: SyncState) => {
   const now = Date.now();
-  // 시계가 뒤로 맞춰졌으면 음수가 될 수 있다
-  const age = (at: number) => Math.max(0, now - at);
   return {
-    words: Object.entries(words).map(([key, { memorized, at }]) => {
+    words: Object.entries(words).map(([key, { memorized }]) => {
       const [level, id] = key.split(":");
-      return { level, id: Number(id), memorized, age: age(at) };
+      return { level, id: Number(id), memorized };
     }),
     positions: Object.entries(positions).map(([level, { id, at }]) => ({
       level,
       id,
-      age: age(at),
+      // 시계가 뒤로 맞춰졌으면 음수가 될 수 있다
+      age: Math.max(0, now - at),
     })),
   };
 };
