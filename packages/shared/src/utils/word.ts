@@ -1,7 +1,10 @@
 import type { Word } from "../types";
 
 /** 화면에 크게 보여 줄 표기. 한자가 없는 단어는 발음이 곧 표기다 */
-export const getWordText = ({ original, pronunciation }: Word) =>
+export const getWordText = ({
+  original,
+  pronunciation,
+}: Pick<Word, "original" | "pronunciation">) =>
   original ? original.split("·").join(", ") : pronunciation ?? "";
 
 export const stripTags = (text: string) => text.replace(/<[^>]*>/g, "");

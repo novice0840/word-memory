@@ -18,7 +18,7 @@ export type Tone = "green" | "teal" | "blue" | "purple" | "red" | "ochre";
 export interface LevelConfig {
   id: string;
   tone: Tone;
-  /** 급수마다 따로 받도록 동적 import로 넘긴다 */
+  /** 급수마다 따로 받는다. 단어 파일을 동적 import하거나 주소에서 받는다 */
   load: () => Promise<{ default: Word[] }>;
 }
 
