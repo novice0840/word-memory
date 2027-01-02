@@ -3,10 +3,11 @@ import assert from "node:assert/strict";
 import type { AddressInfo } from "node:net";
 import { after, before, beforeEach, test } from "node:test";
 import type { NestExpressApplication } from "@nestjs/platform-express";
-import type { RowDataPacket } from "mysql2";
+import { sql } from "drizzle-orm";
 import { createApp } from "../src/app.js";
 import { Google } from "../src/auth/google.js";
 import { Database } from "../src/database.js";
+import { levelPosition, sessions, users, wordProgress } from "../src/schema.js";
 
 const WEB = "http://localhost:5180";
 const MINUTE = 60_000;
@@ -35,7 +36,7 @@ before(async () => {
   api = `http://127.0.0.1:${(app.getHttpServer().address() as AddressInfo).port}`;
 });
 after(() => app.close());
-beforeEach(() => app.get(Database).pool.query("DELETE FROM users"));
+beforeEach(() => app.get(Database).orm.delete(users));
 
 // 로그인 횟수 제한에 걸리지 않도록 요청마다 다른 IP에서 온 것처럼 보낸다
 let ip = 0;
@@ -166,13 +167,13 @@ test("보던 위치는 늦게 도착해도 나중에 본 쪽을 따른다", asyn
 
 test("시각을 한국 시간으로 저장하고, 행이 실제로 바뀔 때만 updated_at을 바꾼다", async () => {
   const cookie = await login("kim");
-  const { pool } = app.get(Database);
-  const times = async () => {
-    const [rows] = await pool.query<RowDataPacket[]>(
-      "SELECT CAST(created_at AS CHAR) AS created, CAST(updated_at AS CHAR) AS updated FROM word_progress"
-    );
-    return rows[0] as { created: string; updated: string };
-  };
+  const { orm } = app.get(Database);
+  const times = async () =>
+    (
+      await orm
+        .select({ created: wordProgress.createdAt, updated: wordProgress.updatedAt })
+        .from(wordProgress)
+    )[0];
   const isNow = (kst: string) =>
     Math.abs(Date.parse(`${kst.replace(" ", "T")}+09:00`) - Date.now()) < MINUTE;
   const wait = () => new Promise((resolve) => setTimeout(resolve, 20));
@@ -180,10 +181,8 @@ test("시각을 한국 시간으로 저장하고, 행이 실제로 바뀔 때만
   await save(cookie, { words: [word(1)], positions: [position(1)] });
   const first = await times();
   assert.ok(isNow(first.created));
-  const [[{ changed }]] = await pool.query<RowDataPacket[]>(
-    "SELECT CAST(changed_at AS CHAR) AS changed FROM level_position"
-  );
-  assert.ok(isNow(changed));
+  const [{ changedAt }] = await orm.select().from(levelPosition);
+  assert.ok(isNow(changedAt));
 
   await wait();
   await save(cookie, { words: [word(1)] });
@@ -196,10 +195,10 @@ test("시각을 한국 시간으로 저장하고, 행이 실제로 바뀔 때만
 
 test("기한이 지난 세션으로는 들어올 수 없다", async () => {
   const cookie = await login("kim");
-  const { pool } = app.get(Database);
-  await pool.query("UPDATE sessions SET expires_at = NOW(3) + INTERVAL 1 MINUTE");
+  const { orm } = app.get(Database);
+  await orm.update(sessions).set({ expiresAt: sql`NOW(3) + INTERVAL 1 MINUTE` });
   assert.ok(await getUserId(cookie));
-  await pool.query("UPDATE sessions SET expires_at = NOW(3) - INTERVAL 1 MINUTE");
+  await orm.update(sessions).set({ expiresAt: sql`NOW(3) - INTERVAL 1 MINUTE` });
   assert.equal(await getUserId(cookie), null);
 });
 
@@ -237,8 +236,8 @@ test("다른 회원의 진도는 보이지 않고, 탈퇴하면 내 것만 지�
 
   assert.equal((await call("/me", { method: "DELETE", headers: { cookie: kim } })).status, 204);
   assert.equal((await post(kim, {})).status, 401);
-  const [rows] = await app.get(Database).pool.query("SELECT word_id FROM word_progress");
-  assert.deepEqual(rows, [{ word_id: 2 }]);
+  const rows = await app.get(Database).orm.select().from(wordProgress);
+  assert.deepEqual(rows.map(({ wordId }) => wordId), [2]);
 });
 
 test("형식이 틀린 요청과 로그인하지 않은 요청은 거절한다", async () => {

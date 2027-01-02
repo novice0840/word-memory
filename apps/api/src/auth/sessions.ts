@@ -1,11 +1,12 @@
 import { createHash, randomBytes, randomUUID } from "node:crypto";
 import { Injectable } from "@nestjs/common";
-import type { RowDataPacket } from "mysql2";
+import { and, eq, gt, lt, sql } from "drizzle-orm";
 import { Database } from "../database.js";
+import { sessions, toKst, users } from "../schema.js";
 
 export const SESSION_AGE = 180 * 24 * 60 * 60 * 1000;
 
-// 토큰은 해시로만 저장해, DB가 유출돼도 그 값으로 로그인할 수 없게 한다
+const NOW = sql`NOW(3)`;
 const hash = (token: string) => createHash("sha256").update(token).digest();
 
 @Injectable()
@@ -14,38 +15,41 @@ export class Sessions {
 
   /** 처음 온 계정이면 회원을 만들고, 새 세션의 토큰을 돌려준다 */
   async create(googleSub: string) {
-    await this.db.pool.query(
-      `INSERT INTO users (id, google_sub) VALUES (?, ?)
-       ON DUPLICATE KEY UPDATE id = id`,
-      [randomUUID(), googleSub]
-    );
-    await this.db.pool.query("DELETE FROM sessions WHERE expires_at < NOW(3)");
+    await this.db.orm
+      .insert(users)
+      .values({ id: randomUUID(), googleSub })
+      .onDuplicateKeyUpdate({ set: { id: sql`${users.id}` } });
+    const [user] = await this.db.orm
+      .select({ id: users.id })
+      .from(users)
+      .where(eq(users.googleSub, googleSub));
+    await this.db.orm.delete(sessions).where(lt(sessions.expiresAt, NOW));
 
     const token = randomBytes(32).toString("base64url");
-    await this.db.pool.query(
-      `INSERT INTO sessions (id_hash, user_id, expires_at)
-       SELECT ?, id, ? FROM users WHERE google_sub = ?`,
-      [hash(token), new Date(Date.now() + SESSION_AGE), googleSub]
-    );
+    await this.db.orm.insert(sessions).values({
+      idHash: hash(token),
+      userId: user.id,
+      expiresAt: toKst(Date.now() + SESSION_AGE),
+    });
     return token;
   }
 
   async findUserId(token: string | undefined): Promise<string | null> {
     if (!token) return null;
-    const [rows] = await this.db.pool.query<RowDataPacket[]>(
-      "SELECT user_id FROM sessions WHERE id_hash = ? AND expires_at > NOW(3)",
-      [hash(token)]
-    );
-    return rows[0]?.user_id ?? null;
+    const [session] = await this.db.orm
+      .select({ userId: sessions.userId })
+      .from(sessions)
+      .where(and(eq(sessions.idHash, hash(token)), gt(sessions.expiresAt, NOW)));
+    return session?.userId ?? null;
   }
 
   async delete(token: string | undefined) {
     if (!token) return;
-    await this.db.pool.query("DELETE FROM sessions WHERE id_hash = ?", [hash(token)]);
+    await this.db.orm.delete(sessions).where(eq(sessions.idHash, hash(token)));
   }
 
   /** 세션과 진도는 외래 키를 따라 함께 지워진다 */
   async deleteUser(userId: string) {
-    await this.db.pool.query("DELETE FROM users WHERE id = ?", [userId]);
+    await this.db.orm.delete(users).where(eq(users.id, userId));
   }
 }

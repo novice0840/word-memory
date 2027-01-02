@@ -1,7 +1,11 @@
 import { Injectable } from "@nestjs/common";
-import type { RowDataPacket } from "mysql2";
+import { and, asc, eq, sql, type Column } from "drizzle-orm";
 import { Database } from "../database.js";
+import { levelPosition, toKst, wordProgress } from "../schema.js";
 import type { SaveRequest } from "./progress.schema.js";
+
+/** 이미 있는 행과 부딪쳤을 때, 넣으려던 값 */
+const inserted = (column: Column) => sql`VALUES(${column})`;
 
 @Injectable()
 export class ProgressService {
@@ -9,19 +13,24 @@ export class ProgressService {
 
   /** 급수마다 외운 단어와, 급수마다 보던 단어 */
   async load(userId: string, language: string) {
-    const [rows] = await this.db.pool.query<RowDataPacket[]>(
-      `SELECT level, word_id AS id FROM word_progress
-       WHERE user_id = ? AND language = ? AND memorized`,
-      [userId, language]
-    );
+    const rows = await this.db.orm
+      .select({ level: wordProgress.level, id: wordProgress.wordId })
+      .from(wordProgress)
+      .where(
+        and(
+          eq(wordProgress.userId, userId),
+          eq(wordProgress.language, language),
+          eq(wordProgress.memorized, true)
+        )
+      );
     const words: Record<string, number[]> = {};
     for (const { level, id } of rows) (words[level] ??= []).push(id);
 
-    const [positions] = await this.db.pool.query<RowDataPacket[]>(
-      `SELECT level, word_id AS id FROM level_position
-       WHERE user_id = ? AND language = ? ORDER BY changed_at`,
-      [userId, language]
-    );
+    const positions = await this.db.orm
+      .select({ level: levelPosition.level, id: levelPosition.wordId })
+      .from(levelPosition)
+      .where(and(eq(levelPosition.userId, userId), eq(levelPosition.language, language)))
+      .orderBy(asc(levelPosition.changedAt));
     // 위치는 오래된 것부터 준다. 마지막이 가장 최근에 본 급수다
     return { words, positions };
   }
@@ -32,32 +41,40 @@ export class ProgressService {
    */
   async save(userId: string, { language, words, positions }: SaveRequest) {
     if (words.length > 0) {
-      await this.db.pool.query(
-        `INSERT INTO word_progress (user_id, language, level, word_id, memorized)
-         VALUES ? AS new
-         ON DUPLICATE KEY UPDATE memorized = new.memorized`,
-        [words.map((w) => [userId, language, w.level, w.id, w.memorized])]
-      );
+      await this.db.orm
+        .insert(wordProgress)
+        .values(
+          words.map(({ level, id, memorized }) => ({
+            userId,
+            language,
+            level,
+            wordId: id,
+            memorized,
+          }))
+        )
+        .onDuplicateKeyUpdate({ set: { memorized: inserted(wordProgress.memorized) } });
     }
     if (positions.length > 0) {
       const now = Date.now();
-      // 앞의 대입이 뒤의 조건에 보이므로 changed_at을 마지막에 바꾼다
-      await this.db.pool.query(
-        `INSERT INTO level_position (user_id, language, level, word_id, changed_at)
-         VALUES ? AS new
-         ON DUPLICATE KEY UPDATE
-           word_id = IF(new.changed_at > level_position.changed_at, new.word_id, level_position.word_id),
-           changed_at = GREATEST(new.changed_at, level_position.changed_at)`,
-        [
-          positions.map((p) => [
+      const { wordId, changedAt } = levelPosition;
+      await this.db.orm
+        .insert(levelPosition)
+        .values(
+          positions.map(({ level, id, age }) => ({
             userId,
             language,
-            p.level,
-            p.id,
-            new Date(Math.max(0, now - p.age)),
-          ]),
-        ]
-      );
+            level,
+            wordId: id,
+            changedAt: toKst(Math.max(0, now - age)),
+          }))
+        )
+        .onDuplicateKeyUpdate({
+          // 앞의 대입이 뒤의 조건에 보이므로 changedAt을 마지막에 둔다. 스키마에 적은 순서대로 대입된다
+          set: {
+            wordId: sql`IF(${inserted(changedAt)} > ${changedAt}, ${inserted(wordId)}, ${wordId})`,
+            changedAt: sql`GREATEST(${inserted(changedAt)}, ${changedAt})`,
+          },
+        });
     }
   }
 }
