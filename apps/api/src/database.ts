@@ -1,6 +1,9 @@
 import { Inject, Injectable, type OnModuleDestroy, type OnModuleInit } from "@nestjs/common";
-import { createPool, type Pool, type PoolConnection } from "mysql2/promise";
+import { createPool, type Pool } from "mysql2/promise";
 import { CONFIG, type Env } from "./config.js";
+
+/** 지금 시각(밀리초 단위 UTC). created_at과 updated_at의 기본값이다 */
+const NOW = "(CAST(UNIX_TIMESTAMP(NOW(3)) * 1000 AS UNSIGNED))";
 
 // 이미 배포한 항목은 고치지 않고 뒤에 추가한다. 시각은 모두 밀리초 단위 UTC다.
 const MIGRATIONS = [
@@ -38,6 +41,21 @@ const MIGRATIONS = [
     PRIMARY KEY (user_id, language, level),
     FOREIGN KEY (user_id) REFERENCES users (id) ON DELETE CASCADE
   )`,
+  // 전부터 있던 행의 새 시각은 이 마이그레이션을 실행한 때가 된다
+  `ALTER TABLE users
+    ALTER COLUMN created_at SET DEFAULT ${NOW},
+    ADD COLUMN updated_at BIGINT NOT NULL DEFAULT ${NOW}`,
+  `ALTER TABLE sessions ADD COLUMN created_at BIGINT NOT NULL DEFAULT ${NOW}`,
+  // version은 더 쓰지 않는다. 배포 중에 함께 떠 있는 옛 서버가 읽으므로 컬럼은 나중에 지운다
+  `ALTER TABLE word_progress
+    ALTER COLUMN version SET DEFAULT 0,
+    DROP KEY changes,
+    ADD COLUMN created_at BIGINT NOT NULL DEFAULT ${NOW},
+    ADD COLUMN updated_at BIGINT NOT NULL DEFAULT ${NOW}`,
+  `ALTER TABLE level_position
+    ALTER COLUMN version SET DEFAULT 0,
+    ADD COLUMN created_at BIGINT NOT NULL DEFAULT ${NOW},
+    ADD COLUMN updated_at BIGINT NOT NULL DEFAULT ${NOW}`,
 ];
 
 @Injectable()
@@ -69,20 +87,5 @@ export class Database implements OnModuleInit, OnModuleDestroy {
 
   onModuleDestroy() {
     return this.pool.end();
-  }
-
-  async transaction<T>(work: (connection: PoolConnection) => Promise<T>) {
-    const connection = await this.pool.getConnection();
-    try {
-      await connection.beginTransaction();
-      const result = await work(connection);
-      await connection.commit();
-      return result;
-    } catch (error) {
-      await connection.rollback();
-      throw error;
-    } finally {
-      connection.release();
-    }
   }
 }

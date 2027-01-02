@@ -4,13 +4,15 @@ import type { LanguageContextValue } from "../context/LanguageContext";
 import { setLocalStorage } from "../hooks/useLocalStorage";
 import { getWordText } from "../utils/word";
 import {
-  applyResponse,
+  applyServerProgress,
+  clearSent,
   createRequest,
+  hasChanges,
   linkUser,
   readProgress,
   readSyncState,
   unlinkUser,
-  type SyncResponse,
+  type ServerProgress,
 } from "./state";
 
 /** 주소가 없으면 회원 기능을 숨긴다 */
@@ -66,7 +68,7 @@ export const startSync = ({ language, levels, load }: LanguageContextValue) => {
   if (!API_URL || !language) return;
   let timer: ReturnType<typeof setTimeout> | undefined;
 
-  const syncOnce = async () => {
+  const syncOnce = async (shouldLoad: boolean) => {
     if (account !== "member") {
       const response = await request("/me");
       if (!response.ok) return;
@@ -78,17 +80,28 @@ export const startSync = ({ language, levels, load }: LanguageContextValue) => {
 
     const sent = readSyncState();
     if (!sent) return;
-    const body = JSON.stringify({ language, ...createRequest(sent) });
-    const response = await request("/progress/sync", {
-      method: "POST",
-      headers: { "Content-Type": "application/json" },
-      body,
-      keepalive: body.length < KEEPALIVE_LIMIT,
-    });
+    if (hasChanges(sent)) {
+      const body = JSON.stringify({ language, ...createRequest(sent) });
+      const response = await request("/progress", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body,
+        keepalive: body.length < KEEPALIVE_LIMIT,
+      });
+      if (response.status === 401) return setAccount("guest");
+      if (!response.ok) return;
+      clearSent(sent);
+    }
+    if (!shouldLoad) return;
+
+    const response = await request(`/progress?language=${language}`, { cache: "no-store" });
     if (response.status === 401) return setAccount("guest");
     if (!response.ok) return;
-
-    const level = applyResponse(sent, (await response.json()) as SyncResponse, levels);
+    const level = applyServerProgress(
+      sent.userId,
+      (await response.json()) as ServerProgress,
+      levels
+    );
     if (!level) return;
     // 메인 화면의 '이어서 외우기'도 다른 기기에서 보던 단어로 바꾼다
     const words = await load(level.id);
@@ -100,29 +113,29 @@ export const startSync = ({ language, levels, load }: LanguageContextValue) => {
     });
   };
 
-  const sync = () => {
+  const run = (shouldLoad: boolean) => {
     clearTimeout(timer);
     // 탭을 여러 개 열어도 한 번에 하나만 보낸다. 실패한 변경은 남아 있어서 다음에 다시 보낸다
-    navigator.locks.request("sync", syncOnce).catch(() => {});
+    navigator.locks.request("sync", () => syncOnce(shouldLoad)).catch(() => {});
   };
-  const syncLater = () => {
+  const save = () => run(false);
+  // 화면을 떠날 때는 받아도 쓸 데가 없으므로 보내기만 한다
+  const sync = () => run(document.visibilityState === "visible");
+  const saveLater = () => {
     const state = readSyncState();
-    const hasChanges =
-      state &&
-      Object.keys(state.words).length + Object.keys(state.positions).length > 0;
-    if (account !== "member" || !hasChanges) return;
+    if (account !== "member" || !state || !hasChanges(state)) return;
     clearTimeout(timer);
-    timer = setTimeout(sync, SEND_DELAY);
+    timer = setTimeout(save, SEND_DELAY);
   };
 
   sync();
   // 진도가 바뀌면 storage 이벤트가 온다. 화면을 떠날 때와 돌아올 때, 다시 연결됐을 때도 맞춘다
-  window.addEventListener("storage", syncLater);
+  window.addEventListener("storage", saveLater);
   window.addEventListener("online", sync);
   document.addEventListener("visibilitychange", sync);
   return () => {
     clearTimeout(timer);
-    window.removeEventListener("storage", syncLater);
+    window.removeEventListener("storage", saveLater);
     window.removeEventListener("online", sync);
     document.removeEventListener("visibilitychange", sync);
   };
