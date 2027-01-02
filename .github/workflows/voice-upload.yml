@@ -39,14 +39,16 @@ jobs:
           AWS_REQUEST_CHECKSUM_CALCULATION: when_required
           AWS_RESPONSE_CHECKSUM_VALIDATION: when_required
         run: |
-          aws configure set default.s3.max_concurrent_requests 64
+          aws configure set default.s3.max_concurrent_requests 16
           {
             echo "| 목소리 | 만든 파일 | R2에 있는 파일 |"
             echo "|---|---:|---:|"
           } > table.md
           for voice in $(jq -r '.voices[].id' tools/voice/run.json); do
-            aws s3 sync "result/$voice" "s3://$BUCKET/$voice" --only-show-errors --size-only \
-              --exclude '*' --include '*.mp3' \
+            # aws 하나는 CPU 코어 하나만 써서 느리다. 파일 이름 끝 글자로 나눠 동시에 올린다
+            printf '%s\n' 0-3 4-7 8-9ab c-f g-j k-n o-r s-v w-z | xargs -P 9 -I{} \
+              aws s3 sync "result/$voice" "s3://$BUCKET/$voice" --only-show-errors --size-only \
+              --exclude '*' --include '*[{}].mp3' \
               --content-type audio/mpeg --cache-control 'public, max-age=2592000'
             made=$(find "result/$voice" -name '*.mp3' | wc -l)
             stored=$(aws s3 ls "s3://$BUCKET/$voice/" | wc -l)
