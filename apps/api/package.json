@@ -10,6 +10,7 @@
     "check-types": "tsc --noEmit",
     "lint": "eslint src test --ext ts --report-unused-disable-directives --max-warnings 0",
     "test": "tsc --outDir .test && node --test \".test/test/*.test.js\"",
+    "test:server": "tsc --outDir .test && node .test/test/server.js",
     "db:generate": "drizzle-kit generate"
   },
   "devDependencies": {

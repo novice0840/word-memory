@@ -7,7 +7,8 @@
     "dev": "next dev -p 5180",
     "build": "next build",
     "start": "next start -p 5180",
-    "lint": "eslint src --ext ts,tsx --report-unused-disable-directives --max-warnings 0",
-    "check-types": "next typegen && tsc"
+    "lint": "eslint src e2e playwright.config.ts --ext ts,tsx --report-unused-disable-directives --max-warnings 0",
+    "check-types": "next typegen && tsc",
+    "test:e2e": "playwright test"
   }
 }
