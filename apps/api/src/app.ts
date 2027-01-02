@@ -12,7 +12,7 @@ export const createApp = async (config: Env) => {
   // Railway의 프록시 한 겹만 믿는다. 그래야 요청 횟수를 실제 사용자 IP로 센다
   app.set("trust proxy", 1);
   app.disable("x-powered-by");
-  // 처음 로그인하면 기기에 있던 진도를 한꺼번에 보낸다. 일본어 전체가 약 0.5MB다
+  // 처음 로그인하면 기기에 있던 진도를 한꺼번에 보낸다. 일본어 전체가 약 0.4MB다
   app.useBodyParser("json", { limit: "1mb" });
   app.enableCors({ origin: config.WEB_ORIGINS, credentials: true, maxAge: 86_400 });
 

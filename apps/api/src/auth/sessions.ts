@@ -19,14 +19,13 @@ export class Sessions {
        ON DUPLICATE KEY UPDATE id = id`,
       [randomUUID(), googleSub]
     );
-    const now = Date.now();
-    await this.db.pool.query("DELETE FROM sessions WHERE expires_at < ?", [now]);
+    await this.db.pool.query("DELETE FROM sessions WHERE expires_at < NOW(3)");
 
     const token = randomBytes(32).toString("base64url");
     await this.db.pool.query(
       `INSERT INTO sessions (id_hash, user_id, expires_at)
        SELECT ?, id, ? FROM users WHERE google_sub = ?`,
-      [hash(token), now + SESSION_AGE, googleSub]
+      [hash(token), new Date(Date.now() + SESSION_AGE), googleSub]
     );
     return token;
   }
@@ -34,8 +33,8 @@ export class Sessions {
   async findUserId(token: string | undefined): Promise<string | null> {
     if (!token) return null;
     const [rows] = await this.db.pool.query<RowDataPacket[]>(
-      "SELECT user_id FROM sessions WHERE id_hash = ? AND expires_at > ?",
-      [hash(token), Date.now()]
+      "SELECT user_id FROM sessions WHERE id_hash = ? AND expires_at > NOW(3)",
+      [hash(token)]
     );
     return rows[0]?.user_id ?? null;
   }

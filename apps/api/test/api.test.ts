@@ -64,7 +64,7 @@ const login = async (account: string) => {
 };
 
 interface Changes {
-  words?: { level: string; id: number; memorized: boolean; age: number }[];
+  words?: { level: string; id: number; memorized: boolean }[];
   positions?: { level: string; id: number; age: number }[];
 }
 interface Loaded {
@@ -91,7 +91,8 @@ const load = async (cookie: string) => {
   assert.equal(response.status, 200);
   return (await response.json()) as Loaded;
 };
-const word = (id: number, memorized = true, age = 0) => ({ level: "N5", id, memorized, age });
+const word = (id: number, memorized = true) => ({ level: "N5", id, memorized });
+const position = (id: number, age = 0) => ({ level: "N5", id, age });
 
 test("로그인하면 시작한 앱으로 돌아오고, 로그아웃하면 세션이 바로 끊긴다", async () => {
   const { state, cookie } = await startLogin("https://japanese.test");
@@ -147,37 +148,59 @@ test("두 기기에서 따로 외운 단어가 모두 남는다", async () => {
   }
 });
 
-test("늦게 도착해도 나중에 바꾼 쪽을 따른다", async () => {
+test("단어는 나중에 도착한 쪽을 따른다", async () => {
   const cookie = await login("kim");
-  await save(cookie, { words: [word(1, false, MINUTE)] });
-  await save(cookie, { words: [word(1, true, 10 * MINUTE)] });
+  await save(cookie, { words: [word(1)] });
+  await save(cookie, { words: [word(1, false)] });
   assert.deepEqual((await load(cookie)).words, {});
-  await save(cookie, { words: [word(1, true)] });
-  assert.deepEqual((await load(cookie)).words, { N5: [1] });
 });
 
-test("행이 실제로 바뀔 때만 updated_at이 바뀐다", async () => {
+test("보던 위치는 늦게 도착해도 나중에 본 쪽을 따른다", async () => {
   const cookie = await login("kim");
+  await save(cookie, { positions: [position(5, MINUTE)] });
+  await save(cookie, { positions: [position(3, 10 * MINUTE)] });
+  assert.equal((await load(cookie)).positions[0].id, 5);
+  await save(cookie, { positions: [position(3)] });
+  assert.equal((await load(cookie)).positions[0].id, 3);
+});
+
+test("시각을 한국 시간으로 저장하고, 행이 실제로 바뀔 때만 updated_at을 바꾼다", async () => {
+  const cookie = await login("kim");
+  const { pool } = app.get(Database);
   const times = async () => {
-    const [rows] = await app
-      .get(Database)
-      .pool.query<RowDataPacket[]>("SELECT created_at, updated_at FROM word_progress");
-    return rows[0] as { created_at: number; updated_at: number };
+    const [rows] = await pool.query<RowDataPacket[]>(
+      "SELECT CAST(created_at AS CHAR) AS created, CAST(updated_at AS CHAR) AS updated FROM word_progress"
+    );
+    return rows[0] as { created: string; updated: string };
   };
+  const isNow = (kst: string) =>
+    Math.abs(Date.parse(`${kst.replace(" ", "T")}+09:00`) - Date.now()) < MINUTE;
   const wait = () => new Promise((resolve) => setTimeout(resolve, 20));
 
-  const before = Date.now();
-  await save(cookie, { words: [word(1, true, MINUTE)] });
+  await save(cookie, { words: [word(1)], positions: [position(1)] });
   const first = await times();
-  // 서버의 시간대와 상관없이 UTC로 저장한다
-  assert.ok(Math.abs(first.created_at - before) < MINUTE);
+  assert.ok(isNow(first.created));
+  const [[{ changed }]] = await pool.query<RowDataPacket[]>(
+    "SELECT CAST(changed_at AS CHAR) AS changed FROM level_position"
+  );
+  assert.ok(isNow(changed));
+
   await wait();
-  await save(cookie, { words: [word(1, false, 10 * MINUTE)] });
+  await save(cookie, { words: [word(1)] });
   assert.deepEqual(await times(), first);
   await save(cookie, { words: [word(1, false)] });
   const last = await times();
-  assert.equal(last.created_at, first.created_at);
-  assert.ok(last.updated_at > first.updated_at);
+  assert.equal(last.created, first.created);
+  assert.ok(last.updated > first.updated);
+});
+
+test("기한이 지난 세션으로는 들어올 수 없다", async () => {
+  const cookie = await login("kim");
+  const { pool } = app.get(Database);
+  await pool.query("UPDATE sessions SET expires_at = NOW(3) + INTERVAL 1 MINUTE");
+  assert.ok(await getUserId(cookie));
+  await pool.query("UPDATE sessions SET expires_at = NOW(3) - INTERVAL 1 MINUTE");
+  assert.equal(await getUserId(cookie), null);
 });
 
 test("마지막으로 본 급수가 맨 뒤에 온다", async () => {
@@ -201,7 +224,7 @@ test("동시에 보내도 빠지는 변경이 없다", async () => {
 
 test("일본어 전체 진도를 한 번에 보낼 수 있다", async () => {
   const cookie = await login("kim");
-  const words = Array.from({ length: 9221 }, (_, i) => word(i + 1, true, 1_700_000_000_000));
+  const words = Array.from({ length: 9221 }, (_, i) => word(i + 1));
   await save(cookie, { words });
   assert.equal((await load(cookie)).words.N5.length, 9221);
 });
@@ -226,7 +249,7 @@ test("형식이 틀린 요청과 로그인하지 않은 요청은 거절한다",
     { ...base, language: "toString" },
     { ...base, words: [{ ...word(1), level: "N9" }] },
     { ...base, words: [word(0)] },
-    { ...base, words: [word(1, true, -1)] },
+    { ...base, positions: [position(1, -1)] },
   ]) {
     assert.equal((await post(cookie, body)).status, 400);
   }

@@ -27,34 +27,36 @@ export class ProgressService {
   }
 
   /**
-   * 기기에서 바뀐 것을 저장한다. 늦게 도착해도 나중에 바꾼 쪽을 따른다.
+   * 기기에서 바뀐 것을 저장한다. 단어는 나중에 도착한 쪽을, 보던 위치는 나중에 본 쪽을 따른다.
    * 같은 것을 다시 보내도 결과가 같아서, 중간에 실패하면 기기가 전부 다시 보내면 된다.
    */
   async save(userId: string, { language, words, positions }: SaveRequest) {
-    const now = Date.now();
-    const changedAt = (age: number) => Math.max(0, now - age);
-
-    // 앞의 대입이 뒤의 조건에 보이므로 changed_at을 마지막에 바꾼다
     if (words.length > 0) {
       await this.db.pool.query(
-        `INSERT INTO word_progress (user_id, language, level, word_id, memorized, changed_at)
+        `INSERT INTO word_progress (user_id, language, level, word_id, memorized)
          VALUES ? AS new
-         ON DUPLICATE KEY UPDATE
-           memorized = IF(new.changed_at > word_progress.changed_at, new.memorized, word_progress.memorized),
-           updated_at = IF(new.changed_at > word_progress.changed_at, ?, word_progress.updated_at),
-           changed_at = GREATEST(new.changed_at, word_progress.changed_at)`,
-        [words.map((w) => [userId, language, w.level, w.id, w.memorized, changedAt(w.age)]), now]
+         ON DUPLICATE KEY UPDATE memorized = new.memorized`,
+        [words.map((w) => [userId, language, w.level, w.id, w.memorized])]
       );
     }
     if (positions.length > 0) {
+      const now = Date.now();
+      // 앞의 대입이 뒤의 조건에 보이므로 changed_at을 마지막에 바꾼다
       await this.db.pool.query(
         `INSERT INTO level_position (user_id, language, level, word_id, changed_at)
          VALUES ? AS new
          ON DUPLICATE KEY UPDATE
            word_id = IF(new.changed_at > level_position.changed_at, new.word_id, level_position.word_id),
-           updated_at = IF(new.changed_at > level_position.changed_at, ?, level_position.updated_at),
            changed_at = GREATEST(new.changed_at, level_position.changed_at)`,
-        [positions.map((p) => [userId, language, p.level, p.id, changedAt(p.age)]), now]
+        [
+          positions.map((p) => [
+            userId,
+            language,
+            p.level,
+            p.id,
+            new Date(Math.max(0, now - p.age)),
+          ]),
+        ]
       );
     }
   }
