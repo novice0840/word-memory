@@ -16,35 +16,14 @@ export class ProgressService {
     );
     const words: Record<string, number[]> = {};
     for (const { level, id } of rows) (words[level] ??= []).push(id);
-    return { words, positions: await this.loadPositions(userId, language) };
-  }
 
-  /** 오래된 것부터 준다. 마지막이 가장 최근에 본 급수다 */
-  private async loadPositions(userId: string, language: string) {
-    const [rows] = await this.db.pool.query<RowDataPacket[]>(
+    const [positions] = await this.db.pool.query<RowDataPacket[]>(
       `SELECT level, word_id AS id FROM level_position
        WHERE user_id = ? AND language = ? ORDER BY changed_at`,
       [userId, language]
     );
-    return rows;
-  }
-
-  /** 이전 화면은 받은 단어만 고치므로, 외우지 않은 것으로 바꾼 단어도 함께 준다 */
-  async loadForOldClient(userId: string, language: string) {
-    const [rows] = await this.db.pool.query<RowDataPacket[]>(
-      `SELECT level, word_id AS id, memorized FROM word_progress
-       WHERE user_id = ? AND language = ?`,
-      [userId, language]
-    );
-    return {
-      version: 0,
-      words: rows.map(({ level, id, memorized }) => ({
-        level,
-        id,
-        memorized: memorized === 1,
-      })),
-      positions: await this.loadPositions(userId, language),
-    };
+    // 위치는 오래된 것부터 준다. 마지막이 가장 최근에 본 급수다
+    return { words, positions };
   }
 
   /**

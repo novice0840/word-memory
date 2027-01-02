@@ -34,13 +34,4 @@ export class ProgressController {
   save(@UserId() userId: string, @Body() body: unknown) {
     return this.progress.save(userId, parse(saveSchema, body));
   }
-
-  /** 이 주소를 쓰는 이전 화면을 열어 둔 기기가 없어지면 version 컬럼과 함께 지운다 */
-  @Post("sync")
-  @HttpCode(200)
-  async sync(@UserId() userId: string, @Body() body: unknown) {
-    const request = parse(saveSchema, body);
-    await this.progress.save(userId, request);
-    return this.progress.loadForOldClient(userId, request.language);
-  }
 }
