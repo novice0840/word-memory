@@ -123,12 +123,12 @@ const Study = ({ level }: { level: LevelSummary }) => {
     <div
       className={`tone-${level.tone} mx-auto flex min-h-dvh max-w-5xl flex-col px-5`}
     >
-      <header className="flex items-center justify-between py-3">
+      <header className="grid grid-cols-[1fr_auto_1fr] items-center py-3">
         <Link href="/" aria-label="홈" className={`${iconButton} -ml-2.5`}>
           <House aria-hidden className="size-6" />
         </Link>
         <h1 className="text-xl font-extrabold text-level">{level.id}</h1>
-        <div className="flex items-center">
+        <div className="flex items-center justify-end">
           {!isWide && (
             <Dialog.Root open={isListOpen} onOpenChange={setIsListOpen}>
               <Dialog.Trigger aria-label="단어 목록" className={iconButton}>
