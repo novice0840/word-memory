@@ -46,7 +46,6 @@ const MIGRATIONS = [
     ALTER COLUMN created_at SET DEFAULT ${NOW},
     ADD COLUMN updated_at BIGINT NOT NULL DEFAULT ${NOW}`,
   `ALTER TABLE sessions ADD COLUMN created_at BIGINT NOT NULL DEFAULT ${NOW}`,
-  // version은 더 쓰지 않는다. 배포 중에 함께 떠 있는 옛 서버가 읽으므로 컬럼은 나중에 지운다
   `ALTER TABLE word_progress
     ALTER COLUMN version SET DEFAULT 0,
     DROP KEY changes,
@@ -56,6 +55,9 @@ const MIGRATIONS = [
     ALTER COLUMN version SET DEFAULT 0,
     ADD COLUMN created_at BIGINT NOT NULL DEFAULT ${NOW},
     ADD COLUMN updated_at BIGINT NOT NULL DEFAULT ${NOW}`,
+  "ALTER TABLE users DROP COLUMN version",
+  "ALTER TABLE word_progress DROP COLUMN version",
+  "ALTER TABLE level_position DROP COLUMN version",
 ];
 
 @Injectable()

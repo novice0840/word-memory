@@ -75,8 +75,8 @@ const getUserId = async (cookie: string) => {
   const response = await call("/me", { headers: { cookie } });
   return ((await response.json()) as { userId: string | null }).userId;
 };
-const post = (cookie: string, body: unknown, path = "/progress") =>
-  call(path, {
+const post = (cookie: string, body: unknown) =>
+  call("/progress", {
     method: "POST",
     headers: { cookie, "content-type": "application/json" },
     body: JSON.stringify(body),
@@ -178,26 +178,6 @@ test("행이 실제로 바뀔 때만 updated_at이 바뀐다", async () => {
   const last = await times();
   assert.equal(last.created_at, first.created_at);
   assert.ok(last.updated_at > first.updated_at);
-});
-
-test("이전 화면이 보내는 요청도 저장하고, 초기화한 단어까지 돌려준다", async () => {
-  const cookie = await login("kim");
-  await save(cookie, { words: [word(1), word(2, false)] });
-  const response = await post(
-    cookie,
-    { ...base, since: 7, words: [word(3)], positions: [{ level: "N5", id: 4, age: 0 }] },
-    "/progress/sync"
-  );
-  assert.equal(response.status, 200);
-  assert.deepEqual(await response.json(), {
-    version: 0,
-    words: [
-      { level: "N5", id: 1, memorized: true },
-      { level: "N5", id: 2, memorized: false },
-      { level: "N5", id: 3, memorized: true },
-    ],
-    positions: [{ level: "N5", id: 4 }],
-  });
 });
 
 test("마지막으로 본 급수가 맨 뒤에 온다", async () => {
