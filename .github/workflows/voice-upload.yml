@@ -1,0 +1,72 @@
+name: 예문 음성 올리기
+
+# tools/voice/upload.json에 적은 실행에서 만든 음성을 R2에 올린다
+on:
+  push:
+    branches-ignore: [main]
+    paths: [tools/voice/upload.json]
+
+permissions:
+  actions: read
+  contents: read
+  issues: write
+
+env:
+  BUCKET: word-memory-voice
+
+jobs:
+  upload:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v7
+      - id: run
+        run: echo "id=$(jq -r .runId tools/voice/upload.json)" >> "$GITHUB_OUTPUT"
+      - uses: actions/download-artifact@v8
+        with:
+          run-id: ${{ steps.run.outputs.id }}
+          github-token: ${{ github.token }}
+          pattern: voice-*
+          path: result
+          merge-multiple: true
+      - name: R2에 올리기
+        env:
+          AWS_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
+          AWS_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
+          AWS_DEFAULT_REGION: auto
+          AWS_ENDPOINT_URL: https://${{ secrets.R2_ACCOUNT_ID }}.r2.cloudflarestorage.com
+          # R2가 지원하지 않는 체크섬을 CLI가 기본으로 붙이지 않게 한다
+          AWS_REQUEST_CHECKSUM_CALCULATION: when_required
+          AWS_RESPONSE_CHECKSUM_VALIDATION: when_required
+        run: |
+          aws configure set default.s3.max_concurrent_requests 16
+          {
+            echo "| 목소리 | 만든 파일 | R2에 있는 파일 |"
+            echo "|---|---:|---:|"
+          } > table.md
+          for voice in $(jq -r '.voices[].id' tools/voice/run.json); do
+            # aws 하나는 CPU 코어 하나만 써서 느리다. 파일 이름 끝 글자로 나눠 동시에 올린다
+            printf '%s\n' 0-3 4-7 8-9ab c-f g-j k-n o-r s-v w-z | xargs -P 9 -I{} \
+              aws s3 sync "result/$voice" "s3://$BUCKET/$voice" --only-show-errors --size-only \
+              --exclude '*' --include '*[{}].mp3' \
+              --content-type audio/mpeg --cache-control 'public, max-age=2592000'
+            made=$(find "result/$voice" -name '*.mp3' | wc -l)
+            stored=$(aws s3 ls "s3://$BUCKET/$voice/" | wc -l)
+            echo "| $voice | $made | $stored |" | tee -a table.md
+            [ "$stored" -ge "$made" ]
+          done
+      - name: 이슈에 결과 알리기
+        if: always()
+        env:
+          GH_TOKEN: ${{ github.token }}
+          RESULT: ${{ job.status }}
+        run: |
+          if [ "$RESULT" = success ]; then title="✅ 음성 올리기 완료"; else title="❌ 음성 올리기 실패 ($RESULT)"; fi
+          {
+            echo "## $title"
+            echo
+            echo "@${{ github.repository_owner }} [실행 기록](${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }})"
+            echo
+            cat table.md || true
+          } > comment.md
+          gh issue comment 34 --repo "${{ github.repository }}" --body-file comment.md

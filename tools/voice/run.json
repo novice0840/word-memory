@@ -1,0 +1,9 @@
+{
+  "voices": [
+    { "id": "shikoku-metan", "name": "四国めたん", "style": 2 },
+    { "id": "namine-ritsu", "name": "波音リツ", "style": 9 },
+    { "id": "tohoku-itako", "name": "東北イタコ", "style": 109 },
+    { "id": "yogatari-tobari", "name": "夜語トバリ", "style": 118 }
+  ],
+  "shards": 20
+}

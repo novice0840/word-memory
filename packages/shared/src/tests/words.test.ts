@@ -47,3 +47,12 @@ it("예문이 비어 있거나, 단어와 똑같거나, 한 단어 안에서 겹
   });
   expect(wrong).toEqual([]);
 });
+
+it("목소리 미리 듣기에 쓰는 예문이 데이터에 있다", async () => {
+  vi.stubEnv("NEXT_PUBLIC_VOICE_URL", "https://voice.test");
+  const { language } = await import("../../../../apps/japanese/src/language");
+  const originals = [n1, n2, n3, n4, n5]
+    .flat()
+    .flatMap(({ sentences }) => sentences.map(({ original }) => original));
+  expect(originals).toContain(language.voices?.sample);
+});

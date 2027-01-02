@@ -1,0 +1,92 @@
+name: 예문 음성 만들기
+
+# tools/voice/run.json에 적힌 대로 만든다. 그 파일을 고쳐 main이 아닌 브랜치에 올리면 시작한다
+on:
+  push:
+    branches-ignore: [main]
+    paths: [tools/voice/run.json]
+
+permissions:
+  contents: read
+
+env:
+  ENGINE_VERSION: 0.27.0
+  ENGINE_SHA256: 4856a291b8afa5d889daabbc772eca06e17ff344a07d5ce3a529f91907e9769c
+
+jobs:
+  plan:
+    runs-on: ubuntu-24.04
+    outputs:
+      matrix: ${{ steps.matrix.outputs.matrix }}
+    steps:
+      - uses: actions/checkout@v7
+      - id: matrix
+        run: node tools/voice/matrix.mjs >> "$GITHUB_OUTPUT"
+
+  synthesize:
+    needs: plan
+    name: ${{ matrix.name }} ${{ matrix.shard }}
+    runs-on: ubuntu-24.04
+    timeout-minutes: 350
+    strategy:
+      fail-fast: false
+      matrix: ${{ fromJSON(needs.plan.outputs.matrix) }}
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 24
+          package-manager-cache: false
+      - name: VOICEVOX 엔진과 ffmpeg 준비
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -yqq ffmpeg 7zip
+          file="voicevox_engine-linux-cpu-x64-$ENGINE_VERSION.7z.001"
+          curl -fsSL --retry 5 --retry-all-errors -o "$RUNNER_TEMP/$file" \
+            "https://github.com/VOICEVOX/voicevox_engine/releases/download/$ENGINE_VERSION/$file"
+          echo "$ENGINE_SHA256  $RUNNER_TEMP/$file" | sha256sum -c
+          7z x -bso0 -o"$RUNNER_TEMP/engine" "$RUNNER_TEMP/$file"
+          rm "$RUNNER_TEMP/$file"
+      - name: 음성 만들기
+        run: |
+          engine="$(find "$RUNNER_TEMP/engine" -maxdepth 2 -name run -type f)"
+          chmod +x "$engine"
+          "$engine" --host 127.0.0.1 --port 50021 > "$RUNNER_TEMP/engine.log" 2>&1 &
+          node tools/voice/synthesize.mjs "${{ matrix.voice }}" "${{ matrix.shard }}" out \
+            || { tail -50 "$RUNNER_TEMP/engine.log"; exit 1; }
+          rm -f out/*.wav
+      - uses: actions/upload-artifact@v7
+        with:
+          name: voice-${{ matrix.voice }}-${{ matrix.shard }}
+          path: out
+          retention-days: 30
+
+  notify:
+    needs: [plan, synthesize]
+    if: always()
+    runs-on: ubuntu-24.04
+    permissions:
+      contents: read
+      issues: write
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/download-artifact@v8
+        continue-on-error: true
+        with:
+          pattern: voice-*
+          path: result
+      - name: 이슈에 결과 알리기
+        env:
+          GH_TOKEN: ${{ github.token }}
+          RESULT: ${{ needs.synthesize.result }}
+        run: |
+          mkdir -p result
+          if [ "$RESULT" = success ]; then title="✅ 음성 만들기 완료"; else title="❌ 음성 만들기 실패 ($RESULT)"; fi
+          {
+            echo "## $title"
+            echo
+            echo "@${{ github.repository_owner }} [실행 기록](${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }})"
+            echo
+            node tools/voice/summary.mjs result
+          } > comment.md
+          gh issue comment 34 --repo "${{ github.repository }}" --body-file comment.md
