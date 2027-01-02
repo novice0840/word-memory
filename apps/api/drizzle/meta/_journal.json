@@ -8,6 +8,27 @@
       "when": 1798915758470,
       "tag": "0000_init",
       "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "5",
+      "when": 1798916054413,
+      "tag": "0001_words",
+      "breakpoints": true
+    },
+    {
+      "idx": 2,
+      "version": "5",
+      "when": 1798916055729,
+      "tag": "0002_japanese_words",
+      "breakpoints": true
+    },
+    {
+      "idx": 3,
+      "version": "5",
+      "when": 1798916057006,
+      "tag": "0003_drop_old_migrations",
+      "breakpoints": true
     }
   ]
 }

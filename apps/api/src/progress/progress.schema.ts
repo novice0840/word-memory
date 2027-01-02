@@ -1,9 +1,5 @@
 import { z } from "zod";
-
-// 아무 급수나 받으면 한 회원이 끝없이 저장할 수 있다. 언어를 더 지원할 때 여기에 추가한다.
-const LEVELS: Record<string, string[]> = {
-  japanese: ["N1", "N2", "N3", "N4", "N5"],
-};
+import { LEVELS } from "../levels.js";
 
 const word = { level: z.string(), id: z.int().min(1).max(10_000) };
 
@@ -25,6 +21,7 @@ export const saveSchema = z
       )
       .max(10),
   })
+  // 아무 급수나 받으면 한 회원이 끝없이 저장할 수 있다
   .refine(({ language, words, positions }) =>
     [...words, ...positions].every(({ level }) => LEVELS[language].includes(level))
   );
