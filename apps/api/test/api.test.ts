@@ -3,11 +3,17 @@ import assert from "node:assert/strict";
 import type { AddressInfo } from "node:net";
 import { after, before, beforeEach, test } from "node:test";
 import type { NestExpressApplication } from "@nestjs/platform-express";
-import { sql } from "drizzle-orm";
+import { count, max, sql } from "drizzle-orm";
 import { createApp } from "../src/app.js";
 import { Google } from "../src/auth/google.js";
 import { Database } from "../src/database.js";
-import { levelPosition, sessions, users, wordProgress } from "../src/schema.js";
+import {
+  levelPosition,
+  sessions,
+  users,
+  wordProgress,
+  words as wordTable,
+} from "../src/schema.js";
 
 const WEB = "http://localhost:5180";
 const MINUTE = 60_000;
@@ -256,4 +262,49 @@ test("형식이 틀린 요청과 로그인하지 않은 요청은 거절한다",
   assert.equal(klingon.status, 400);
   assert.equal((await post("session=none", base)).status, 401);
   assert.equal((await call("/progress?language=japanese")).status, 401);
+});
+
+test("급수마다 단어 수와 첫 단어를 준다", async () => {
+  const levels = (await (await call("/words/japanese")).json()) as {
+    level: string;
+    total: number;
+    firstWord: unknown;
+  }[];
+  assert.deepEqual(Object.fromEntries(levels.map(({ level, total }) => [level, total])), {
+    N1: 3246,
+    N2: 2648,
+    N3: 1546,
+    N4: 1037,
+    N5: 744,
+  });
+  const n5 = levels.find(({ level }) => level === "N5");
+  assert.deepEqual(n5?.firstWord, { original: "宛", pronunciation: "-ずつ" });
+});
+
+// 진도는 단어 번호로 저장된다. 빈 번호가 있으면 그 뒤의 진도가 모두 다른 단어로 밀린다
+test("단어를 번호 순서대로 빈틈없이, 예문과 함께 준다", async () => {
+  const words = (await (await call("/words/japanese/N5")).json()) as {
+    koreans: string[];
+    sentences: unknown[];
+  }[];
+  assert.equal(words.length, 744);
+  assert.deepEqual(words[0].koreans, ["…씩", "같은 분량만큼 되풀이함"]);
+  assert.deepEqual(words[0].sentences[1], {
+    original:
+      "<ruby><rb>宛</rb><rt>あてが</rt></ruby>い<ruby><rb>扶持</rb><rt>ぶち</rt></ruby>で<ruby><rb>暮</rb><rt>く</rt></ruby>らす",
+    korean: "일방적으로 정해서 주는 급료로 생활하다",
+  });
+
+  const rows = await app
+    .get(Database)
+    .orm.select({ level: wordTable.level, total: count(), last: max(wordTable.id) })
+    .from(wordTable)
+    .groupBy(wordTable.language, wordTable.level);
+  for (const { total, last } of rows) assert.equal(last, total);
+});
+
+test("없는 언어와 급수는 찾을 수 없다고 답한다", async () => {
+  for (const path of ["klingon", "toString", "japanese/N9", "toString/0"]) {
+    assert.equal((await call(`/words/${path}`)).status, 404);
+  }
 });

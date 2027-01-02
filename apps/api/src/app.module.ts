@@ -8,6 +8,8 @@ import { CONFIG, type Env } from "./config.js";
 import { Database } from "./database.js";
 import { ProgressController } from "./progress/progress.controller.js";
 import { ProgressService } from "./progress/progress.service.js";
+import { WordsController } from "./words/words.controller.js";
+import { WordsService } from "./words/words.service.js";
 
 @Controller("health")
 class HealthController {
@@ -23,7 +25,7 @@ export class AppModule {
     return {
       module: AppModule,
       imports: [ThrottlerModule.forRoot([{ limit: 120, ttl: 60_000 }])],
-      controllers: [HealthController, AuthController, ProgressController],
+      controllers: [HealthController, AuthController, ProgressController, WordsController],
       providers: [
         { provide: CONFIG, useValue: config },
         { provide: APP_GUARD, useClass: ThrottlerGuard },
@@ -31,6 +33,7 @@ export class AppModule {
         Google,
         Sessions,
         ProgressService,
+        WordsService,
       ],
     };
   }

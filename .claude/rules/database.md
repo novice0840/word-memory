@@ -39,3 +39,9 @@ paths:
   그래서 `users`, `sessions`, `word_progress`, `level_position`에는 없다
 - `deleted_at`이 있는 테이블을 읽을 때는 `deleted_at IS NULL`을 조건에 넣는다
 - 유일 키가 있으면, 지운 행이 같은 값을 다시 넣는 것을 막지 않는지 확인한다
+
+## 단어
+
+- `words`의 `id`는 급수마다 1부터 빈틈없이 이어져야 한다. 진도가 번호로 저장되고, 앱이 n번째 단어를 n번으로 본다.
+  번호를 바꾸거나 단어를 지우지 않고 맨 뒤에 더한다
+- `sentences`의 `original`로 음성 파일 이름을 만든다. 예문을 더하거나 고치면 그 예문의 음성도 만들어야 한다
